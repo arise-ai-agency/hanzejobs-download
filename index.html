@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HanzeJobs: real, checked jobs abroad for young Rwandans</title>
+<meta name="description" content="HanzeJobs lists real jobs and internships abroad, checked against scams. Free Android app for young Rwandans.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#FFF8EE; --card:#fff; --line:#EADBC4; --orange:#E8590C; --orange-dark:#C2470A; --orange-soft:#FFEBDD;
+    --text:#1E1B16; --muted:#7A6E5D; --green:#2B7A3D; --green-soft:#E6F4EA; --yellow:#FFF4CC; --yellow-line:#F1D27A;
+    --font:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.55; }
+  a { color:var(--orange-dark); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  header { padding:18px 0; }
+  .brand { display:inline-flex; align-items:center; gap:10px; font-weight:800; font-size:1.5rem; color:var(--text); text-decoration:none; }
+  .brand img { width:36px; height:36px; }
+  .hero { display:grid; grid-template-columns:1.2fr 1fr; gap:40px; align-items:center; padding:36px 0 56px; }
+  h1 { font-size:clamp(2rem, 4.5vw, 3.2rem); line-height:1.1; margin:0 0 16px; letter-spacing:-.02em; }
+  h1 em { font-style:normal; color:var(--orange-dark); }
+  .lead { font-size:1.15rem; color:var(--muted); margin:0 0 28px; max-width:34em; }
+  .btn { display:inline-flex; align-items:center; gap:10px; background:var(--orange); color:#fff; font-weight:800; font-size:1.1rem;
+    padding:16px 26px; border-radius:14px; text-decoration:none; box-shadow:0 6px 0 var(--orange-dark); transition:transform .1s; }
+  .btn:active { transform:translateY(3px); box-shadow:0 3px 0 var(--orange-dark); }
+  .btn svg { width:22px; height:22px; }
+  .sub { font-size:.9rem; color:var(--muted); margin-top:14px; }
+  .phone { background:var(--card); border:1px solid var(--line); border-radius:28px; padding:18px; box-shadow:0 20px 50px rgba(120,80,30,.12); }
+  .job { border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:10px; border-top:5px solid #F2C48D; }
+  .job.eu { border-top-color:#B9C9E8; } .job.af { border-top-color:#B9D7C2; }
+  .job b { display:block; } .job .pay { color:var(--green); font-weight:800; } .job small { color:var(--muted); }
+  .tag { display:inline-block; background:var(--green-soft); color:var(--green); font-size:.75rem; font-weight:600; padding:2px 8px; border-radius:99px; margin-top:6px; }
+  .strip { background:var(--yellow); border:1px solid var(--yellow-line); border-radius:12px; padding:10px 14px; font-size:.9rem; text-align:center; }
+  section { padding:48px 0; }
+  h2 { font-size:1.8rem; margin:0 0 24px; letter-spacing:-.01em; }
+  .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; }
+  .card h3 { margin:6px 0 8px; font-size:1.1rem; }
+  .card p { margin:0; color:var(--muted); }
+  .num { width:36px; height:36px; border-radius:50%; background:var(--orange-soft); color:var(--orange-dark); display:grid; place-items:center; font-weight:800; }
+  .steps { counter-reset:s; list-style:none; padding:0; margin:0; display:grid; gap:12px; }
+  .steps li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px 14px 60px; position:relative; }
+  .steps li::before { counter-increment:s; content:counter(s); position:absolute; left:16px; top:13px; width:30px; height:30px; border-radius:50%;
+    background:var(--orange); color:#fff; font-weight:800; display:grid; place-items:center; }
+  .safety { background:var(--green-soft); border:1px solid #B9D7C2; border-radius:18px; padding:24px; }
+  .safety ul { margin:8px 0 0; padding-left:20px; }
+  .cta { text-align:center; background:var(--card); border:1px solid var(--line); border-radius:24px; padding:40px 20px; }
+  footer { padding:30px 0 50px; color:var(--muted); font-size:.9rem; text-align:center; }
+  @media (max-width:800px) { .hero { grid-template-columns:1fr; } .grid { grid-template-columns:1fr; } .phone { max-width:380px; } }
+</style>
+</head>
+<body>
+<header class="wrap"><a class="brand" href="#"><img src="logo.svg" alt="">HanzeJobs</a></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Real jobs abroad. <em>Checked</em> before you see them.</h1>
+    <p class="lead">HanzeJobs is a free app for young Rwandans looking for work, internships and paid training abroad. Every job links to the employer's own website, and we check each one for scams first.</p>
+    <a class="btn" href="HanzeJobs.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+      Download for Android
+    </a>
+    <p class="sub">Free. Android app (.apk). No account needed to look at jobs.</p>
+  </div>
+  <div class="phone" aria-label="Example of jobs in the app">
+    <div class="job"><span class="pay">~US$600–900/month (estimate)</span><b>Waiter</b><small>Hotel in Dubai, UAE · No closing date</small><br><span class="tag">Checked · No fee</span></div>
+    <div class="job eu"><span class="pay">€1,100–1,300/month</span><b>Hotel apprentice 2027</b><small>Hotel in Bavaria, Germany · German needed</small><br><span class="tag">Checked · No fee</span></div>
+    <div class="job af"><span class="pay">No salary</span><b>Human Rights Intern</b><small>UN office in Geneva · Closes 2 Jan</small><br><span class="tag">Checked · No fee</span></div>
+    <div class="strip"><b>Never pay anyone to get a job.</b> Real employers don't charge you.</div>
+  </div>
+</div>
+
+<section class="wrap">
+  <h2>What the app does for you</h2>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Checked jobs only</h3><p>Hotels, airlines, UN internships and paid training in the Gulf, Europe and beyond. Each one links to the employer's own official page.</p></div>
+    <div class="card"><div class="num">2</div><h3>See if a job fits you</h3><p>Answer 5 short questions. Each job then shows what you already have and what is missing: degree, language, passport.</p></div>
+    <div class="card"><div class="num">3</div><h3>Check an ad for scams</h3><p>Got a job offer on WhatsApp or Facebook? Paste it in. The app shows the warning signs: fees, fake websites, "visa processing" payments.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>How to install</h2>
+  <ol class="steps">
+    <li>Tap <b>Download for Android</b> on this page. Your phone saves the file <b>HanzeJobs.apk</b>.</li>
+    <li>Open the file from your downloads. If your phone asks, allow your browser to <b>install unknown apps</b>. This is normal for apps that are not from the Play Store.</li>
+    <li>Tap <b>Install</b>, then <b>Open</b>. To save jobs, sign in with your email: we send you a 6-digit code, no password needed.</li>
+  </ol>
+  <p class="sub">Only download HanzeJobs from this page. If someone sends you the app on WhatsApp, don't install it.</p>
+</section>
+
+<section class="wrap">
+  <div class="safety">
+    <h2 style="margin-bottom:8px">Our promise</h2>
+    <ul>
+      <li>HanzeJobs never takes money to get you a job and is not an agent.</li>
+      <li>You always apply on the employer's own website, for free.</li>
+      <li>We never ask for your passport, ID or money.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="cta">
+    <h2>Start looking today</h2>
+    <a class="btn" href="HanzeJobs.apk" download>Download HanzeJobs for Android</a>
+    <p class="sub">Questions? Email <a href="mailto:ariseai004@gmail.com">ariseai004@gmail.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">HanzeJobs · Made in Rwanda by an Arise AI fellow · Job pages and logos belong to their employers</footer>
+</body>
+</html>
