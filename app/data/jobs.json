@@ -1,0 +1,2307 @@
+{
+  "checked_on": "2026-12-03",
+  "filter": "Abroad; accepts 0-2 years experience or Bachelor's/undergraduate; deadline at least 7 days away (on or after 2026-11-26) or rolling; official source",
+  "scoring": "official source +30, no fee +25, website/email domain match +20, visa/sponsorship route stated +15, clear deadline and contact +10",
+  "jobs": [
+    {
+      "id": "HJ-001",
+      "title": "2026 Internships - Global Compact Office",
+      "org": "United Nations Secretariat (UN Global Compact)",
+      "country": "USA (New York) / remote",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2026-12-05",
+      "education": "Final year of Bachelor's or graduate",
+      "experience": "None",
+      "url": "https://careers.un.org/jobSearchDescription/283986?language=en",
+      "score": 85,
+      "reasons": [
+        "Official UN Careers (+30)",
+        "No fee (+25)",
+        "un.org domain (+20)",
+        "Visa: intern arranges own visa, no sponsorship (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Unpaid: travel, visa and living costs are the intern's own.",
+      "safety": "USA: not rated (the US State Department rates other countries, not the USA)",
+      "region": "Americas",
+      "type_simple": "Internship",
+      "country_code": "US",
+      "checked_on": "2026-11-19",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "UN Global Compact Intern",
+      "org_short": "UN",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-002",
+      "title": "Internship: All Sectors/Bureaus (talent pool)",
+      "org": "UNESCO",
+      "country": "Paris HQ, field offices, institutes",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2026-12-31",
+      "education": "3rd/final year Bachelor's, or graduated within 12 months",
+      "experience": "None",
+      "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-All-SectorsBureaus/1331682557/",
+      "score": 85,
+      "reasons": [
+        "Official UNESCO careers (+30)",
+        "No fee (+25)",
+        "unesco.org domain (+20)",
+        "Visa not sponsored (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Unpaid: UNESCO states it does not pay interns. Travel and living costs are the intern's own. Talent pool, not one fixed position.",
+      "safety": "France: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Internship",
+      "country_code": "FR",
+      "checked_on": "2026-11-26",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "UNESCO Intern",
+      "org_short": "UNESCO",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_any": [
+          "English",
+          "French"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-003",
+      "title": "Global Internship Roster 2026",
+      "org": "UNFPA",
+      "country": "Multiple",
+      "type": "Internship",
+      "paid": true,
+      "deadline": "2026-12-31",
+      "education": "Enrolled in a degree (1 full year done), postgraduate, or graduated within 1 year",
+      "experience": "None",
+      "url": "https://www.unfpa.org/jobs/global-internship-roster-2026",
+      "score": 85,
+      "reasons": [
+        "Official UNFPA site (+30)",
+        "No fee (+25)",
+        "unfpa.org domain (+20)",
+        "Visa not stated (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Roster: selected candidates are contacted when a place opens. Interns without outside funding can get a monthly stipend. Needs English or French plus the office's language.",
+      "safety": "Varies by office: check the country",
+      "region": "Worldwide",
+      "type_simple": "Internship",
+      "country_code": null,
+      "checked_on": "2026-11-26",
+      "pay_note": "Stipend for interns without other funding (amount not stated)",
+      "pay_text": "Stipend if you have no other funding (amount not published)",
+      "pay_is_estimate": false,
+      "pay_source": "UNFPA",
+      "pay_short": "Stipend (amount not published)",
+      "title_short": "UNFPA Intern",
+      "org_short": "UNFPA",
+      "needs": {
+        "education_ok": [
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_any": [
+          "English",
+          "French"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-004",
+      "title": "Regular Volunteer Programme - FAO Headquarters",
+      "org": "FAO",
+      "country": "Italy (Rome)",
+      "type": "Volunteer",
+      "paid": null,
+      "deadline": "2026-12-31",
+      "education": "Check posting",
+      "experience": "Check posting",
+      "url": "https://unvacancies.org/jobs/call-for-expression-of-interest-fao-regular-volunteer-programme-for-fao-headquarters-hq--2601985",
+      "score": 55,
+      "reasons": [
+        "Found on an aggregator, official FAO link not yet verified (0)",
+        "No fee (+25)",
+        "Domain not verified (0)",
+        "Visa not stated (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "needs_check",
+      "note": "Open to national or international applicants, up to 6 months. Verify on fao.org before listing.",
+      "safety": "Italy: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Volunteer",
+      "country_code": "IT",
+      "checked_on": "2026-11-19"
+    },
+    {
+      "id": "HJ-005",
+      "title": "Cabin Crew",
+      "org": "Emirates",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "score": 95,
+      "status": "pass",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-11-26",
+      "pay_text": "About AED 11,200/month (~US$3,100), tax-free, plus free shared housing",
+      "pay_is_estimate": false,
+      "pay_short": "~US$3,100/month",
+      "title_short": "Cabin Crew",
+      "org_short": "Emirates",
+      "pro": true
+    },
+    {
+      "id": "HJ-006",
+      "title": "Cabin Crew",
+      "org": "Qatar Airways",
+      "country": "Qatar (Doha)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling (per recruitment event)",
+      "score": 80,
+      "status": "portal",
+      "safety": "Qatar: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Hiring site",
+      "country_code": "QA",
+      "checked_on": "2026-11-24",
+      "pay_text": "About QAR 8,000-10,000/month (~US$2,200-2,750), tax-free, plus housing",
+      "pay_is_estimate": true,
+      "pay_short": "~US$2,200-2,750/month",
+      "title_short": "Cabin Crew",
+      "org_short": "Qatar Airways",
+      "pro": true
+    },
+    {
+      "id": "HJ-007",
+      "title": "Ausbildung 2027 - IT specialist for application development (Fachinformatiker/in)",
+      "org": "Employer via Make it in Germany (Federal Employment Agency)",
+      "country": "Germany (Gottingen)",
+      "type": "Paid vocational training",
+      "paid": true,
+      "deadline": "Not stated",
+      "score": 90,
+      "status": "pass_with_condition",
+      "safety": "Germany: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "checked_on": "2026-11-26",
+      "pay_text": "About EUR 1,100-1,200/month in year 1 (legal minimum EUR 724)",
+      "pay_is_estimate": true,
+      "pay_short": "~€1,100/month",
+      "title_short": "IT Apprentice",
+      "org_short": "German employer",
+      "pro": true
+    },
+    {
+      "id": "HJ-008",
+      "title": "Public Information Intern",
+      "org": "UN Department of Global Communications",
+      "country": "USA (New York)",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2026-11-22",
+      "education": "Final year Bachelor's in journalism/communication or related",
+      "experience": "None",
+      "url": "https://unvacancies.org/jobs/public-information-intern-N-287218",
+      "score": null,
+      "reasons": [],
+      "status": "excluded",
+      "note": "Fails filter: closes in 3 days (needs 7+).",
+      "safety": "USA: not rated (the US State Department rates other countries, not the USA)",
+      "region": "Americas",
+      "type_simple": "Internship",
+      "country_code": "US",
+      "checked_on": "2026-11-19",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary"
+    },
+    {
+      "id": "HJ-009",
+      "title": "People & Culture Officer (International UN Volunteer)",
+      "org": "UNV",
+      "country": "Hungary (Budapest)",
+      "type": "Volunteer (allowance)",
+      "paid": true,
+      "deadline": "2026-11-25",
+      "education": "Check posting",
+      "experience": "Check posting",
+      "url": "https://app.unv.org/opportunities/1784888021273858",
+      "score": null,
+      "reasons": [],
+      "status": "excluded",
+      "note": "Fails filter: closes in 6 days (needs 7+).",
+      "safety": "Hungary: not checked",
+      "region": "Europe",
+      "type_simple": "Volunteer",
+      "country_code": "HU",
+      "checked_on": "2026-11-19"
+    },
+    {
+      "id": "HJ-010",
+      "title": "UNICEF Internship Programme (many country offices incl. Africa)",
+      "org": "UNICEF",
+      "country": "Worldwide incl. Africa",
+      "type": "Paid internship",
+      "paid": true,
+      "deadline": "Rolling (each vacancy has its own)",
+      "education": "Undergraduate, graduate or recent graduate",
+      "experience": "None",
+      "url": "https://jobs.unicef.org",
+      "score": 80,
+      "reasons": [
+        "Official UNICEF careers (+30)",
+        "No fee (+25)",
+        "unicef.org domain (+20)",
+        "Visa help only sometimes (0)",
+        "Deadline per vacancy (+5)"
+      ],
+      "status": "portal",
+      "safety": "Varies by office: check the country",
+      "note": "Monthly stipend for all interns. Check each vacancy's deadline and language. Portal, not one job: no UNICEF internship open to Rwandans with 7+ days left was found on 24 Nov.",
+      "region": "Worldwide",
+      "type_simple": "Hiring site",
+      "country_code": null,
+      "checked_on": "2026-11-24",
+      "pay_text": "Monthly stipend (amount varies by country)",
+      "pay_is_estimate": false,
+      "pay_source": "UNICEF",
+      "pay_short": "Stipend",
+      "title_short": "UNICEF Intern",
+      "org_short": "UNICEF"
+    },
+    {
+      "id": "HJ-011",
+      "title": "Waiter/Waitress - ibis Styles Dragon Mart Dubai",
+      "org": "Accor",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid, non-office)",
+      "paid": true,
+      "deadline": "Not stated",
+      "education": "Not stated",
+      "experience": "Check posting",
+      "url": "https://careers.accor.com/global/en/job/waiter-waitress-in-ibis-styles-dragon-mart-dubai-dubai-united-arab-em-jid-55581",
+      "score": null,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Visa and flights claim seen only on a copy of the ad, not yet on official page (0)",
+        "No deadline (0)"
+      ],
+      "status": "removed",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "note": "Removed 2026-11-19: official job page shows \"page not found\" (job closed or taken down). Checked by Selemani.",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-11-19"
+    },
+    {
+      "id": "HJ-012",
+      "title": "Barista - Movenpick Hotel Jumeirah Beach",
+      "org": "Accor",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid, non-office)",
+      "paid": true,
+      "deadline": "Not stated",
+      "education": "Not stated",
+      "experience": "1-2 years in a 5-star hotel",
+      "url": "https://careers.accor.com/global/en/job/barista-in-moevenpick-hotel-jumeirah-beach-dubai-united-arab--jid-33390",
+      "score": null,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Visa not stated (0)",
+        "No deadline (0)"
+      ],
+      "status": "removed",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "note": "Removed 2026-11-19: official job page shows \"page not found\" (job closed or taken down). Checked by Selemani.",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-11-19"
+    },
+    {
+      "id": "HJ-013",
+      "title": "Hotel jobs (barista, waiter, room attendant) - Jumeirah Group",
+      "org": "Jumeirah",
+      "country": "UAE (Dubai)",
+      "type": "Employer careers portal",
+      "paid": true,
+      "deadline": "Per vacancy",
+      "education": "Per vacancy",
+      "experience": "Per vacancy",
+      "url": "https://www.jumeirah.com/careers",
+      "score": 75,
+      "reasons": [
+        "Official Jumeirah careers (+30)",
+        "No fee; Jumeirah warns all valid jobs are only on its site (+25)",
+        "jumeirah.com domain (+20)",
+        "Visa per vacancy (0)",
+        "Per vacancy (0)"
+      ],
+      "status": "portal",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "note": "Portal, not one job: list single vacancies from it.",
+      "region": "Gulf",
+      "type_simple": "Hiring site",
+      "country_code": "AE",
+      "checked_on": "2026-11-19",
+      "title_short": "Hotel jobs",
+      "org_short": "Jumeirah"
+    },
+    {
+      "id": "HJ-014",
+      "title": "Onboard hospitality jobs (waiter, galley, housekeeping)",
+      "org": "MSC Cruises",
+      "country": "Cruise ships (worldwide incl. Americas)",
+      "type": "Employer careers portal",
+      "paid": true,
+      "deadline": "Per vacancy",
+      "education": "Per vacancy",
+      "experience": "Some entry-level roles",
+      "url": "https://careers.msccruises.com",
+      "score": 80,
+      "reasons": [
+        "Official MSC careers (+30)",
+        "No recruitment fees, stated by MSC (+25)",
+        "msccruises.com domain (+20)",
+        "Seafarer documents per role (0)",
+        "Per vacancy (+5)"
+      ],
+      "status": "portal",
+      "safety": "Ship-based",
+      "note": "Non-South African nationals apply directly on the MSC careers site; there is no fee to apply.",
+      "region": "Cruise ships",
+      "type_simple": "Hiring site",
+      "country_code": null,
+      "checked_on": "2026-11-19",
+      "title_short": "Cruise ship jobs",
+      "org_short": "MSC Cruises"
+    },
+    {
+      "id": "HJ-015",
+      "title": "Shipboard jobs",
+      "org": "Royal Caribbean Group",
+      "country": "Cruise ships (Americas, Caribbean, worldwide)",
+      "type": "Employer careers portal",
+      "paid": true,
+      "deadline": "Per vacancy",
+      "education": "Per vacancy",
+      "experience": "Per vacancy",
+      "url": "https://careers.royalcaribbeangroup.com/ship/",
+      "score": 75,
+      "reasons": [
+        "Official careers site (+30)",
+        "No fee (+25)",
+        "Official domain (+20)",
+        "Not checked (0)",
+        "Per vacancy (0)"
+      ],
+      "status": "portal",
+      "safety": "Ship-based",
+      "note": "Check which roles accept applicants from Rwanda.",
+      "region": "Cruise ships",
+      "type_simple": "Hiring site",
+      "country_code": null,
+      "checked_on": "2026-11-19",
+      "title_short": "Cruise ship jobs",
+      "org_short": "Royal Caribbean"
+    },
+    {
+      "id": "HJ-016",
+      "title": "Bar Waiter - Nova Maldives",
+      "org": "Nova Maldives",
+      "country": "Maldives",
+      "type": "Job (paid, non-office)",
+      "paid": true,
+      "deadline": "Not stated",
+      "education": "Not stated",
+      "experience": "1-2 years in a luxury resort",
+      "url": "https://www.careers-page.com/nova-maldives/job/RYY7989R",
+      "score": null,
+      "reasons": [
+        "Resort's own job page on a hiring platform (+20)",
+        "No fee (+25)",
+        "Domain is a hiring platform, not the resort (0)",
+        "Employer must get Maldives Employment Approval (+15)",
+        "No deadline (+5)"
+      ],
+      "status": "removed",
+      "safety": "Maldives: not checked",
+      "note": "Removed 2026-11-19: official job page shows \"page not found\" (job closed or taken down). Checked by Selemani.",
+      "region": "Asia",
+      "type_simple": "Job",
+      "country_code": "MV",
+      "checked_on": "2026-11-19"
+    },
+    {
+      "id": "HJ-017",
+      "title": "African Development Bank Internship 2027 (Session 1)",
+      "org": "AfDB",
+      "country": "Cote d'Ivoire (Abidjan) / remote",
+      "type": "Paid internship",
+      "paid": true,
+      "deadline": "2026-10-12 (closed)",
+      "education": "Master's student or within 1 year of a master's",
+      "experience": "None",
+      "url": "https://www.impactpool.org/jobs/1238973",
+      "score": null,
+      "reasons": [],
+      "status": "excluded",
+      "safety": "Cote d'Ivoire: not checked",
+      "note": "Fails filter: closed, and needs a master's. Watch for Session 2.",
+      "region": "Africa",
+      "type_simple": "Internship",
+      "country_code": "CI",
+      "checked_on": "2026-11-19"
+    },
+    {
+      "id": "HJ-018",
+      "title": "African Union Youth Volunteer Corps (13th cohort)",
+      "org": "African Union Commission",
+      "country": "AU member states",
+      "type": "Volunteer (stipend)",
+      "paid": true,
+      "deadline": "2026-04-26 (closed)",
+      "education": "Post-secondary qualification",
+      "experience": "1 year volunteer + 1 year work (per a secondary source)",
+      "url": "https://jobs.au.int/job/African-Union-Youth-Volunteer-Corps-%28AU-YVC%29/2949-en_US",
+      "score": null,
+      "reasons": [],
+      "status": "watchlist",
+      "safety": "Varies by country",
+      "note": "Closed for 2026. Watch for the next call (usually March-April).",
+      "region": "Africa",
+      "type_simple": "Volunteer",
+      "country_code": null,
+      "checked_on": "2026-11-19"
+    },
+    {
+      "id": "HJ-019",
+      "title": "Administrative Support Intern (6 months)",
+      "org": "UNDP Ghana",
+      "country": "Ghana (Accra)",
+      "type": "Internship",
+      "paid": null,
+      "deadline": "2026-12-02",
+      "education": "Final year of first degree, postgraduate student, or graduated within 1 year",
+      "experience": "None",
+      "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38124",
+      "score": 85,
+      "reasons": [
+        "UNDP's official hiring system (+30)",
+        "No fee: UNDP never charges (+25)",
+        "UNDP's own job portal (+20)",
+        "Visa not stated (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Closed on 2 Dec 2026. Open to all nationalities. Records, data entry and logistics in the Operations Unit. UNDP interns normally get a stipend, but this notice gives no amount: confirm before accepting.",
+      "safety": "Ghana: not checked",
+      "region": "Africa",
+      "type_simple": "Internship",
+      "country_code": "GH",
+      "checked_on": "2026-11-26",
+      "pay_text": "Monthly stipend (amount set by UNDP for Ghana, not published)",
+      "pay_is_estimate": false,
+      "pay_source": "UNDP internship policy",
+      "pay_short": "Stipend (amount not published)",
+      "title_short": "Admin Intern",
+      "org_short": "UNDP",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-020",
+      "title": "Internship - Partnerships Team, WFP London Global Office (JR128640)",
+      "org": "World Food Programme (WFP)",
+      "country": "UK (London)",
+      "type": "Paid internship",
+      "paid": true,
+      "deadline": "2026-12-07",
+      "score": 85,
+      "status": "pass",
+      "safety": "UK: not checked",
+      "region": "Europe",
+      "type_simple": "Internship",
+      "country_code": "GB",
+      "checked_on": "2026-11-26",
+      "pay_text": "Up to US$1,000/month stipend + medical insurance",
+      "pay_is_estimate": false,
+      "pay_short": "Up to US$1,000/month",
+      "title_short": "Partnerships Intern",
+      "org_short": "WFP",
+      "pro": true
+    },
+    {
+      "id": "HJ-021",
+      "title": "UNHCR Internship Programme",
+      "org": "UNHCR (UN Refugee Agency)",
+      "country": "Worldwide incl. Africa",
+      "type": "Paid internship",
+      "paid": true,
+      "deadline": "Rolling (each vacancy has its own)",
+      "education": "Current undergraduate/graduate student, or graduated within 2 years",
+      "experience": "None",
+      "url": "https://www.unhcr.org/internships",
+      "score": null,
+      "reasons": [
+        "Official UNHCR site (+30)",
+        "No fee: UNHCR says it never charges at any stage (+25)",
+        "unhcr.org domain (+20)",
+        "Visa help seen only on secondary sites (0)",
+        "Deadline per vacancy (+5)"
+      ],
+      "status": "portal",
+      "note": "Needs English at B2 or higher. Intern must arrange own medical insurance. Stipend and return travel reported by secondary sites; confirm on each vacancy. Official page blocked automatic checking: open it once by hand. No single UNHCR vacancy fitting the filter was found on 24 Nov: list single vacancies from here when they open.",
+      "safety": "Varies by office: check the country",
+      "region": "Worldwide",
+      "type_simple": "Hiring site",
+      "country_code": null,
+      "checked_on": "2026-11-24",
+      "pay_text": "Stipend and return travel (amount varies)",
+      "pay_is_estimate": true,
+      "pay_source": "Secondary sites; confirm on vacancy",
+      "pay_short": "Stipend",
+      "title_short": "UNHCR Intern",
+      "org_short": "UNHCR"
+    },
+    {
+      "id": "HJ-022",
+      "title": "WHO Global Internship Programme",
+      "org": "World Health Organization (WHO)",
+      "country": "Worldwide (Geneva HQ, regional and country offices)",
+      "type": "Internship (living allowance)",
+      "paid": true,
+      "deadline": "Rolling (each vacancy has its own)",
+      "education": "3+ years of Bachelor's study done; enrolled, or graduated within 18 months; field related to WHO's work",
+      "experience": "None",
+      "url": "https://www.who.int/careers/internships",
+      "score": null,
+      "reasons": [
+        "Official WHO careers (+30)",
+        "No fee (+25)",
+        "who.int domain (+20)",
+        "Visa not stated (0)",
+        "Deadline per vacancy (+5)"
+      ],
+      "status": "portal",
+      "note": "Age 20+. Living allowance for interns who need it (amount in each vacancy), plus medical and accident insurance. Travel is the intern's own. Apply only through WHO's Stellis system. No single WHO vacancy fitting the filter was found on 24 Nov: list single vacancies from here when they open.",
+      "safety": "Varies by office: check the country",
+      "region": "Worldwide",
+      "type_simple": "Hiring site",
+      "country_code": null,
+      "checked_on": "2026-11-24",
+      "pay_note": "Living allowance if needed; amount per vacancy",
+      "pay_text": "Living allowance if you need it (amount in each vacancy)",
+      "pay_is_estimate": false,
+      "pay_source": "WHO internship page",
+      "pay_short": "Allowance if needed",
+      "title_short": "WHO Intern",
+      "org_short": "WHO"
+    },
+    {
+      "id": "HJ-023",
+      "title": "Stagiaire réintégration (Reintegration Intern, 3 months)",
+      "org": "IOM (UN Migration)",
+      "country": "Morocco (Rabat)",
+      "type": "Internship",
+      "paid": null,
+      "deadline": "2026-12-08",
+      "education": "Bachelor's in social/political sciences, international relations, development, migration, law or related",
+      "experience": "None",
+      "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24248",
+      "score": 85,
+      "reasons": [
+        "IOM's official e-Recruitment system (+30)",
+        "No fee (+25)",
+        "IOM's own job portal (+20)",
+        "Visa: support letter only (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Open to all nationalities. Most IOM interns get a monthly allowance; this notice does not state the amount, so confirm. Title is French: French likely useful.",
+      "safety": "Morocco: not checked",
+      "region": "Africa",
+      "type_simple": "Internship",
+      "country_code": "MA",
+      "checked_on": "2026-11-26",
+      "pay_text": "Small monthly allowance (amount not published)",
+      "pay_is_estimate": false,
+      "pay_source": "IOM internship page",
+      "pay_short": "Allowance (amount not published)",
+      "title_short": "Reintegration Intern",
+      "org_short": "IOM",
+      "needs": {
+        "education_ok": [
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "fields_ok": [
+          "social",
+          "law"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "French is useful"
+        ]
+      }
+    },
+    {
+      "id": "HJ-024",
+      "title": "International UN Volunteer (incl. Youth assignments)",
+      "org": "UNV (UN Volunteers)",
+      "country": "Worldwide incl. Africa",
+      "type": "Volunteer (living allowance)",
+      "paid": true,
+      "deadline": "Rolling (each assignment has its own)",
+      "education": "Per assignment",
+      "experience": "Youth category: 1+ month",
+      "url": "https://app.unv.org/",
+      "score": null,
+      "reasons": [
+        "Official UNV platform (+30)",
+        "No fee (+25)",
+        "unv.org domain (+20)",
+        "Visa not stated (0)",
+        "Deadline per assignment (+5)"
+      ],
+      "status": "portal",
+      "note": "Monthly Volunteer Living Allowance (not a salary); UNV conditions of service list travel and medical coverage. Register a profile and join the Global Talent Pool first. Assignments 3-48 months. Check each deadline is 7+ days away. No single UNV vacancy fitting the filter was found on 24 Nov: list single vacancies from here when they open.",
+      "safety": "Varies by country",
+      "region": "Worldwide",
+      "type_simple": "Hiring site",
+      "country_code": null,
+      "checked_on": "2026-11-24",
+      "pay_text": "Monthly Volunteer Living Allowance (varies by country)",
+      "pay_is_estimate": false,
+      "pay_source": "UNV",
+      "pay_short": "Living allowance",
+      "title_short": "UN Volunteer",
+      "org_short": "UNV"
+    },
+    {
+      "id": "HJ-025",
+      "title": "AUC Internship Program (50 places)",
+      "org": "African Union Commission",
+      "country": "Ethiopia (Addis Ababa)",
+      "type": "Internship (unpaid)",
+      "paid": false,
+      "deadline": "2026-12-31",
+      "education": "Final year of Bachelor's, or Bachelor's/Master's holder",
+      "experience": "None",
+      "url": "https://jobs.au.int/The%20African%20Union%20Commiss/job/Internship-Program/765006702",
+      "score": 100,
+      "reasons": [
+        "Official AU careers (+30)",
+        "No fee (+25)",
+        "au.int domain (+20)",
+        "AU helps with entry and residence visas (+15)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Unpaid: travel, housing, living costs and medical insurance are the intern's own. AU citizens only, max age 32. 3 months, renewable once. AU CV template is mandatory.",
+      "safety": "Ethiopia: Level 3 (Reconsider travel)",
+      "region": "Africa",
+      "type_simple": "Internship",
+      "country_code": "ET",
+      "checked_on": "2026-11-26",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "AU Intern",
+      "org_short": "African Union",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "age_max": 32,
+        "languages_any": [
+          "English",
+          "French"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "CV on the African Union template"
+        ]
+      }
+    },
+    {
+      "id": "HJ-026",
+      "title": "Cabin Crew (assessment days)",
+      "org": "Etihad Airways",
+      "country": "UAE (Abu Dhabi)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "score": null,
+      "status": "portal",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Hiring site",
+      "country_code": "AE",
+      "checked_on": "2026-11-24",
+      "pay_text": "About AED 10,000/month (~US$2,700), tax-free, plus free housing",
+      "pay_is_estimate": true,
+      "pay_short": "~US$2,700/month",
+      "title_short": "Cabin Crew",
+      "org_short": "Etihad",
+      "pro": true
+    },
+    {
+      "id": "HJ-027",
+      "title": "Cabin Crew (Talent Community)",
+      "org": "flydubai",
+      "country": "UAE (Dubai)",
+      "type": "Employer careers portal",
+      "paid": true,
+      "deadline": "No open vacancy now",
+      "score": 75,
+      "status": "portal",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Hiring site",
+      "country_code": "AE",
+      "checked_on": "2026-11-24",
+      "pay_text": "About AED 12,700/month (~US$3,450): AED 8,275 base package + about AED 4,500 flying pay",
+      "pay_is_estimate": true,
+      "pay_short": "~US$3,450/month",
+      "title_short": "Cabin Crew",
+      "org_short": "flydubai",
+      "pro": true
+    },
+    {
+      "id": "HJ-028",
+      "title": "Au pair stay with a German host family (6-12 months)",
+      "org": "German Embassy Kigali (official visa route)",
+      "country": "Germany",
+      "type": "Au pair (cultural exchange)",
+      "paid": true,
+      "deadline": "Rolling (book an embassy appointment)",
+      "education": "Not required",
+      "experience": "None",
+      "url": "https://kigali.diplo.de/rw-en/service/2800406-2800406",
+      "score": 90,
+      "reasons": [
+        "Official German Embassy Kigali (+30)",
+        "No recruiter fee needed; only visa fee 75 EUR (+25)",
+        "diplo.de domain (+20)",
+        "Official au pair visa (+15)",
+        "No deadline (0)"
+      ],
+      "status": "portal",
+      "note": "Age 18-27 and German A1 (certificate under 12 months old). Pocket money 280 EUR/month plus at least 70 EUR for a German course. Contract on the Federal Employment Agency template. Plan about 3 months processing; an earlier embassy notice mentioned a waiting list. Never pay an agent for a 'job'. This is an official route, not one job: users must find a host family themselves.",
+      "safety": "Germany: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Hiring site",
+      "country_code": "DE",
+      "checked_on": "2026-11-24",
+      "pay_note": "280 EUR/month pocket money + room and board",
+      "pay_text": "EUR 280/month pocket money + EUR 70 for German course + free room and food",
+      "pay_is_estimate": false,
+      "pay_source": "German Embassy Kigali",
+      "pay_short": "€280/month + room & food",
+      "title_short": "Au pair",
+      "org_short": "German host family"
+    },
+    {
+      "id": "HJ-029",
+      "title": "weltwärts South-North volunteer service",
+      "org": "weltwärts (German Federal Ministry programme)",
+      "country": "Germany",
+      "type": "Volunteer",
+      "paid": null,
+      "deadline": "No open call found",
+      "education": "Secondary school, vocational training, or higher education",
+      "experience": "None",
+      "url": "https://www.weltwaerts.de/en/programme-volunteers.html",
+      "score": null,
+      "reasons": [],
+      "status": "watchlist",
+      "note": "6-18 months volunteering in Germany (education, health, environment, culture). Rwanda-Rhineland-Palatinate partnership places Rwandans aged 18-28 but says no openings now (rlp-ruanda.de).",
+      "safety": "Germany: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Volunteer",
+      "country_code": "DE",
+      "checked_on": "2026-11-24"
+    },
+    {
+      "id": "HJ-030",
+      "title": "Commonwealth Secretariat internships",
+      "org": "Commonwealth Secretariat",
+      "country": "UK (London)",
+      "type": "Paid internship",
+      "paid": true,
+      "deadline": "2026 calls closed (were Apr-May 2026)",
+      "education": "Per vacancy",
+      "experience": "Per vacancy",
+      "url": "https://thecommonwealth.org/jobs",
+      "score": null,
+      "reasons": [],
+      "status": "watchlist",
+      "note": "Rwanda is a Commonwealth member. 2026 interns were paid about GBP 530/week (secondary source). Watch for the 2027 calls around March-May.",
+      "safety": "UK: not checked",
+      "region": "Europe",
+      "type_simple": "Internship",
+      "country_code": "GB",
+      "checked_on": "2026-11-24"
+    },
+    {
+      "id": "HJ-031",
+      "title": "ILO Internship roster",
+      "org": "ILO",
+      "country": "Switzerland (Geneva) and field offices",
+      "type": "Paid internship",
+      "paid": true,
+      "deadline": "Roster opens 2-3 times a year",
+      "education": "Master's student or within 1 year of a Master's",
+      "experience": "None",
+      "url": "https://jobs.ilo.org/content/Internships/",
+      "score": null,
+      "reasons": [],
+      "status": "excluded",
+      "note": "Fails filter: needs a Master's.",
+      "safety": "Varies",
+      "region": "Europe",
+      "type_simple": "Internship",
+      "country_code": "CH",
+      "checked_on": "2026-11-24"
+    },
+    {
+      "id": "HJ-032",
+      "title": "Cabin Crew (Kigali open day)",
+      "org": "RwandAir",
+      "country": "Rwanda (Kigali)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Open day was June 2026 (closed)",
+      "education": "Senior Six",
+      "experience": "None",
+      "url": "https://www.rwandair.com/connect-with-us/careers/cabin-crew/",
+      "score": null,
+      "reasons": [],
+      "status": "excluded",
+      "note": "Fails filter: based in Kigali, not abroad, and the open day is closed. Useful local experience for Gulf airline applications later.",
+      "safety": "Rwanda (home)",
+      "region": "Africa",
+      "type_simple": "Job",
+      "country_code": "RW",
+      "checked_on": "2026-11-24"
+    },
+    {
+      "id": "HJ-033",
+      "title": "Legal Affairs Intern (Codification Division)",
+      "org": "United Nations Secretariat (Office of Legal Affairs)",
+      "country": "USA (New York)",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2026-12-10",
+      "education": "Final year of Bachelor's, graduate student, or recent graduate (law or related)",
+      "experience": "None",
+      "url": "https://careers.un.org/jobSearchDescription/286490?language=en",
+      "score": 85,
+      "reasons": [
+        "Official UN Careers (+30)",
+        "No fee (+25)",
+        "un.org domain (+20)",
+        "Visa: intern arranges own (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Open to all nationalities. 2-6 months. Unpaid: travel, visa and living costs are the intern's own.",
+      "safety": "USA: not rated (the US State Department rates other countries, not the USA)",
+      "region": "Americas",
+      "type_simple": "Internship",
+      "country_code": "US",
+      "checked_on": "2026-11-24",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "Legal Intern",
+      "org_short": "UN",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "fields_ok": [
+          "law"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-034",
+      "title": "Call for Expression of Interest – Internship Programme for Africa (RAF)",
+      "org": "FAO (Food and Agriculture Organization of the UN)",
+      "country": "Various African countries",
+      "type": "Internship (stipend)",
+      "paid": true,
+      "deadline": "2026-12-31",
+      "education": "University student or recent graduate",
+      "experience": "None",
+      "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2601980",
+      "score": 100,
+      "reasons": [
+        "Official FAO careers (+30)",
+        "No fee (+25)",
+        "fao.org domain (+20)",
+        "UN internship, visa support (+15)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Ages 21–30. Field of study must fit FAO's work (agriculture, food, nutrition, economics, statistics, communication, etc.). 3 to 11 months. FAO pays a stipend if no university or sponsor pays you.",
+      "safety": "Depends on the country office",
+      "region": "Africa",
+      "type_simple": "Internship",
+      "country_code": "",
+      "checked_on": "2026-11-26",
+      "pay_text": "Monthly stipend (amount not published) if not sponsored",
+      "pay_is_estimate": false,
+      "pay_source": "FAO vacancy 2601980",
+      "pay_short": "Stipend (amount not published)",
+      "title_short": "FAO Africa Intern",
+      "org_short": "FAO",
+      "requirements": [
+        "Enrolled in a university degree, or a recent graduate",
+        "Field of study relevant to FAO's work",
+        "Working knowledge of English or French (or another FAO language)",
+        "Aged 21 to 30",
+        "Never did an FAO internship before"
+      ],
+      "needs": {
+        "education_ok": [
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "age_max": 30,
+        "languages_any": [
+          "English",
+          "French"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "FAO online profile (jobs.fao.org)"
+        ]
+      }
+    },
+    {
+      "id": "HJ-035",
+      "title": "Waiter/Waitress",
+      "org": "Swissôtel Al Ghurair (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Hospitality experience preferred",
+      "url": "https://careers.accor.com/global/en/job/waiter-waitress-in-swissotel-al-ghurair-dubai-united-arab-emirates-jid-81023",
+      "score": 95,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer covers visa and flights for hires from abroad (+15)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF90646B. Full-time, permanent. The hotel says it covers visa costs and flights for selected candidates from abroad. No closing date shown: apply soon.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-11-26",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for Accor entry-level roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Swissôtel Dubai",
+      "requirements": [
+        "Hospitality experience preferred",
+        "Good customer service",
+        "Arabic, French or Russian is a plus",
+        "Able to get a UAE work visa (the hotel pays visa and flights)"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "Any hospitality or customer service experience helps"
+        ]
+      }
+    },
+    {
+      "id": "HJ-036",
+      "title": "Waiter/Waitress",
+      "org": "Pullman Dubai Jumeirah Lakes Towers (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Not stated",
+      "url": "https://careers.accor.com/global/en/job/waiter-waitress-in-pullman-dubai-jumeirah-lakes-towers-hotel-and-resi-jid-74711",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF85354D. Full-time, permanent. Needs average English and basic food and drink knowledge. No closing date shown: apply soon.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-11-26",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for Accor entry-level roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Pullman Dubai",
+      "requirements": [
+        "Average English (reading, writing, speaking)",
+        "Basic food and drink knowledge",
+        "Good communication with guests",
+        "Neat, professional appearance"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-037",
+      "title": "Gulf job board (Oman, UAE, Qatar, Saudi Arabia, Kuwait, Bahrain)",
+      "org": "Bayt.com",
+      "country": "Gulf countries",
+      "type": "Job board",
+      "paid": true,
+      "deadline": "Per vacancy",
+      "education": "Per vacancy",
+      "experience": "Per vacancy",
+      "url": "https://www.bayt.com/en/oman/jobs/",
+      "score": 60,
+      "reasons": [
+        "Large, known Gulf job board (+20)",
+        "Free to apply (+25)",
+        "Bayt.com domain (+15)",
+        "Visa per vacancy (0)",
+        "Per vacancy (0)"
+      ],
+      "status": "portal",
+      "note": "Many ads are for people already living in the Gulf, ask for Arabic, or come from recruitment agencies. Skip ads that say 'currently based in Oman/UAE', and never pay an agency. Checked 26 Nov: the Oman ads seen did not accept applicants from abroad.",
+      "safety": "Varies by country",
+      "region": "Gulf",
+      "type_simple": "Hiring site",
+      "country_code": "OM",
+      "checked_on": "2026-11-26",
+      "title_short": "Gulf job board",
+      "org_short": "Bayt.com"
+    },
+    {
+      "id": "HJ-038",
+      "title": "Worldwide job search engine",
+      "org": "Indeed",
+      "country": "Worldwide (mostly USA)",
+      "type": "Job board",
+      "paid": true,
+      "deadline": "Per vacancy",
+      "education": "Per vacancy",
+      "experience": "Per vacancy",
+      "url": "https://www.indeed.com/",
+      "score": 55,
+      "reasons": [
+        "Large, known job site (+20)",
+        "Free to apply (+25)",
+        "indeed.com domain (+10)",
+        "Most jobs need a work permit you do not have (0)",
+        "Per vacancy (0)"
+      ],
+      "status": "portal",
+      "note": "Most indeed.com jobs are for people already allowed to work in the USA. Search with words like 'visa sponsorship', and always open the employer's own site before applying. Never pay to apply.",
+      "safety": "Varies by country",
+      "region": "Worldwide",
+      "type_simple": "Hiring site",
+      "country_code": null,
+      "checked_on": "2026-11-26",
+      "title_short": "Job search engine",
+      "org_short": "Indeed"
+    },
+    {
+      "id": "HJ-039",
+      "title": "Waiter",
+      "org": "Grand Mercure Dubai City (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "High school diploma",
+      "experience": "Preferred, not required",
+      "url": "https://careers.accor.com/job/waiter-in-grand-mercure-dubai-city-dubai-united-arab-emirate-jid-86507",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF96525H. Full-time, permanent. No closing date shown: apply soon.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Grand Mercure Dubai",
+      "requirements": [
+        "High school diploma or equivalent",
+        "Restaurant or hotel experience preferred",
+        "Good communication and customer service",
+        "Basic food and drink menu knowledge"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-040",
+      "title": "Waiter/Waitress",
+      "org": "Pullman Dubai Jumeirah Lakes Towers (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "About 1 year preferred; freshers considered",
+      "url": "https://careers.accor.com/job/waiter-waitress-in-pullman-dubai-jumeirah-lakes-towers-hotel-and-resi-jid-86707",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF96700X. Full-time, permanent. A second Pullman JLT waiter vacancy (separate from HJ-036). No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Pullman Dubai",
+      "requirements": [
+        "1 year in a 4-5 star hotel preferred (strong freshers considered)",
+        "Hospitality diploma preferred",
+        "Good English; another language is a plus"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-041",
+      "title": "Waiter/Waitress",
+      "org": "Novotel Suites Mall Avenue Dubai (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Hospitality diploma or degree",
+      "experience": "1–3 years in hotels",
+      "url": "https://careers.accor.com/global/en/job/waiter-waitress-in-novotel-suites-mall-avenue-dubai-dubai-united-arab-jid-67477",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF79765K. Full-time, permanent. Needs at least 1 year of hotel experience. No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Novotel Dubai",
+      "requirements": [
+        "1–3 years in a 4-5 star hotel",
+        "Hospitality diploma or degree",
+        "Confident spoken English"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ],
+        "experience_min_years": 1
+      }
+    },
+    {
+      "id": "HJ-042",
+      "title": "Waiter/Waitress",
+      "org": "Swissôtel Al Murooj Dubai (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Not stated",
+      "url": "https://careers.accor.com/global/en/job/waiter-waitress-in-swissotel-al-murooj-dubai-dubaj-united-arab-emirat-jid-76703",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF87064Y. Full-time, permanent. Downtown Dubai. No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Swissôtel Dubai",
+      "requirements": [
+        "Food, drink and allergen knowledge",
+        "Cashier duties",
+        "Good communication; able to work under pressure"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-043",
+      "title": "Waiter/Waitress",
+      "org": "Mövenpick Grand Al Bustan Dubai (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Not stated",
+      "url": "https://careers.accor.com/global/en/job/waiter-waitress-in-moevenpick-grand-al-bustan-dubai-dubai-united-arab-jid-50195",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF62724H. Full-time, permanent. No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Mövenpick Dubai",
+      "requirements": [
+        "Service-focused personality and love of food and drink",
+        "Good people and communication skills",
+        "Similar experience is a plus"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-044",
+      "title": "Room Attendant",
+      "org": "Hyde Hotel Dubai (Accor / Ennismore)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Some housekeeping experience",
+      "url": "https://careers.accor.com/global/en/job/room-attendant-in-hyde-hotel-dubai-dubai-united-arab-emirates-jid-87233",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF97238L. Full-time, permanent. Cleaning guest rooms. No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Room Attendant",
+      "org_short": "Hyde Dubai",
+      "requirements": [
+        "Some hotel housekeeping experience",
+        "Basic English",
+        "Able to lift about 11 kg and stand for long periods",
+        "Shifts, weekends and holidays"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-045",
+      "title": "Room Attendant",
+      "org": "Banyan Tree Dubai (Accor)",
+      "country": "UAE (Dubai)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "High school diploma preferred",
+      "experience": "Not stated",
+      "url": "https://careers.accor.com/global/en/job/room-attendant-in-banyan-tree-dubai-dubai-united-arab-emirates-jid-77456",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF87909W. Full-time, permanent. No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,200–3,300/month (~US$600–900) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$600–900/month (estimate)",
+      "title_short": "Room Attendant",
+      "org_short": "Banyan Tree Dubai",
+      "requirements": [
+        "High school diploma preferred",
+        "Housekeeping experience is a plus",
+        "Attention to detail",
+        "Able to lift moderate to heavy loads"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-046",
+      "title": "Room Attendant",
+      "org": "Swissôtel Corniche Park Towers Doha (Accor)",
+      "country": "Qatar (Doha)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Some cleaning experience",
+      "url": "https://careers.accor.com/job/room-attendant-in-swissotel-corniche-park-towers-doha-opening-dec-20-jid-77219",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based Qatar work visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF87663F. Full-time, permanent. No closing date shown.",
+      "safety": "Qatar: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "QA",
+      "checked_on": "2026-12-03",
+      "pay_text": "About QAR 1,800–2,800/month (~US$500–770) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in Qatar (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$500–770/month (estimate)",
+      "title_short": "Room Attendant",
+      "org_short": "Swissôtel Doha",
+      "requirements": [
+        "Previous cleaning experience; hotel experience preferred",
+        "Good English",
+        "Shifts, weekends and holidays",
+        "Physical stamina"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-047",
+      "title": "Room Attendant",
+      "org": "ibis Doha (Accor)",
+      "country": "Qatar (Doha)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Not stated",
+      "url": "https://careers.accor.com/job/room-attendant-in-ibis-doha-doha-qatar-jid-35365",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based Qatar work visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF49214O. Full-time, permanent. No closing date shown.",
+      "safety": "Qatar: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "QA",
+      "checked_on": "2026-12-03",
+      "pay_text": "About QAR 1,800–2,800/month (~US$500–770) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in Qatar (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$500–770/month (estimate)",
+      "title_short": "Room Attendant",
+      "org_short": "ibis Doha",
+      "requirements": [
+        "Housekeeping experience is a plus",
+        "Warm, caring personality",
+        "Good organisation and time management"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-048",
+      "title": "F&B Attendant",
+      "org": "Fairmont Ajman (Accor)",
+      "country": "UAE (Ajman)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "High school diploma",
+      "experience": "Not stated",
+      "url": "https://careers.accor.com/global/en/job/f-and-b-attendant-in-fairmont-ajman-ajman-united-arab-emirates-jid-84705",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF94705F. Full-time, permanent, entry level. Ajman is 30 minutes from Dubai. No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,000–3,000/month (~US$550–820) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$550–820/month (estimate)",
+      "title_short": "F&B Attendant",
+      "org_short": "Fairmont Ajman",
+      "requirements": [
+        "High school diploma (hospitality training preferred)",
+        "Similar experience is a plus",
+        "Good communication and grooming",
+        "Shifts, weekends and holidays"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-049",
+      "title": "F&B Attendant (In-Room Dining)",
+      "org": "Fairmont Ajman (Accor)",
+      "country": "UAE (Ajman)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Some F&B service experience",
+      "url": "https://careers.accor.com/job/f-and-b-attendant-in-room-dining-in-fairmont-ajman-ajman-united-arab-emirates-jid-70703",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based UAE employment visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF81913V. Full-time, permanent. Delivering meals to guest rooms. No closing date shown.",
+      "safety": "UAE: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "checked_on": "2026-12-03",
+      "pay_text": "About AED 2,000–3,000/month (~US$550–820) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in the UAE (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$550–820/month (estimate)",
+      "title_short": "Room Service",
+      "org_short": "Fairmont Ajman",
+      "requirements": [
+        "Food and drink service experience, ideally room service",
+        "Good communication",
+        "Evenings, weekends and holidays",
+        "Basic food safety knowledge"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-050",
+      "title": "Waiter/Waitress",
+      "org": "Pullman Doha (Accor)",
+      "country": "Qatar (Doha)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "Not stated",
+      "experience": "Not stated",
+      "url": "https://careers.accor.com/global/en/job/waiter-ress-in-doha-qatar-jid-34161",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based Qatar work visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF48050W. Full-time, permanent. No closing date shown.",
+      "safety": "Qatar: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "QA",
+      "checked_on": "2026-12-03",
+      "pay_text": "About QAR 1,800–2,800/month (~US$500–770) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in Qatar (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$500–770/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Pullman Doha",
+      "requirements": [
+        "Good written and spoken English",
+        "Good people and problem-solving skills",
+        "Guest-focused and organised"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-051",
+      "title": "Waiter/Waitress",
+      "org": "Raffles The Red Sea (Accor)",
+      "country": "Saudi Arabia (Umluj)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "High school diploma preferred",
+      "experience": "1–2 years",
+      "url": "https://careers.accor.com/global/en/job/waiter-waitress-raffles-the-red-sea-in-raffles-the-red-sea-umluj-saudi-arabia-jid-93819",
+      "score": 90,
+      "reasons": [
+        "Official Accor careers (+30)",
+        "No fee (+25)",
+        "accor.com domain (+20)",
+        "Employer-based Saudi work visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Ref REF103539H. Luxury island resort on Saudi Arabia's Red Sea coast, far from cities. This vacancy is open to all nationalities (a separate one is for Saudis only). No closing date shown.",
+      "safety": "Saudi Arabia: not checked",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "SA",
+      "checked_on": "2026-12-03",
+      "pay_text": "About SAR 2,500–3,500/month (~US$670–930) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in Saudi Arabia (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$670–930/month (estimate)",
+      "title_short": "Waiter",
+      "org_short": "Raffles Red Sea",
+      "requirements": [
+        "1–2 years in a similar role, ideally luxury hotels",
+        "High school diploma preferred",
+        "Strong English"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ],
+        "experience_min_years": 1
+      }
+    },
+    {
+      "id": "HJ-052",
+      "title": "Guest Experience Expert (front desk)",
+      "org": "Element by Marriott West Bay Doha",
+      "country": "Qatar (Doha)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "High school diploma preferred",
+      "experience": "None required",
+      "url": "https://careers.marriott.com/guest-experience-expert-element-west-bay-doha/job/25C0C69E22A7B2FE9BD9345B05E2BC2D",
+      "score": 90,
+      "reasons": [
+        "Official Marriott careers (+30)",
+        "No fee (+25)",
+        "marriott.com domain (+20)",
+        "Employer-based Qatar work visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Check-in, check-out and guest requests. Marriott shows no closing date: apply soon.",
+      "safety": "Qatar: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "QA",
+      "checked_on": "2026-12-03",
+      "pay_text": "About QAR 1,800–2,800/month (~US$500–770) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in Qatar (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$500–770/month (estimate)",
+      "title_short": "Front Desk",
+      "org_short": "Element Doha",
+      "requirements": [
+        "High school diploma preferred",
+        "No work experience required",
+        "Good English and a friendly manner"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-053",
+      "title": "Doorman",
+      "org": "The St. Regis Doha (Marriott)",
+      "country": "Qatar (Doha)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "High school diploma",
+      "experience": "None required",
+      "url": "https://careers.marriott.com/doorman/job/CD13356191CADFAA8A4103C930B29161",
+      "score": 90,
+      "reasons": [
+        "Official Marriott careers (+30)",
+        "No fee (+25)",
+        "marriott.com domain (+20)",
+        "Employer-based Qatar work visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Greeting guests and helping with luggage at a luxury hotel. No closing date shown: apply soon.",
+      "safety": "Qatar: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "QA",
+      "checked_on": "2026-12-03",
+      "pay_text": "About QAR 1,800–2,800/month (~US$500–770) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in Qatar (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$500–770/month (estimate)",
+      "title_short": "Doorman",
+      "org_short": "St. Regis Doha",
+      "requirements": [
+        "High school diploma",
+        "No work experience required",
+        "Good English; welcoming and helpful",
+        "On your feet all shift; lifting luggage"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-054",
+      "title": "Hostess",
+      "org": "Le Royal Méridien Doha (Marriott)",
+      "country": "Qatar (Doha)",
+      "type": "Job (paid)",
+      "paid": true,
+      "deadline": "Rolling",
+      "education": "High school diploma",
+      "experience": "None required",
+      "url": "https://careers.marriott.com/hostess/job/C271641B2C30649630AB6D1F90C2D4EB",
+      "score": 90,
+      "reasons": [
+        "Official Marriott careers (+30)",
+        "No fee (+25)",
+        "marriott.com domain (+20)",
+        "Employer-based Qatar work visa (+10)",
+        "Rolling, no fixed deadline (+5)"
+      ],
+      "status": "pass",
+      "note": "Greeting and seating restaurant guests. No closing date shown: apply soon.",
+      "safety": "Qatar: Level 3 (Reconsider travel)",
+      "region": "Gulf",
+      "type_simple": "Job",
+      "country_code": "QA",
+      "checked_on": "2026-12-03",
+      "pay_text": "About QAR 1,800–2,800/month (~US$500–770) — estimate, not published",
+      "pay_is_estimate": true,
+      "pay_source": "Estimate for entry-level hotel roles in Qatar (third-party salary data); the hotel does not publish pay",
+      "pay_short": "~US$500–770/month (estimate)",
+      "title_short": "Hostess",
+      "org_short": "Le Royal Méridien",
+      "requirements": [
+        "High school diploma",
+        "No work experience required",
+        "Good English and a friendly manner"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English"
+        ]
+      }
+    },
+    {
+      "id": "HJ-055",
+      "title": "Ausbildung 2027 - Hotel specialist (Hotelfachfrau/-mann)",
+      "org": "Dein Engel (Johann Schädler), Oberstaufen",
+      "country": "Germany (Oberstaufen, Bavaria)",
+      "type": "Paid vocational training",
+      "paid": true,
+      "deadline": "Not stated",
+      "score": 90,
+      "status": "pass_with_condition",
+      "safety": "Germany: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "checked_on": "2026-12-03",
+      "pay_text": "EUR 1,100 (year 1), 1,200 (year 2), 1,300 (year 3) per month, gross",
+      "pay_is_estimate": false,
+      "pay_short": "€1,100–1,300/month",
+      "title_short": "Hotel Apprentice",
+      "org_short": "Dein Engel",
+      "pro": true
+    },
+    {
+      "id": "HJ-056",
+      "title": "Ausbildung 2027 - Hotel specialist (Hotelfachfrau/-mann)",
+      "org": "A-ROSA Strandidyll Heringsdorf (Usedom)",
+      "country": "Germany (Heringsdorf, Usedom)",
+      "type": "Paid vocational training",
+      "paid": true,
+      "deadline": "Not stated",
+      "education": "School certificate; no degree needed",
+      "experience": "None",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208304327-S",
+      "score": 90,
+      "reasons": [
+        "Official German government portal (+30)",
+        "No fee (+25)",
+        "Official domain (+20)",
+        "Official vocational training visa route, Section 16a (+15)",
+        "No deadline shown (0)"
+      ],
+      "status": "pass_with_condition",
+      "note": "Ref 10000-1208304327-S. 3-year paid hotel training starting 2027 at a seaside resort. Affordable staff flat offered. Ad is in German; German (usually B1) is needed for the vocational school.",
+      "safety": "Germany: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "checked_on": "2026-12-03",
+      "pay_text": "Training pay (amount not in the ad)",
+      "pay_is_estimate": false,
+      "pay_source": "Employer's listing on Make it in Germany",
+      "pay_short": "Training pay (not stated)",
+      "title_short": "Hotel Apprentice",
+      "org_short": "A-ROSA Heringsdorf",
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "German at B1 level (usual for vocational school)",
+          "School-leaving certificate"
+        ]
+      }
+    },
+    {
+      "id": "HJ-057",
+      "title": "Ausbildung 2027 - Cook (Koch/Köchin)",
+      "org": "Hotel Meerane (Awad Deutsche Hotels), Saxony",
+      "country": "Germany (Meerane, Saxony)",
+      "type": "Paid vocational training",
+      "paid": true,
+      "deadline": "Not stated",
+      "education": "School certificate; no degree needed",
+      "experience": "None",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1206542882-S",
+      "score": 90,
+      "reasons": [
+        "Official German government portal (+30)",
+        "No fee (+25)",
+        "Official domain (+20)",
+        "Official vocational training visa route, Section 16a (+15)",
+        "No deadline shown (0)"
+      ],
+      "status": "pass_with_condition",
+      "note": "Ref 10000-1206542882-S. 3-year paid cook training starting 2027 at a 4-star hotel. Health certificate needed. Ad is in German; German (usually B1) is needed for the vocational school. Apply by email or post (details on the listing).",
+      "safety": "Germany: Level 2 (Exercise increased caution)",
+      "region": "Europe",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "checked_on": "2026-12-03",
+      "pay_text": "Training pay by the DEHOGA Saxony agreement (amount not in the ad)",
+      "pay_is_estimate": false,
+      "pay_source": "Employer's listing on Make it in Germany",
+      "pay_short": "Training pay (not stated)",
+      "title_short": "Cook Apprentice",
+      "org_short": "Hotel Meerane",
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "German at B1 level (usual for vocational school)",
+          "Health certificate"
+        ]
+      }
+    }
+  ],
+  "safety_note": "Safety = US State Department travel advisory level (written for US citizens, not foreign nationals). Gulf states were Level 3 'Reconsider travel' in 2026 due to the Iran conflict.",
+  "routes_not_open": [
+    {
+      "country": "South Korea",
+      "reason": "E-9 factory/farm visa (EPS) is open only to 17 partner countries (all Asian); E-2 teaching only for 7 English-speaking countries plus India. Rwanda is on neither list."
+    }
+  ],
+  "logo_policy": "No employer or UN logos: show country flag (from country_code) and the employer name. Logos can suggest a partnership, and UN emblems need written permission.",
+  "link_rule": "Every pass entry must link to one exact vacancy on the employer's official system. Programme or careers pages are status 'portal' and do not count as jobs.",
+  "pay_rule": "pay_text is shown on cards. If pay_is_estimate is true, the app must label it 'Estimate'. Never invent amounts.",
+  "visibility_rule": "Users see only status pass / pass_with_condition (main list) and portal (Hiring sites). Statuses removed, excluded, needs_check and watchlist are internal research records: never shown to users. Jobs whose deadline has passed show in 'Closed'.",
+  "profile_options": {
+    "education": {
+      "secondary": "Secondary school (S6) finished",
+      "uni_year1_2": "University, year 1 or 2",
+      "uni_final": "University, final year",
+      "bachelor_recent": "Bachelor's finished less than 1 year ago",
+      "bachelor_older": "Bachelor's finished more than 1 year ago",
+      "masters": "Master's (studying or finished)"
+    },
+    "field": {
+      "social": "Social sciences, politics, international relations, development",
+      "law": "Law",
+      "business": "Business, economics, finance",
+      "it": "IT, computer science",
+      "health": "Health, nursing, medicine",
+      "hospitality": "Hospitality, tourism",
+      "communication": "Communication, journalism",
+      "engineering": "Engineering",
+      "education": "Education",
+      "other": "Other / none"
+    },
+    "experience_years": {
+      "0": "None",
+      "1": "1 to 2 years",
+      "2": "More than 2 years",
+      "0.5": "Less than 1 year"
+    },
+    "languages": [
+      "English",
+      "French",
+      "Kiswahili",
+      "German"
+    ]
+  },
+  "pro_rule": "Jobs and hiring sites that pay about US$1,000/month or more are Pro: free users see title, employer, pay and deadline; the link, requirements and checklist are for Pro only."
+}

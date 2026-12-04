@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HanzeJobs - Real jobs abroad</title>
+  <meta name="description" content="Real jobs abroad for young Rwandans, checked on official sites.">
+  <meta name="theme-color" content="#FFF8EE">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="vendor/flag-icons/css/flag-icons.min.css?v=7.2.3">
+  <link rel="stylesheet" href="css/style.css?v=24">
+</head>
+<body>
+  <main class="wrap">
+    <!-- ===== Jobs ===== -->
+    <section id="view-jobs" aria-label="Jobs">
+      <header class="top">
+        <div class="top-row">
+          <a class="brand" href="#jobs"><img src="logo.svg" alt="" width="34" height="34">HanzeJobs</a>
+          <div class="acct" id="acct"></div>
+        </div>
+        <h1 class="home-title">Find work abroad</h1>
+        <p class="count" id="count" aria-live="polite">Loading jobs...</p>
+      </header>
+
+      <div class="home-tools">
+        <label class="search" for="q">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Search jobs, employers, countries" autocomplete="off" aria-label="Search jobs">
+        </label>
+
+        <nav class="chips" id="chips" aria-label="Filter jobs">
+          <a class="chip" href="#jobs" data-filter="">All</a>
+          <a class="chip" href="#foryou" data-filter="foryou" hidden>For you</a>
+          <a class="chip" href="#paid" data-filter="paid">Paid jobs</a>
+          <a class="chip" href="#internships" data-filter="internships">Internships</a>
+          <a class="chip" href="#training" data-filter="training">Training</a>
+          <a class="chip" href="#saved" data-filter="saved">Saved</a>
+        </nav>
+
+        <div class="controls">
+          <label class="sort-label" for="sort">Sort
+            <select class="region" id="sort">
+              <option value="closing">Closing soon</option>
+              <option value="newest">Newest</option>
+              <option value="pay">Highest pay</option>
+            </select>
+          </label>
+          <select class="region" id="region" aria-label="Region">
+            <option value="">All regions</option>
+          </select>
+        </div>
+      </div>
+
+      <a class="profile-cta" id="profile-cta" href="#q1" hidden>
+        <span class="cta-ico" aria-hidden="true">👋</span>
+        <span><strong>Tell us about you</strong> &ndash; see which jobs fit you <span class="cta-time">(1 minute)</span></span>
+        <span class="cta-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <ul class="list" id="jobs"></ul>
+
+      <a class="closed-link" id="closed-link" href="#closed">
+        <span id="closed-link-text">Closed jobs (0)</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    </section>
+
+    <!-- ===== Hiring sites ===== -->
+    <section id="view-sites" aria-label="Hiring sites" hidden>
+      <h1 class="view-title">Hiring sites</h1>
+      <p class="view-intro">Official careers sites, not one single job. Open the site and look for a current opening that fits you.</p>
+      <ul class="list" id="sites"></ul>
+    </section>
+
+    <!-- ===== Check an ad (scam check) ===== -->
+    <section id="view-check" aria-label="Check an ad" hidden>
+      <h1 class="view-title">Check an ad</h1>
+      <p class="view-intro">Got a job ad, a WhatsApp message or a link? Paste it here. We look for common scam signs.</p>
+      <div class="help-card check-card">
+        <label class="field-label" for="check-text">Job ad, message or link</label>
+        <textarea class="text-input check-input" id="check-text" rows="7" placeholder="Paste the ad, the message or the link here" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+        <p class="privacy">&#128274; The check runs on your phone. What you paste is not sent anywhere and not saved.</p>
+        <p class="field-error" id="check-error" role="alert" hidden></p>
+        <div class="row-btns check-btns">
+          <button type="button" class="btn" id="check-run">Check it</button>
+          <button type="button" class="btn outline" id="check-clear">Clear</button>
+        </div>
+      </div>
+      <div id="check-result" hidden></div>
+    </section>
+
+    <!-- ===== Help ===== -->
+    <section id="view-help" aria-label="Help" hidden>
+      <h1 class="view-title">Help</h1>
+      <p class="view-intro">How to stay safe, and how HanzeJobs checks each job.</p>
+
+      <div class="help-card alert">
+        <h3>🚫 Never pay for a job</h3>
+        <ul>
+          <li>Real employers do not ask you to pay to apply, for an interview, or to "secure" a job.</li>
+          <li>Do not pay an agent for a "job guarantee", a "visa fee" or "processing". If someone asks, it is a scam.</li>
+          <li>Apply only on the official site. Check that the web address belongs to the employer.</li>
+          <li>Do not send your passport, ID or money to anyone on WhatsApp, Facebook or by email who says they can get you a job.</li>
+          <li>If an offer sounds too good, or someone rushes you, stop and check first.</li>
+          <li>Got an ad or a message about a job? <a href="#check">Check it here</a>.</li>
+          <li><strong>HanzeJobs never takes money to get you a job, and we never charge employers&rsquo; fees.</strong> Any HanzeJobs extra (like <a href="#pro">HanzeJobs Pro</a>) is optional and shown with its price first.</li>
+        </ul>
+      </div>
+
+      <div class="help-card">
+        <h3>✅ How we score each job</h3>
+        <p>Every job gets a legit score out of 100, from these checks:</p>
+        <ul id="scoring-list"></ul>
+        <div class="legend">
+          <div><span class="score good" style="width:40px;height:40px;font-size:.8rem">85+</span> Strong: official source and clear details.</div>
+          <div><span class="score ok" style="width:40px;height:40px;font-size:.8rem">70+</span> Good, but something is missing. Read the details.</div>
+          <div><span class="score low" style="width:40px;height:40px;font-size:.8rem">&lt;70</span> Weak. Be extra careful.</div>
+        </div>
+        <p class="small">You see the score on each job page, under "Is it safe?".</p>
+      </div>
+
+      <div class="help-card">
+        <h3>💰 About pay</h3>
+        <p>We only show pay that is written on the official site or in a trusted source. When the exact amount is not published, the job says so. Pay marked <span class="tag est" style="margin:0">Estimate</span> is based on the source shown on the job page, not on the vacancy itself.</p>
+      </div>
+
+      <div class="help-card">
+        <h3>🛡️ Travel safety levels</h3>
+        <p id="safety-note"></p>
+        <ul>
+          <li><strong>Level 1:</strong> normal risk.</li>
+          <li><strong>Level 2:</strong> be more careful than usual.</li>
+          <li><strong>Level 3:</strong> serious risks, think carefully before you go.</li>
+          <li><strong>Level 4:</strong> do not travel there now.</li>
+        </ul>
+      </div>
+
+      <div class="help-card">
+        <h3>🗓️ Closed jobs</h3>
+        <p>When a deadline passes, the job moves to "Closed" automatically. Jobs that do not pass our checks are never shown.</p>
+      </div>
+
+      <p class="privacy">&#128274; We count visits and &lsquo;I want Pro&rsquo; taps with a random device number, never your name or email, to improve HanzeJobs.</p>
+
+      <p class="disclaimer">HanzeJobs is not connected to these employers. Employer names and flags are shown only to identify the job and its country.</p>
+    </section>
+
+    <!-- ===== Profile ===== -->
+    <section id="view-profile" aria-label="Profile" hidden>
+      <h1 class="view-title">Profile</h1>
+      <div id="profile-body"></div>
+    </section>
+
+    <!-- ===== HanzeJobs Pro (pricing) ===== -->
+    <section id="view-pro" aria-label="HanzeJobs Pro" hidden>
+      <div class="back-row">
+        <a class="back" href="#profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Profile</a>
+      </div>
+      <h1 class="view-title">HanzeJobs Pro</h1>
+      <div id="pro-body"></div>
+    </section>
+
+    <!-- ===== Templates (Pro) ===== -->
+    <section id="view-templates" aria-label="CV and letter templates" hidden>
+      <div class="back-row">
+        <a class="back" href="#profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Profile</a>
+      </div>
+      <h1 class="view-title">CV and letter templates</h1>
+      <div id="templates-body"></div>
+    </section>
+
+    <!-- ===== Admin (only for accounts the database marks as admin) ===== -->
+    <section id="view-admin" aria-label="Admin" hidden>
+      <div class="back-row">
+        <a class="back" href="#profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Profile</a>
+      </div>
+      <h1 class="view-title">Admin</h1>
+      <div id="admin-body"></div>
+    </section>
+
+    <!-- ===== Sign in ===== -->
+    <section id="view-signin" aria-label="Sign in" hidden>
+      <div class="back-row">
+        <a class="back" href="#profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Back</a>
+      </div>
+      <h1 class="view-title">Sign in</h1>
+      <div id="signin-body"></div>
+    </section>
+
+    <!-- ===== Profile questions (one per screen) ===== -->
+    <section id="view-quiz" aria-label="Profile questions" hidden>
+      <div id="quiz-body"></div>
+    </section>
+
+    <!-- ===== Closed ===== -->
+    <section id="view-closed" aria-label="Closed jobs" hidden>
+      <div class="back-row">
+        <a class="back" href="#jobs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>All jobs</a>
+      </div>
+      <h1 class="view-title" id="closed-title">Closed</h1>
+      <p class="view-intro">The deadline for these jobs has passed. You cannot apply to them any more.</p>
+      <ul class="list" id="closed"></ul>
+    </section>
+  </main>
+
+  <div class="dock">
+    <nav class="tabbar" aria-label="Main">
+      <a class="tab" href="#jobs" data-tab="jobs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+        Jobs
+      </a>
+      <a class="tab" href="#sites" data-tab="sites">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        Hiring sites
+      </a>
+      <a class="tab" href="#check" data-tab="check">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+        Check an ad
+      </a>
+      <a class="tab" href="#profile" data-tab="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg>
+        Profile
+      </a>
+      <a class="tab" href="#help" data-tab="help">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>
+        Help
+      </a>
+    </nav>
+    <p class="strip"><strong>Never pay anyone to get a job.</strong> Real employers don&rsquo;t charge you.</p>
+  </div>
+
+  <script src="vendor/supabase/supabase.js?v=2.119.2"></script>
+  <script src="js/config.js?v=17"></script>
+  <script src="js/common.js?v=13"></script>
+  <script src="js/auth.js?v=14"></script>
+  <script src="js/counters.js?v=1"></script>
+  <script src="js/fit.js?v=16"></script>
+  <script src="js/share.js?v=1"></script>
+  <script src="js/scamcheck.js?v=1"></script>
+  <script src="js/pro.js?v=7"></script>
+  <script src="js/admin.js?v=2"></script>
+  <script src="js/profile.js?v=17"></script>
+  <script src="js/list.js?v=17"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+{
+ "about": "Help for the \"I'm stuck\" button on each job page (js/stuck.js). {org} = the employer, {job} = the short job name, {host} = the official website. A link href \"{url}\" opens the official job page.",
+ "updated": "2026-11-25",
+ "topics": [
+  {
+   "id": "requirement",
+   "label": "I don't understand a requirement",
+   "title": "Understanding what the job asks for",
+   "points": [
+    "\"Required\" or \"must have\" means you need it. \"Desirable\", \"an asset\" or \"a plus\" means it helps, but you can still apply without it.",
+    "\"Bachelor's degree\" means a university degree (A0 in Rwanda). \"Advanced degree\" usually means a Master's.",
+    "\"Enrolled in\" means you are still studying now. \"Graduated within the last year\" counts from the date on your degree certificate.",
+    "\"Years of experience\" means work after your studies. Some employers also count internships and volunteering. Read the vacancy to check.",
+    "\"Fluent\" means you can work all day in that language. \"Working knowledge\" means you can read and write emails in it.",
+    "If you meet most of the \"required\" points, it is usually worth applying. If you miss a \"required\" point, your application may be rejected."
+   ],
+   "links": [{ "text": "Read the full vacancy on {host}", "href": "{url}" }]
+  },
+  {
+   "id": "document",
+   "label": "I don't have a document",
+   "title": "When a document is missing",
+   "points": [
+    "Read the vacancy again: some documents are only needed after you are selected. You may be able to apply now without them.",
+    "Passport: apply early, it can take weeks. In Rwanda you apply on IremboGov (irembo.gov.rw).",
+    "Criminal record certificate: in Rwanda you can also request it on IremboGov.",
+    "Degree or transcript not ready yet: ask your university for a letter that says you are studying or have finished. Many employers accept this at first.",
+    "Recommendation letter: ask a teacher, a supervisor or a manager who knows your work. Give them 1 to 2 weeks.",
+    "Never pay an \"agent\" to make or \"fast-track\" documents for a job. Get them only from the official office."
+   ],
+   "links": [{ "text": "Open IremboGov", "href": "https://irembo.gov.rw" }]
+  },
+  {
+   "id": "website",
+   "label": "The website is confusing",
+   "title": "Getting through the application website",
+   "points": [
+    "Many employers ask you to make an account first. Write down your email and password, you will need them again.",
+    "After you sign up, look for a confirmation email. Check Spam and Promotions too.",
+    "A laptop or computer is often easier than a phone for long forms.",
+    "Most sites save your form as you go. Look for a \"Save\" or \"Save draft\" button so you don't lose your work.",
+    "Upload your CV as a PDF. Give it a clear name, like Firstname-Lastname-CV.pdf.",
+    "Check the time zone of the deadline. Submit at least 1 day early, sites can be slow on the last day.",
+    "After you submit, you should see a message or get an email. Take a screenshot of it."
+   ],
+   "links": [{ "text": "Open the official page on {host}", "href": "{url}" }]
+  },
+  {
+   "id": "write",
+   "label": "I don't know what to write",
+   "title": "What to write in your CV and letter",
+   "points": [
+    "Keep your CV to 1 or 2 pages: contact details, education, experience (also internships, volunteering, school projects), skills and languages.",
+    "For each experience, write what you did and what changed because of it. Use short lines that start with a verb: \"Organised\", \"Trained\", \"Served\".",
+    "A motivation letter has 3 parts: why this job and this employer, what you can bring (2 or 3 real examples), and a short thank-you.",
+    "Use the words from the vacancy. If it asks for teamwork, give one real example of teamwork.",
+    "Only write true things. Employers check, and a false claim can end your application.",
+    "Ask a teacher or a friend with good English to read it before you send it."
+   ],
+   "links": []
+  },
+  {
+   "id": "real",
+   "label": "I'm not sure it's real",
+   "title": "Is this job real?",
+   "points": [
+    "Every job on HanzeJobs was checked on the employer's official website. The date of the check is on the job page, under \"Is it safe?\".",
+    "The Apply button opens {host}. Make sure you apply only there, not through a WhatsApp number or a free email address.",
+    "Applying is free. If anyone asks you for money, for a visa fee, a medical fee or \"processing\", stop. It is a scam.",
+    "Got a message or an ad about this job from someone else? Paste it in the Scam check."
+   ],
+   "links": [
+    { "text": "Open the Scam check", "href": "index.html#check" },
+    { "text": "Open the official page on {host}", "href": "{url}" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "about": "Word lists and rules for the 'Check an ad' tab (js/scamcheck.js). Everything runs in the browser. Patterns are JavaScript regular expressions (case-insensitive). {match} is replaced by the words found. level: danger = strong scam sign, careful = warning sign.",
+ "updated": "2026-11-25",
+ "careful_count_for_danger": 3,
+ "negation": {
+  "before": "\\b(no|not|never|free|without|zero|nor|don'?t|doesn'?t|won'?t|isn'?t|aren'?t|cover|covers|covered|pays|reimburse\\w*|waive\\w*)\\b",
+  "after": "^[^.!?\\n]{0,25}\\b(free|waived|covered|paid by|reimbursed|not required|not needed|does not apply)\\b"
+ },
+ "rules": [
+  {
+   "id": "pay_fee",
+   "level": "danger",
+   "negatable": true,
+   "reason": "It asks you to pay money (“{match}”). Real employers never ask you to pay to apply or to get a job.",
+   "patterns": [
+    "\\b(application|registration|processing|process|visa|medical|training|placement|agency|agent|recruitment|booking|interview|admin|administration|service|security|insurance|documentation|document|work permit|permit|embassy|commitment|onboarding|ticket|test|screening|verification|reservation|clearance|contract|uniform|accommodation)\\s+(fee|fees|charge|charges|payment|cost|costs)\\b",
+    "\\b(you|applicants?|candidates?|each person|each applicant)\\s+(must|will|need to|needs to|have to|has to|should|are required to|is required to)\\s+(first\\s+)?(pay|send|transfer|deposit)\\b",
+    "\\bpay\\s+(us|me|our agent|the agent|our office|the office|a small|a fee|the fee|a deposit)\\b",
+    "\\b(send|pay|transfer)\\b[^.!?\\n]{0,30}\\b(money|amount|frw|rwf|usd|dollars|francs|shillings)\\b",
+    "\\b(pay|payment|paying)\\b[^.!?\\n]{0,25}\\b(to secure|to reserve|to confirm|to book|to process|to start|to receive|to get (the|your|a) (job|visa|contract|ticket|offer))\\b",
+    "\\b(refundable|non-refundable)\\b"
+   ]
+  },
+  {
+   "id": "pay_deposit",
+   "level": "danger",
+   "negatable": true,
+   "reason": "It asks for a deposit (“{match}”). A real job never needs a deposit from you.",
+   "patterns": ["\\bdeposit\\b"]
+  },
+  {
+   "id": "pay_channel",
+   "level": "danger",
+   "negatable": true,
+   "reason": "It mentions a way to send money (“{match}”). Scammers often ask for Mobile Money, Western Union or crypto.",
+   "patterns": [
+    "\\b(momo|mobile money|mtn money|mtn momo|airtel money|m-?pesa|western union|moneygram|money gram|world ?remit|sendwave|mukuru|ria money|bitcoin|btc|usdt|crypto|gift cards?|itunes cards?|google play cards?)\\b",
+    "\\*182\\*"
+   ]
+  },
+  {
+   "id": "fee_word",
+   "level": "careful",
+   "negatable": true,
+   "reason": "It talks about a fee or cost (“{match}”). Find out who pays it. You should never pay to apply or to get the job.",
+   "patterns": ["\\b(fee|fees|charges)\\b"]
+  },
+  {
+   "id": "secrets",
+   "level": "danger",
+   "negatable": false,
+   "reason": "It asks for bank details or a secret code (“{match}”). Never share these with anyone.",
+   "patterns": [
+    "\\b(bank|card|atm|mobile money|momo)\\s+(pin|password|details|number)\\b",
+    "\\bpin\\s+(code|number)\\b",
+    "\\b(cvv|cvc|otp)\\b",
+    "\\b(verification|confirmation|one[- ]time|security)\\s+code\\b"
+   ]
+  },
+  {
+   "id": "docs_early",
+   "level": "careful",
+   "negatable": false,
+   "reason": "It asks for a copy of your passport or ID (“{match}”). Real employers ask for this only after an interview or a written offer.",
+   "patterns": [
+    "\\b(send|share|submit|upload|attach|provide|forward|bring)\\b[^.!?\\n]{0,40}\\b(passport|national id|id card|id copy|identity card|indangamuntu)\\b",
+    "\\b(passport|id card|national id|identity card)\\s+(copy|copies|scan|photo|picture|number|details)\\b",
+    "\\bcop(y|ies) of (your |the )?(passport|national id|id|id card|identity card)\\b"
+   ]
+  },
+  {
+   "id": "docs_before_interview",
+   "level": "danger",
+   "negatable": false,
+   "reason": "It asks for your passport or ID before any interview (“{match}”). That is a common scam trick.",
+   "patterns": [
+    "\\b(passport|national id|id card|id copy)\\b[^.!?\\n]{0,60}\\b(before|to book|to get|to secure|to reserve)\\b[^.!?\\n]{0,20}\\binterview\\b"
+   ]
+  },
+  {
+   "id": "too_good",
+   "level": "danger",
+   "negatable": false,
+   "reason": "It promises too much (“{match}”). No real employer can guarantee a visa or a job, or hire you without an interview.",
+   "patterns": [
+    "\\bno interviews?\\b",
+    "\\bwithout (an |any )?interviews?\\b",
+    "\\binterview (is )?not (needed|required)\\b",
+    "\\bguarantee[ds]?\\s+(visa|job|jobs|employment|placement|work permit|contract|travel|position|success|approval)\\b",
+    "\\b(visa|job|jobs|employment|placement|work permit|approval)\\s+(is |are )?(100%\\s*)?guarantee[ds]?\\b",
+    "\\b100\\s?%\\s*(guarantee[ds]?|sure|success|approval|approved)\\b",
+    "\\bdirect (hire|hiring|employment)\\b[^.!?\\n]{0,20}\\bno\\b"
+   ]
+  },
+  {
+   "id": "pressure",
+   "level": "careful",
+   "negatable": false,
+   "reason": "It tries to rush you (“{match}”). Scammers push you to act fast so you don't have time to check.",
+   "patterns": [
+    "\\burgent(ly)?\\b",
+    "\\blimited\\s+(places|slots|seats|spaces|positions|vacancies|spots|chances)\\b",
+    "\\bonly\\s+\\d+\\s+(places|slots|seats|spaces|positions|spots)\\s+(left|remaining)\\b",
+    "\\bfew\\s+(places|slots|seats|spaces|spots)\\s+(left|remaining)\\b",
+    "\\b(today|tonight)\\s+only\\b",
+    "\\bfirst come,?\\s+first serve[d]?\\b",
+    "\\bwithin\\s+(24|48|12)\\s*(hours|hrs|h)\\b",
+    "\\b(last chance|hurry|don'?t miss|act now|apply immediately|immediate start)\\b"
+   ]
+  }
+ ],
+ "chat_words": "\\b(whats\\s?app|telegram|signal app|imo app)\\b",
+ "chat_hosts": ["wa.me", "chat.whatsapp.com", "api.whatsapp.com", "whatsapp.com", "t.me", "telegram.me", "telegram.org"],
+ "free_email_domains": [
+  "gmail.com", "googlemail.com", "yahoo.com", "yahoo.co.uk", "yahoo.fr", "ymail.com", "rocketmail.com",
+  "outlook.com", "hotmail.com", "hotmail.fr", "hotmail.co.uk", "live.com", "msn.com",
+  "aol.com", "icloud.com", "me.com", "mail.com", "gmx.com", "gmx.de", "gmx.net", "yandex.com", "yandex.ru",
+  "proton.me", "protonmail.com", "zoho.com", "inbox.com", "email.com", "usa.com", "consultant.com"
+ ],
+ "shorteners": [
+  "bit.ly", "bitly.com", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "cutt.ly", "rebrand.ly", "shorturl.at",
+  "rb.gy", "tiny.cc", "s.id", "bit.do", "t.ly", "buff.ly", "shorte.st", "v.gd", "qr.net", "tiny.one", "lnkd.in", "linktr.ee"
+ ],
+ "form_hosts": ["forms.gle", "docs.google.com/forms", "forms.office.com", "typeform.com", "jotform.com", "form.jotform.com", "surveymonkey.com"],
+ "risky_tlds": ["xyz", "top", "click", "link", "buzz", "icu", "cyou", "rest", "work", "loan", "gq", "ml", "cf", "tk", "ga", "live", "online", "site", "shop", "store", "fun", "monster", "sbs", "cfd"],
+ "bare_tlds": [
+  "com", "org", "net", "int", "info", "biz", "xyz", "top", "online", "site", "club", "co", "io", "me", "rw", "ae", "qa", "sa",
+  "de", "uk", "fr", "it", "ch", "ke", "ug", "tz", "africa", "jobs", "work", "click", "link", "live", "shop", "ly", "gl", "cc",
+  "at", "gy", "us", "ca", "om", "kw", "bh", "mv", "eu", "gov", "edu", "icu", "buzz", "store", "fun", "tk", "ml", "ga", "cf", "gq", "ee"
+ ],
+ "two_part_tlds": ["co.uk", "org.uk", "ac.uk", "gov.uk", "co.rw", "org.rw", "ac.rw", "gov.rw", "com.au", "co.ke", "or.ke", "go.ke", "co.za", "gov.ae", "com.qa", "gov.qa", "com.sa", "co.ug", "co.tz", "com.ng"],
+ "job_boards": ["unvacancies.org", "impactpool.org", "reliefweb.int", "unjobs.org", "linkedin.com", "indeed.com", "devex.com"],
+ "shared_hosts": {
+  "myworkdaysite.com": 2,
+  "myworkdayjobs.com": 0,
+  "oraclecloud.com": 0,
+  "careers-page.com": 1
+ },
+ "organisations": [
+  { "name": "UN", "aliases": ["United Nations", "UN"], "domains": ["un.org"] },
+  { "name": "WFP", "aliases": ["World Food Programme", "World Food Program", "WFP"], "domains": ["wfp.org", "wd3.myworkdaysite.com/recruiting/wfp"] },
+  { "name": "UNICEF", "aliases": ["UNICEF"], "domains": ["unicef.org"] },
+  { "name": "UNESCO", "aliases": ["UNESCO"], "domains": ["unesco.org"] },
+  { "name": "UNHCR", "aliases": ["UNHCR", "UN Refugee Agency"], "domains": ["unhcr.org"] },
+  { "name": "UNFPA", "aliases": ["UNFPA"], "domains": ["unfpa.org"] },
+  { "name": "UNDP", "aliases": ["UNDP"], "domains": ["undp.org"] },
+  { "name": "WHO", "aliases": ["World Health Organization", "World Health Organisation"], "domains": ["who.int"] },
+  { "name": "IOM", "aliases": ["International Organization for Migration", "IOM"], "domains": ["iom.int"] },
+  { "name": "ILO", "aliases": ["International Labour Organization", "ILO"], "domains": ["ilo.org"] },
+  { "name": "FAO", "aliases": ["Food and Agriculture Organization", "FAO"], "domains": ["fao.org"] },
+  { "name": "UNV", "aliases": ["UN Volunteers", "United Nations Volunteers", "UNV"], "domains": ["unv.org"] },
+  { "name": "African Union", "aliases": ["African Union", "AU Commission"], "domains": ["au.int"] },
+  { "name": "AfDB", "aliases": ["African Development Bank", "AfDB"], "domains": ["afdb.org"] },
+  { "name": "Commonwealth Secretariat", "aliases": ["Commonwealth Secretariat"], "domains": ["thecommonwealth.org"] },
+  { "name": "Emirates", "aliases": ["Emirates Airline", "Emirates Group", "Emirates cabin crew", "Emirates"], "domains": ["emirates.com", "emiratesgroupcareers.com"] },
+  { "name": "Qatar Airways", "aliases": ["Qatar Airways"], "domains": ["qatarairways.com"] },
+  { "name": "Etihad", "aliases": ["Etihad"], "domains": ["etihad.com"] },
+  { "name": "flydubai", "aliases": ["flydubai", "fly dubai"], "domains": ["flydubai.com"] },
+  { "name": "RwandAir", "aliases": ["RwandAir", "Rwand Air"], "domains": ["rwandair.com"] },
+  { "name": "Accor", "aliases": ["Accor"], "domains": ["accor.com"] },
+  { "name": "Jumeirah", "aliases": ["Jumeirah Group", "Jumeirah Hotels"], "domains": ["jumeirah.com"] },
+  { "name": "MSC Cruises", "aliases": ["MSC Cruises"], "domains": ["msccruises.com"] },
+  { "name": "Royal Caribbean", "aliases": ["Royal Caribbean"], "domains": ["royalcaribbeangroup.com", "royalcaribbean.com"] },
+  { "name": "Make it in Germany", "aliases": ["Make it in Germany"], "domains": ["make-it-in-germany.com"] },
+  { "name": "German Embassy", "aliases": ["German Embassy"], "domains": ["diplo.de"] }
+ ],
+ "lookalike_names": ["unicef", "unesco", "unhcr", "unfpa", "emirates", "etihad", "flydubai", "rwandair", "qatarairways", "jumeirah", "royalcaribbean", "msccruises", "marriott"],
+ "lookalike_ignore": ["emirate", "emirati", "emiratis", "emirated", "emigrates", "qatari", "jumeira", "rwandaair", "unicefs", "accord", "marriot"],
+ "org_text_ignore": "\\bunited\\s+arab\\s+emirates\\b|\\bemirates\\s+(of|id|post)\\b|\\b(dubai|abu dhabi|uae),?\\s+emirates\\b",
+ "salary": {
+  "to_usd": { "usd": 1, "$": 1, "us$": 1, "dollar": 1, "dollars": 1, "eur": 1.1, "euro": 1.1, "euros": 1.1, "€": 1.1, "gbp": 1.3, "£": 1.3, "aed": 0.27, "qar": 0.27, "sar": 0.27, "rwf": 0.0007, "frw": 0.0007 },
+  "no_experience_usd_month": 3500,
+  "very_high_usd_month": 10000,
+  "no_experience_pattern": "\\b(no experience|without experience|no prior experience|experience (is )?not (needed|required)|no skills|no qualifications?|no cv|no degree|no education)\\b",
+  "reason_no_experience": "The pay looks too high (about {usd} US dollars a month) for a job that needs no experience.",
+  "reason_very_high": "The pay looks far too high (about {usd} US dollars a month). Scammers promise big money to catch you."
+ },
+ "messages": {
+  "chat_only": "The only contact is WhatsApp or Telegram. Real employers have an official website and email.",
+  "free_email_org": "It uses a free email address ({email}) for {org}. Big employers use their own email address, not a free one.",
+  "free_email": "It uses a free email address ({email}). Real companies usually use their own email address.",
+  "shortener": "It uses a short link ({host}) that hides the real website.",
+  "form": "It asks you to apply through a free online form ({host}). Big employers use their own careers website.",
+  "lookalike_name": "The name “{word}” looks like “{name}”, but it is spelled differently. Scammers copy big names with small changes.",
+  "lookalike_domain": "The address {host} looks like {name}, but it is spelled differently. It is not the real site.",
+  "name_in_domain": "The address {host} uses the name {name}, but it is not a site we know from {name}. Scammers copy big names.",
+  "org_link_mismatch": "The ad names {org}, but the link goes to {host}, not to the official {org} site.",
+  "http": "The link {host} is not secure (it starts with http, not https).",
+  "ip": "The link uses numbers ({host}) instead of a website name.",
+  "userinfo": "The link hides its real address. It really goes to {host}.",
+  "punycode": "The address {host} uses unusual letters that can copy a real name.",
+  "risky_tld": "The address {host} ends in .{tld}. Many scam sites use this ending.",
+  "good_official": "This link goes to the real {name} site ({host}).",
+  "good_email": "The email address {email} uses the real {name} address.",
+  "good_board": "This link goes to {host}, a public job board. Check the same job on the employer's own website."
+ }
+}
