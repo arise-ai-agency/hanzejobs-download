@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "note": "New: clearer job filters (Jobs, Internships, Training) and a Paid only switch.",
+  "version": "1.2.1",
+  "note": "New: clearer job filters: All, Jobs, Internships, Training.",
   "apk": "https://arise-ai-agency.github.io/hanzejobs-download/HanzeJobs.apk"
 }

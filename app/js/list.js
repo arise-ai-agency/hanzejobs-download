@@ -10,7 +10,6 @@
   var FILTERS = {
     foryou: { label: "For you" },
     // Type filters do not overlap: Jobs + Internships + Training + Volunteer = All.
-    // "Paid only" is a separate switch (state.paid) that works with any of them.
     work: { label: "Jobs", test: function (j) { return HJ.simpleType(j) === "Job"; } },
     internships: { label: "Internships", test: function (j) { return HJ.simpleType(j) === "Internship"; } },
     training: { label: "Training", test: function (j) { return HJ.simpleType(j) === "Training"; } },
@@ -178,9 +177,7 @@
     $("profile-cta").hidden = !!profile;
     if (!loaded) return;
     var shown = sorted(listFor(state.filter));
-    $("count").textContent = countText(shown.length);
-    var pt = $("paid-toggle");
-    if (pt) pt.setAttribute("aria-pressed", state.paid ? "true" : "false");
+    $("count").textContent = countText();
     var empty = state.filter === "saved"
       ? (FIT.signedIn() ? "No saved jobs yet. Tap the bookmark on a job to save it." : "Sign in to save jobs. Tap Sign in at the top.")
       : state.filter === "foryou"
@@ -189,14 +186,10 @@
     $("jobs").innerHTML = trackerHint(shown) + (shown.length ? shown.map(jobCard).join("") : '<li class="empty">' + esc(empty) + "</li>");
   }
 
-  // The line under "Find work abroad": the number of cards shown right now, in plain words.
-  var NOUNS = { "": ["open opportunity", "open opportunities"], work: ["open job", "open jobs"],
-    internships: ["open internship", "open internships"], training: ["open training place", "open training places"],
-    volunteer: ["open volunteer place", "open volunteer places"], foryou: ["opportunity fits you", "opportunities fit you"],
-    saved: ["saved", "saved"] };
-  function countText(n) {
-    var w = NOUNS[state.filter] || NOUNS[""];
-    return n + " " + (n === 1 ? w[0] : w[1]) + (state.paid ? " (paid only)" : "");
+  // The line under "Find work abroad": always the total of everything open (same number as "All").
+  function countText() {
+    var n = jobs.length;
+    return n + (n === 1 ? " open opportunity" : " open opportunities") + " (jobs, internships and training)";
   }
 
   // Saved tab: one line about the application tracker (Pro).
@@ -222,8 +215,8 @@
 
   function route() {
     var h = location.hash.replace("#", "");
+    if (h === "paid") h = "work"; // old "Paid jobs" link opens Jobs
     var view = h, filter = "", step = 0;
-    if (h === "paid") { view = "jobs"; state.paid = true; } // old link: "Paid jobs" is now the "Paid only" switch
     if (FILTERS[h]) { view = "jobs"; filter = h; }
     var q = /^q([1-5])$/.exec(h);
     if (q) { view = "quiz"; step = Number(q[1]); }
@@ -267,7 +260,6 @@
   $("q").addEventListener("input", function (e) { state.q = e.target.value; renderJobs(); });
   $("region").addEventListener("change", function (e) { state.region = e.target.value; renderJobs(); });
   $("sort").addEventListener("change", function (e) { state.sort = e.target.value; renderJobs(); });
-  if ($("paid-toggle")) $("paid-toggle").addEventListener("click", function () { state.paid = !state.paid; renderJobs(); });
   REGIONS.forEach(function (r) {
     var o = document.createElement("option");
     o.value = r;
