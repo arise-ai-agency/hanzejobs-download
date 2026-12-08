@@ -4,6 +4,57 @@
   "scoring": "official source +30, no fee +25, website/email domain match +20, visa/sponsorship route stated +15, clear deadline and contact +10",
   "jobs": [
     {
+      "id": "HJ-UPDATE",
+      "notice": true,
+      "title": "Update HanzeJobs to the newest version",
+      "title_short": "📲 Update HanzeJobs",
+      "org": "HanzeJobs team",
+      "org_short": "Tap to update the app (free)",
+      "country": "Rwanda (Kigali)",
+      "country_code": "RW",
+      "region": "Africa",
+      "type": "Job",
+      "type_simple": "Job",
+      "paid": null,
+      "deadline": "2026-12-09",
+      "education": "Not needed",
+      "experience": "Not needed",
+      "url": "https://arise-ai-agency.github.io/hanzejobs-download/",
+      "score": 100,
+      "reasons": [
+        "Official HanzeJobs download page",
+        "Free",
+        "Keeps your account and saved jobs"
+      ],
+      "status": "pass",
+      "note": "This is not a job. Your copy of HanzeJobs is old. Open the official HanzeJobs download page, download the app and tap Update. Your account is safe; you may need to sign in once. After this update, the app updates itself.",
+      "safety": "",
+      "checked_on": "2026-12-08",
+      "pay_text": "New version: free update",
+      "pay_is_estimate": false,
+      "pay_short": "Free update",
+      "requirements": [
+        "Open the download page",
+        "Tap Download for Android",
+        "Tap Update when Android asks"
+      ],
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "experience_min_years": 0,
+        "languages_all": [],
+        "extra": [
+          "Internet connection"
+        ]
+      }
+    },
+    {
       "id": "HJ-001",
       "title": "2026 Internships - Global Compact Office",
       "org": "United Nations Secretariat (UN Global Compact)",
@@ -1147,8 +1198,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF85354D. Full-time, permanent. Needs average English and basic food and drink knowledge. No closing date shown: apply soon.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF85354D. Full-time, permanent. Needs average English and basic food and drink knowledge. No closing date shown: apply soon.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1261,8 +1312,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF96525H. Full-time, permanent. No closing date shown: apply soon.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF96525H. Full-time, permanent. No closing date shown: apply soon.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1317,8 +1368,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF96700X. Full-time, permanent. A second Pullman JLT waiter vacancy (separate from HJ-036). No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF96700X. Full-time, permanent. A second Pullman JLT waiter vacancy (separate from HJ-036). No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1372,8 +1423,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF79765K. Full-time, permanent. Needs at least 1 year of hotel experience. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF79765K. Full-time, permanent. Needs at least 1 year of hotel experience. No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1428,8 +1479,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF87064Y. Full-time, permanent. Downtown Dubai. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF87064Y. Full-time, permanent. Downtown Dubai. No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1483,8 +1534,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF62724H. Full-time, permanent. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF62724H. Full-time, permanent. No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1538,8 +1589,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF97238L. Full-time, permanent. Cleaning guest rooms. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF97238L. Full-time, permanent. Cleaning guest rooms. No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1594,8 +1645,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF87909W. Full-time, permanent. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF87909W. Full-time, permanent. No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1650,8 +1701,8 @@
         "Employer-based Qatar work visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF87663F. Full-time, permanent. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF87663F. Full-time, permanent. No closing date shown.",
       "safety": "Qatar: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1706,8 +1757,8 @@
         "Employer-based Qatar work visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF49214O. Full-time, permanent. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF49214O. Full-time, permanent. No closing date shown.",
       "safety": "Qatar: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1761,8 +1812,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF94705F. Full-time, permanent, entry level. Ajman is 30 minutes from Dubai. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF94705F. Full-time, permanent, entry level. Ajman is 30 minutes from Dubai. No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1817,8 +1868,8 @@
         "Employer-based UAE employment visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF81913V. Full-time, permanent. Delivering meals to guest rooms. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF81913V. Full-time, permanent. Delivering meals to guest rooms. No closing date shown.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1873,8 +1924,8 @@
         "Employer-based Qatar work visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF48050W. Full-time, permanent. No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF48050W. Full-time, permanent. No closing date shown.",
       "safety": "Qatar: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1928,8 +1979,8 @@
         "Employer-based Saudi work visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF103539H. Luxury island resort on Saudi Arabia's Red Sea coast, far from cities. This vacancy is open to all nationalities (a separate one is for Saudis only). No closing date shown.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Ref REF103539H. Luxury island resort on Saudi Arabia's Red Sea coast, far from cities. This vacancy is open to all nationalities (a separate one is for Saudis only). No closing date shown.",
       "safety": "Saudi Arabia: not checked",
       "region": "Gulf",
       "type_simple": "Job",
@@ -1984,8 +2035,8 @@
         "Employer-based Qatar work visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Check-in, check-out and guest requests. Marriott shows no closing date: apply soon.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Check-in, check-out and guest requests. Marriott shows no closing date: apply soon.",
       "safety": "Qatar: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -2039,8 +2090,8 @@
         "Employer-based Qatar work visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Greeting guests and helping with luggage at a luxury hotel. No closing date shown: apply soon.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Greeting guests and helping with luggage at a luxury hotel. No closing date shown: apply soon.",
       "safety": "Qatar: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -2095,8 +2146,8 @@
         "Employer-based Qatar work visa (+10)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Greeting and seating restaurant guests. No closing date shown: apply soon.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page returns 404 \"page not found\" (job closed or taken down). Greeting and seating restaurant guests. No closing date shown: apply soon.",
       "safety": "Qatar: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
