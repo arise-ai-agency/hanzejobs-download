@@ -105,12 +105,67 @@ var ADMIN = (function () {
           '<p class="admin-meta">' + timeText(t.tapped_at) + " &middot; " + esc(SOURCES[t.source] || t.source) + "</p></li>";
       }).join("") + "</ul>" : '<p class="empty">No taps yet.</p>');
   }
+  // ---------- Job finder: new jobs waiting for approval ----------
+  function candidateHtml(c) {
+    var d = c.data || {};
+    var pending = c.status === "pending";
+    var link = HJ.safeUrl ? HJ.safeUrl(d.url) : d.url;
+    var bits = [d.type_simple || d.type, d.country, d.deadline ? "Deadline " + d.deadline : "", d.pay_short || d.pay_text].filter(Boolean);
+    return '<li class="admin-row' + (pending ? " is-pending" : "") + '">' +
+      '<p class="admin-email">' + esc(d.title || "") + " &middot; " + esc(d.org || "") + "</p>" +
+      '<p class="admin-meta">' + esc(bits.join(" \u00b7 ")) + "</p>" +
+      (d.why ? '<p class="admin-meta">' + esc(d.why) + "</p>" : "") +
+      '<p class="admin-meta"><a href="' + esc(link || "#") + '" target="_blank" rel="noopener">Open the official page &#8599;</a>' +
+      " &middot; Found " + dateText(c.found_at) + (c.job_id ? " &middot; Published as " + esc(c.job_id) : "") + "</p>" +
+      (pending ? '<div class="row-btns">' +
+        '<button type="button" class="btn small-btn" data-cand-ok="' + esc(String(c.id)) + '">Approve &amp; publish</button>' +
+        '<button type="button" class="btn outline small-btn" data-cand-no="' + esc(String(c.id)) + '">Reject</button></div>'
+        : '<p class="admin-meta"><span class="admin-status st-' + (c.status === "approved" ? "approved" : "declined") + '">' +
+          (c.status === "approved" ? "Published" : "Rejected") + "</span></p>") +
+      "</li>";
+  }
+  function candidatesHtml(list) {
+    if (!list) return "";
+    var waiting = list.filter(function (c) { return c.status === "pending"; });
+    var done = list.filter(function (c) { return c.status !== "pending"; }).slice(0, 15);
+    return '<h3 class="admin-sub">New jobs to review (' + waiting.length + ")</h3>" +
+      '<p class="admin-meta">Found by the daily job finder on official websites. Open the link, check it, then Approve. ' +
+      "Approved jobs appear in the app at once.</p>" +
+      (waiting.length ? '<ul class="admin-list">' + waiting.map(candidateHtml).join("") + "</ul>" : '<p class="empty">Nothing to review right now.</p>') +
+      (done.length ? '<details class="admin-more"><summary>Recently decided (' + done.length + ")</summary><ul class=\"admin-list\">" +
+        done.map(candidateHtml).join("") + "</ul></details>" : "");
+  }
+  function closedLinksHtml(list) {
+    if (!list) return "";
+    return '<h3 class="admin-sub">Closed automatically (' + list.length + ")</h3>" +
+      '<p class="admin-meta">Every morning at 04:00 the link checker opens every job link. Jobs whose official page is gone ' +
+      "(\u201cpage not found\u201d) are removed from the app automatically.</p>" +
+      (list.length ? '<ul class="admin-list">' + list.map(function (x) {
+        return '<li class="admin-row"><p class="admin-email">' + esc(x.title || x.job_id) + "</p>" +
+          '<p class="admin-meta">' + esc(x.job_id) + " &middot; removed " + timeText(x.removed_at) + " &middot; page answered " + esc(String(x.http_status)) + "</p></li>";
+      }).join("") + "</ul>" : '<p class="empty">No dead links found yet.</p>');
+  }
+  function decideCandidate(btn, id, approve) {
+    var r = root();
+    Array.prototype.forEach.call(r.querySelectorAll("[data-cand-ok],[data-cand-no]"), function (b) { b.disabled = true; });
+    btn.textContent = approve ? "Publishing..." : "Rejecting...";
+    AUTH.client().rpc("admin_decide_candidate", { p_id: Number(id), p_approve: approve }).then(function (res) {
+      if (res.error) throw res.error;
+      try { localStorage.removeItem("hj_jobs_cache_v1"); } catch (e) {}
+      HJ.toast(approve ? "Published as " + res.data + ". It is in the app now." : "Rejected.");
+      load();
+    }).catch(function (e) {
+      HJ.toast((e && e.message) || "That didn\u2019t work. Try again.");
+      load();
+    });
+  }
+
   function loadLists() {
     function call(fn) {
       return AUTH.client().rpc(fn).then(function (res) { return res.error ? null : res.data || []; }, function () { return null; });
     }
-    return Promise.all([call("admin_accounts"), call("admin_pro_taps")]).then(function (x) {
-      return accountsHtml(x[0]) + tapsHtml(x[1]);
+    return Promise.all([call("admin_accounts"), call("admin_pro_taps"), call("admin_list_candidates"), call("admin_link_checks")]).then(function (x) {
+      return { top: candidatesHtml(x[2]) + closedLinksHtml(x[3]), bottom: accountsHtml(x[0]) + tapsHtml(x[1]) };
     });
   }
 
@@ -134,12 +189,12 @@ var ADMIN = (function () {
         return p || (Date.parse(b.requested_at) || 0) - (Date.parse(a.requested_at) || 0);
       });
       var waiting = list.filter(function (x) { return x.status === "pending"; }).length;
-      r.innerHTML = res.numbers +
+      r.innerHTML = res.numbers + res.lists.top +
         '<h3 class="admin-sub">Pro requests</h3>' +
         '<p class="count admin-count" role="status">' + waiting + " waiting</p>" +
         '<div class="row-btns admin-tools"><button type="button" class="btn outline small-btn" id="admin-refresh">Refresh</button></div>' +
         (list.length ? '<ul class="admin-list">' + list.map(row).join("") + "</ul>"
-          : '<p class="empty">No Pro requests yet.</p>') + res.lists;
+          : '<p class="empty">No Pro requests yet.</p>') + res.lists.bottom;
       wire();
       relayout();
     }).catch(function () {
@@ -170,6 +225,12 @@ var ADMIN = (function () {
     if (refresh) refresh.addEventListener("click", load);
     Array.prototype.forEach.call(r.querySelectorAll("[data-approve]"), function (b) {
       b.addEventListener("click", function () { decide(b, b.getAttribute("data-approve"), true); });
+    });
+    Array.prototype.forEach.call(r.querySelectorAll("[data-cand-ok]"), function (b) {
+      b.addEventListener("click", function () { decideCandidate(b, b.getAttribute("data-cand-ok"), true); });
+    });
+    Array.prototype.forEach.call(r.querySelectorAll("[data-cand-no]"), function (b) {
+      b.addEventListener("click", function () { decideCandidate(b, b.getAttribute("data-cand-no"), false); });
     });
     Array.prototype.forEach.call(r.querySelectorAll("[data-decline]"), function (b) {
       b.addEventListener("click", function () { decide(b, b.getAttribute("data-decline"), false); });

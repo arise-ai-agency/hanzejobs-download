@@ -63,9 +63,14 @@ var HJ = (function () {
     var cfg = window.HJ_CONFIG || {};
     var native = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform();
     if (!native || !cfg.appVersion || !cfg.updateUrl) return;
-    fetch(cfg.updateUrl + "version.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; })
+    // The installed app's own version (Android versionName). The screens load from the website,
+    // so only a change to the app itself (icon, sign-in link...) ever needs this bar.
+    var app = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
+    Promise.resolve(app && app.getInfo ? app.getInfo().catch(function () { return null; }) : null).then(function (info) {
+      var mine = (info && info.version) || cfg.appVersion;
+      return fetch(cfg.updateUrl + "version.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; })
       .then(function (v) {
-        if (!v || !v.version || !newer(v.version, cfg.appVersion)) return;
+        if (!v || !v.version || !newer(v.version, mine)) return;
         var bar = document.createElement("div");
         bar.className = "update-bar";
         bar.innerHTML = "<span><strong>New version of HanzeJobs.</strong> " + esc(v.note || "Update to get the latest features.") + '</span><button type="button" class="btn small-btn">Update</button>';
@@ -74,7 +79,8 @@ var HJ = (function () {
           if (b) b.open({ url: cfg.updateUrl }); else location.href = cfg.updateUrl;
         });
         document.body.appendChild(bar);
-      }).catch(function () {});
+      });
+    }).catch(function () {});
   }
   function newer(a, b) {
     var x = String(a).split("."), y = String(b).split(".");
@@ -84,6 +90,16 @@ var HJ = (function () {
     }
     return false;
   }
+  // "HanzeJobs version ..." under Help, so we can tell which copy a phone has.
+  function showVersion() {
+    var el = document.getElementById("app-version");
+    var cfg = window.HJ_CONFIG || {};
+    if (!el || !cfg.appVersion) return;
+    el.textContent = "HanzeJobs version " + cfg.appVersion;
+    var app = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
+    if (app && app.getInfo) app.getInfo().then(function (i) { if (i && i.version) el.textContent += " \u00b7 phone app " + i.version; }).catch(function () {});
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", showVersion); else showVersion();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(checkAppUpdate, 1500); });
   else setTimeout(checkAppUpdate, 1500);
 
@@ -234,6 +250,7 @@ var HJ = (function () {
   }
 
   function category(job) {
+    if (job.notice) return "hidden"; // update notice for old app copies only (they don't know this flag)
     if (JOB_STATUSES.indexOf(job.status) !== -1) return isExpired(job) ? "closed" : "job";
     if (job.status === "portal" && !isExpired(job)) return "portal";
     return "hidden";
