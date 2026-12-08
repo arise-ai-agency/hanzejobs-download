@@ -15,7 +15,9 @@
    "reason_rw": "Irasaba kwishyura amafaranga (“{match}”). Abakoresha nyabo ntibajya basaba kwishyura ngo usabe cyangwa ubone akazi.",
    "patterns": [
     "\\b(ishyura|wishyure|mwishyure|wishyura|mwishyura|tanga amafaranga|ohereza amafaranga|amafaranga y'?(viza|dosiye|kwiyandikisha|ibyangombwa|urugendo|ubuvuzi|isuzuma|amahugurwa|komisiyo))"
-   ]
+   ],
+   "reason_fr": "Il vous demande de payer (« {match} »). Les vrais employeurs ne demandent jamais de payer pour postuler ou obtenir un emploi.",
+   "reason_sw": "Linakuomba ulipe pesa (“{match}”). Waajiri halisi hawakuombi kulipa ili kutuma maombi au kupata kazi."
   },
   {
    "id": "pay_fee",
@@ -30,7 +32,9 @@
     "\\b(pay|payment|paying)\\b[^.!?\\n]{0,25}\\b(to secure|to reserve|to confirm|to book|to process|to start|to receive|to get (the|your|a) (job|visa|contract|ticket|offer))\\b",
     "\\b(refundable|non-refundable)\\b"
    ],
-   "reason_rw": "Irasaba kwishyura amafaranga (“{match}”). Abakoresha nyabo ntibajya basaba kwishyura ngo usabe cyangwa ubone akazi."
+   "reason_rw": "Irasaba kwishyura amafaranga (“{match}”). Abakoresha nyabo ntibajya basaba kwishyura ngo usabe cyangwa ubone akazi.",
+   "reason_fr": "Il vous demande de payer (« {match} »). Les vrais employeurs ne demandent jamais de payer pour postuler ou obtenir un emploi.",
+   "reason_sw": "Linakuomba ulipe pesa (“{match}”). Waajiri halisi hawakuombi kulipa ili kutuma maombi au kupata kazi."
   },
   {
    "id": "pay_deposit",
@@ -40,7 +44,9 @@
    "patterns": [
     "\\bdeposit\\b"
    ],
-   "reason_rw": "Irasaba ingwate (“{match}”). Akazi nyako ntikigera gasaba ko utanga ingwate."
+   "reason_rw": "Irasaba ingwate (“{match}”). Akazi nyako ntikigera gasaba ko utanga ingwate.",
+   "reason_fr": "Il demande une caution (« {match} »). Un vrai emploi ne demande jamais de caution.",
+   "reason_sw": "Linaomba amana (“{match}”). Kazi halisi haihitaji amana kutoka kwako."
   },
   {
    "id": "pay_channel",
@@ -51,7 +57,9 @@
     "\\b(momo|mobile money|mtn money|mtn momo|airtel money|m-?pesa|western union|moneygram|money gram|world ?remit|sendwave|mukuru|ria money|bitcoin|btc|usdt|crypto|gift cards?|itunes cards?|google play cards?)\\b",
     "\\*182\\*"
    ],
-   "reason_rw": "Ivuga uburyo bwo kohereza amafaranga (“{match}”). Abatekamutwe bakunze gusaba Mobile Money, Western Union cyangwa crypto."
+   "reason_rw": "Ivuga uburyo bwo kohereza amafaranga (“{match}”). Abatekamutwe bakunze gusaba Mobile Money, Western Union cyangwa crypto.",
+   "reason_fr": "Il mentionne un moyen d'envoyer de l'argent (« {match} »). Les arnaqueurs demandent souvent Mobile Money, Western Union ou des cryptos.",
+   "reason_sw": "Linataja njia ya kutuma pesa (“{match}”). Matapeli mara nyingi huomba Mobile Money, Western Union au crypto."
   },
   {
    "id": "fee_word",
@@ -61,7 +69,9 @@
    "patterns": [
     "\\b(fee|fees|charges)\\b"
    ],
-   "reason_rw": "Ivuga ikiguzi cyangwa amafaranga (“{match}”). Menya uwishyura. Ntugomba kwishyura ngo usabe cyangwa ubone akazi."
+   "reason_rw": "Ivuga ikiguzi cyangwa amafaranga (“{match}”). Menya uwishyura. Ntugomba kwishyura ngo usabe cyangwa ubone akazi.",
+   "reason_fr": "Il parle de frais ou de coût (« {match} »). Vérifiez qui paie. Vous ne devez jamais payer pour postuler ou obtenir l'emploi.",
+   "reason_sw": "Linazungumzia ada au gharama (“{match}”). Jua nani analipa. Hupaswi kulipa ili kutuma maombi au kupata kazi."
   },
   {
    "id": "secrets",
@@ -74,7 +84,9 @@
     "\\b(cvv|cvc|otp)\\b",
     "\\b(verification|confirmation|one[- ]time|security)\\s+code\\b"
    ],
-   "reason_rw": "Irasaba amakuru ya banki cyangwa kode y'ibanga (“{match}”). Ntuzabiha umuntu uwo ari we wese."
+   "reason_rw": "Irasaba amakuru ya banki cyangwa kode y'ibanga (“{match}”). Ntuzabiha umuntu uwo ari we wese.",
+   "reason_fr": "Il demande des coordonnées bancaires ou un code secret (« {match} »). Ne les donnez jamais à personne.",
+   "reason_sw": "Linaomba taarifa za benki au msimbo wa siri (“{match}”). Usimpe mtu yeyote."
   },
   {
    "id": "docs_early",
@@ -86,7 +98,9 @@
     "\\b(passport|id card|national id|identity card)\\s+(copy|copies|scan|photo|picture|number|details)\\b",
     "\\bcop(y|ies) of (your |the )?(passport|national id|id|id card|identity card)\\b"
    ],
-   "reason_rw": "Irasaba kopi ya pasiporo cyangwa indangamuntu yawe (“{match}”). Abakoresha nyabo babisaba nyuma y'ikiganiro (interview) cyangwa nyuma yo kukwemerera akazi mu nyandiko."
+   "reason_rw": "Irasaba kopi ya pasiporo cyangwa indangamuntu yawe (“{match}”). Abakoresha nyabo babisaba nyuma y'ikiganiro (interview) cyangwa nyuma yo kukwemerera akazi mu nyandiko.",
+   "reason_fr": "Il demande une copie de votre passeport ou pièce d'identité (« {match} »). Les vrais employeurs la demandent seulement après un entretien ou une offre écrite.",
+   "reason_sw": "Linaomba nakala ya pasipoti au kitambulisho chako (“{match}”). Waajiri halisi huiomba tu baada ya usaili au ofa ya maandishi."
   },
   {
    "id": "docs_before_interview",
@@ -96,7 +110,9 @@
    "patterns": [
     "\\b(passport|national id|id card|id copy)\\b[^.!?\\n]{0,60}\\b(before|to book|to get|to secure|to reserve)\\b[^.!?\\n]{0,20}\\binterview\\b"
    ],
-   "reason_rw": "Irasaba pasiporo cyangwa indangamuntu mbere y'ikiganiro (interview) (“{match}”). Ni amayeri asanzwe y'abatekamutwe."
+   "reason_rw": "Irasaba pasiporo cyangwa indangamuntu mbere y'ikiganiro (interview) (“{match}”). Ni amayeri asanzwe y'abatekamutwe.",
+   "reason_fr": "Il demande votre passeport ou pièce d'identité avant tout entretien (« {match} »). C'est une ruse courante des arnaqueurs.",
+   "reason_sw": "Linaomba pasipoti au kitambulisho kabla ya usaili wowote (“{match}”). Hiyo ni hila ya kawaida ya matapeli."
   },
   {
    "id": "too_good",
@@ -112,7 +128,9 @@
     "\\b100\\s?%\\s*(guarantee[ds]?|sure|success|approval|approved)\\b",
     "\\bdirect (hire|hiring|employment)\\b[^.!?\\n]{0,20}\\bno\\b"
    ],
-   "reason_rw": "Isezeranya ibirenze (“{match}”). Nta mukoresha nyawe ushobora kukwizeza viza cyangwa akazi, cyangwa kuguha akazi nta kiganiro."
+   "reason_rw": "Isezeranya ibirenze (“{match}”). Nta mukoresha nyawe ushobora kukwizeza viza cyangwa akazi, cyangwa kuguha akazi nta kiganiro.",
+   "reason_fr": "Il promet trop (« {match} »). Aucun vrai employeur ne peut garantir un visa ou un emploi, ou embaucher sans entretien.",
+   "reason_sw": "Linaahidi mno (“{match}”). Hakuna mwajiri halisi anayeweza kuhakikisha viza au kazi, au kuajiri bila usaili."
   },
   {
    "id": "pressure",
@@ -129,7 +147,9 @@
     "\\bwithin\\s+(24|48|12)\\s*(hours|hrs|h)\\b",
     "\\b(last chance|hurry|don'?t miss|act now|apply immediately|immediate start)\\b"
    ],
-   "reason_rw": "Irashaka kukwihutisha (“{match}”). Abatekamutwe bakwihutisha kugira ngo utabona umwanya wo kugenzura."
+   "reason_rw": "Irashaka kukwihutisha (“{match}”). Abatekamutwe bakwihutisha kugira ngo utabona umwanya wo kugenzura.",
+   "reason_fr": "Il essaie de vous presser (« {match} »). Les arnaqueurs vous pressent pour que vous n'ayez pas le temps de vérifier.",
+   "reason_sw": "Linajaribu kukuharakisha (“{match}”). Matapeli hukuharakisha ili usipate muda wa kukagua."
   }
  ],
  "chat_words": "\\b(whats\\s?app|telegram|signal app|imo app)\\b",
@@ -639,7 +659,11 @@
   "reason_no_experience": "The pay looks too high (about {usd} US dollars a month) for a job that needs no experience.",
   "reason_very_high": "The pay looks far too high (about {usd} US dollars a month). Scammers promise big money to catch you.",
   "reason_no_experience_rw": "Umushahara usa n'uri hejuru cyane (hafi amadolari {usd} ku kwezi) ku kazi kadasaba uburambe.",
-  "reason_very_high_rw": "Umushahara usa n'uri hejuru bikabije (hafi amadolari {usd} ku kwezi). Abatekamutwe basezeranya amafaranga menshi ngo bagufate."
+  "reason_very_high_rw": "Umushahara usa n'uri hejuru bikabije (hafi amadolari {usd} ku kwezi). Abatekamutwe basezeranya amafaranga menshi ngo bagufate.",
+  "reason_no_experience_fr": "Le salaire semble trop élevé (environ {usd} dollars US par mois) pour un emploi sans expérience.",
+  "reason_very_high_fr": "Le salaire semble beaucoup trop élevé (environ {usd} dollars US par mois). Les arnaqueurs promettent beaucoup d'argent pour vous piéger.",
+  "reason_no_experience_sw": "Mshahara unaonekana juu mno (takriban dola {usd} za Marekani kwa mwezi) kwa kazi isiyohitaji uzoefu.",
+  "reason_very_high_sw": "Mshahara unaonekana juu kupita kiasi (takriban dola {usd} za Marekani kwa mwezi). Matapeli huahidi pesa nyingi ili kukunasa."
  },
  "messages": {
   "chat_only": "The only contact is WhatsApp or Telegram. Real employers have an official website and email.",
@@ -678,5 +702,43 @@
   "good_official": "Iyi link ijya ku rubuga nyarwo rwa {name} ({host}).",
   "good_email": "Email {email} ikoresha aderesi nyayo ya {name}.",
   "good_board": "Iyi link ijya kuri {host}, urubuga rusanzwe rw'amatangazo y'akazi. Reba ako kazi ku rubuga rw'umukoresha ubwe."
+ },
+ "messages_fr": {
+  "chat_only": "Le seul contact est WhatsApp ou Telegram. Les vrais employeurs ont un site officiel et un e-mail.",
+  "free_email_org": "Il utilise une adresse e-mail gratuite ({email}) pour {org}. Les grands employeurs utilisent leur propre adresse, pas une gratuite.",
+  "free_email": "Il utilise une adresse e-mail gratuite ({email}). Les vraies entreprises utilisent généralement leur propre adresse.",
+  "shortener": "Il utilise un lien court ({host}) qui cache le vrai site.",
+  "form": "Il vous demande de postuler via un formulaire en ligne gratuit ({host}). Les grands employeurs utilisent leur propre site de recrutement.",
+  "lookalike_name": "Le nom « {word} » ressemble à « {name} », mais il est écrit différemment. Les arnaqueurs copient les grands noms avec de petits changements.",
+  "lookalike_domain": "L'adresse {host} ressemble à {name}, mais elle est écrite différemment. Ce n'est pas le vrai site.",
+  "name_in_domain": "L'adresse {host} utilise le nom {name}, mais ce n'est pas un site que nous connaissons de {name}. Les arnaqueurs copient les grands noms.",
+  "org_link_mismatch": "L'annonce cite {org}, mais le lien va vers {host}, pas vers le site officiel de {org}.",
+  "http": "Le lien {host} n'est pas sécurisé (il commence par http, pas https).",
+  "ip": "Le lien utilise des chiffres ({host}) au lieu d'un nom de site.",
+  "userinfo": "Le lien cache sa vraie adresse. Il va en réalité vers {host}.",
+  "punycode": "L'adresse {host} utilise des lettres inhabituelles qui peuvent copier un vrai nom.",
+  "risky_tld": "L'adresse {host} se termine par .{tld}. Beaucoup de sites d'arnaque utilisent cette fin.",
+  "good_official": "Ce lien mène au vrai site de {name} ({host}).",
+  "good_email": "L'adresse e-mail {email} utilise la vraie adresse de {name}.",
+  "good_board": "Ce lien mène à {host}, un site d'emplois public. Vérifiez le même emploi sur le site de l'employeur."
+ },
+ "messages_sw": {
+  "chat_only": "Mawasiliano pekee ni WhatsApp au Telegram. Waajiri halisi wana tovuti rasmi na barua pepe.",
+  "free_email_org": "Linatumia barua pepe ya bure ({email}) kwa jina la {org}. Waajiri wakubwa hutumia anwani yao wenyewe, si ya bure.",
+  "free_email": "Linatumia barua pepe ya bure ({email}). Kampuni halisi kwa kawaida hutumia anwani yao wenyewe.",
+  "shortener": "Linatumia kiungo kifupi ({host}) kinachoficha tovuti halisi.",
+  "form": "Linakuomba utume maombi kupitia fomu ya bure mtandaoni ({host}). Waajiri wakubwa hutumia tovuti yao ya ajira.",
+  "lookalike_name": "Jina “{word}” linafanana na “{name}”, lakini limeandikwa tofauti. Matapeli huiga majina makubwa kwa mabadiliko madogo.",
+  "lookalike_domain": "Anwani {host} inafanana na {name}, lakini imeandikwa tofauti. Si tovuti halisi.",
+  "name_in_domain": "Anwani {host} inatumia jina {name}, lakini si tovuti tunayoijua ya {name}. Matapeli huiga majina makubwa.",
+  "org_link_mismatch": "Tangazo linataja {org}, lakini kiungo kinaenda {host}, si tovuti rasmi ya {org}.",
+  "http": "Kiungo {host} si salama (kinaanza na http, si https).",
+  "ip": "Kiungo kinatumia namba ({host}) badala ya jina la tovuti.",
+  "userinfo": "Kiungo kinaficha anwani yake halisi. Kwa kweli kinaenda {host}.",
+  "punycode": "Anwani {host} inatumia herufi zisizo za kawaida zinazoweza kuiga jina halisi.",
+  "risky_tld": "Anwani {host} inaishia na .{tld}. Tovuti nyingi za utapeli hutumia mwisho huu.",
+  "good_official": "Kiungo hiki kinaenda kwenye tovuti halisi ya {name} ({host}).",
+  "good_email": "Barua pepe {email} inatumia anwani halisi ya {name}.",
+  "good_board": "Kiungo hiki kinaenda {host}, tovuti ya umma ya kazi. Kagua kazi hiyo hiyo kwenye tovuti ya mwajiri mwenyewe."
  }
 }

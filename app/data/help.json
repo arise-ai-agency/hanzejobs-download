@@ -18,7 +18,9 @@
     {
      "text": "Read the full vacancy on {host}",
      "href": "{url}",
-     "text_rw": "Soma itangazo ryose kuri {host}"
+     "text_rw": "Soma itangazo ryose kuri {host}",
+     "text_fr": "Lire l'offre complète sur {host}",
+     "text_sw": "Soma tangazo lote kwenye {host}"
     }
    ],
    "label_rw": "Sinumva icyo basaba",
@@ -30,6 +32,26 @@
     "\"Years of experience\" ni imyaka wakoze nyuma yo kwiga. Bamwe babara na stage (internship) n'ubukorerabushake. Soma itangazo ry'akazi urebe.",
     "\"Fluent\" bivuga ko ushobora gukoresha urwo rurimi umunsi wose ku kazi. \"Working knowledge\" bivuga ko ushobora gusoma no kwandika email muri urwo rurimi.",
     "Niba wujuje byinshi mu byo bavuga ko ari ngombwa (\"required\"), akenshi biba bikwiye gusaba. Niba hari icya ngombwa udafite, ubusabe bwawe bushobora kwangwa."
+   ],
+   "label_fr": "Je ne comprends pas une exigence",
+   "title_fr": "Comprendre ce que demande l'emploi",
+   "points_fr": [
+    "« Required » ou « must have » veut dire obligatoire. « Desirable », « an asset » ou « a plus » veut dire que c'est un avantage, mais vous pouvez postuler sans.",
+    "« Bachelor's degree » est un diplôme universitaire (A0 au Rwanda). « Advanced degree » veut souvent dire un Master.",
+    "« Enrolled in » veut dire que vous étudiez encore. « Graduated within the last year » se compte à partir de la date sur votre diplôme.",
+    "« Years of experience » compte le travail après vos études. Certains employeurs comptent aussi les stages et le volontariat. Lisez l'offre pour vérifier.",
+    "« Fluent » veut dire que vous pouvez travailler toute la journée dans cette langue. « Working knowledge » veut dire que vous pouvez lire et écrire des e-mails dans cette langue.",
+    "Si vous remplissez la plupart des points « required », cela vaut en général la peine de postuler. S'il vous manque un point « required », votre candidature peut être refusée."
+   ],
+   "label_sw": "Sielewi sharti fulani",
+   "title_sw": "Kuelewa kazi inachohitaji",
+   "points_sw": [
+    "\"Required\" au \"must have\" inamaanisha ni lazima. \"Desirable\", \"an asset\" au \"a plus\" inamaanisha inasaidia, lakini unaweza kutuma maombi bila hiyo.",
+    "\"Bachelor's degree\" ni shahada ya chuo kikuu (A0 nchini Rwanda). \"Advanced degree\" mara nyingi ni Master's.",
+    "\"Enrolled in\" inamaanisha bado unasoma sasa. \"Graduated within the last year\" inahesabiwa kuanzia tarehe iliyo kwenye cheti chako.",
+    "\"Years of experience\" ni kazi baada ya masomo. Waajiri wengine pia huhesabu mafunzo kazini na kujitolea. Soma tangazo ili uhakikishe.",
+    "\"Fluent\" inamaanisha unaweza kufanya kazi siku nzima kwa lugha hiyo. \"Working knowledge\" inamaanisha unaweza kusoma na kuandika barua pepe kwa lugha hiyo.",
+    "Ukitimiza mengi ya masharti ya \"required\", kwa kawaida inafaa kutuma maombi. Ukikosa sharti la \"required\", maombi yako yanaweza kukataliwa."
    ]
   },
   {
@@ -48,7 +70,9 @@
     {
      "text": "Open IremboGov",
      "href": "https://irembo.gov.rw",
-     "text_rw": "Fungura IremboGov"
+     "text_rw": "Fungura IremboGov",
+     "text_fr": "Ouvrir IremboGov",
+     "text_sw": "Fungua IremboGov"
     }
    ],
    "label_rw": "Hari icyangombwa ntafite",
@@ -60,6 +84,26 @@
     "Niba impamyabumenyi cyangwa transcript bitaraboneka: saba kaminuza yawe ibaruwa yemeza ko wiga cyangwa ko warangije. Abakoresha benshi barayemera mbere.",
     "Ibaruwa y'ubuhamya (recommendation): yisabe umwarimu, umuyobozi wawe ku kazi cyangwa umuntu uzi akazi kawe. Muhe ibyumweru 1 cyangwa 2.",
     "Ntuzigere wishyura \"umukomisiyoneri\" ngo agukorere cyangwa akwihutishirize ibyangombwa by'akazi. Bisabe gusa ku biro byemewe."
+   ],
+   "label_fr": "Il me manque un document",
+   "title_fr": "Quand un document manque",
+   "points_fr": [
+    "Relisez l'offre : certains documents ne sont demandés qu'après la sélection. Vous pouvez peut-être postuler maintenant sans eux.",
+    "Passeport : faites la demande tôt, cela peut prendre des semaines. Au Rwanda, on le demande sur IremboGov (irembo.gov.rw).",
+    "Extrait de casier judiciaire : au Rwanda, vous pouvez aussi le demander sur IremboGov.",
+    "Diplôme ou relevé de notes pas encore prêt : demandez à votre université une lettre qui dit que vous étudiez ou avez terminé. Beaucoup d'employeurs l'acceptent au début.",
+    "Lettre de recommandation : demandez à un enseignant, un superviseur ou un responsable qui connaît votre travail. Donnez-lui 1 à 2 semaines.",
+    "Ne payez jamais un « agent » pour faire ou « accélérer » des documents pour un emploi. Obtenez-les seulement au bureau officiel."
+   ],
+   "label_sw": "Sina hati fulani",
+   "title_sw": "Hati ikikosekana",
+   "points_sw": [
+    "Soma tangazo tena: hati zingine zinahitajika tu baada ya kuchaguliwa. Unaweza kutuma maombi sasa bila hizo.",
+    "Pasipoti: iombe mapema, inaweza kuchukua wiki kadhaa. Nchini Rwanda unaiomba kwenye IremboGov (irembo.gov.rw).",
+    "Cheti cha kutokuwa na rekodi ya uhalifu: nchini Rwanda unaweza pia kukiomba kwenye IremboGov.",
+    "Cheti au nakala ya alama bado haijawa tayari: omba chuo chako barua inayosema unasoma au umemaliza. Waajiri wengi wanaikubali mwanzoni.",
+    "Barua ya utambulisho: muombe mwalimu, msimamizi au meneja anayejua kazi yako. Mpe wiki 1 hadi 2.",
+    "Usimlipe \"wakala\" akutengenezee au \"aharakishe\" hati za kazi. Zipate tu kwenye ofisi rasmi."
    ]
   },
   {
@@ -79,7 +123,9 @@
     {
      "text": "Open the official page on {host}",
      "href": "{url}",
-     "text_rw": "Fungura urupapuro rwemewe kuri {host}"
+     "text_rw": "Fungura urupapuro rwemewe kuri {host}",
+     "text_fr": "Ouvrir la page officielle sur {host}",
+     "text_sw": "Fungua ukurasa rasmi kwenye {host}"
     }
    ],
    "label_rw": "Urubuga rwo gusabiraho rurangora",
@@ -92,6 +138,28 @@
     "Ohereza CV yawe ari PDF. Yihe izina risobanutse, nka Izina-Irindi-CV.pdf.",
     "Reba isaha (time zone) y'itariki ntarengwa. Ohereza nibura umunsi umwe mbere, kuko imbuga zishobora gutinda ku munsi wa nyuma.",
     "Numara kohereza, ugomba kubona ubutumwa cyangwa email. Bifotore (screenshot)."
+   ],
+   "label_fr": "Le site web est compliqué",
+   "title_fr": "Utiliser le site de candidature",
+   "points_fr": [
+    "Beaucoup d'employeurs vous demandent d'abord de créer un compte. Notez votre e-mail et votre mot de passe, vous en aurez encore besoin.",
+    "Après l'inscription, cherchez un e-mail de confirmation. Regardez aussi dans Spam et Promotions.",
+    "Un ordinateur est souvent plus facile qu'un téléphone pour les longs formulaires.",
+    "La plupart des sites enregistrent votre formulaire au fur et à mesure. Cherchez un bouton « Save » ou « Save draft » pour ne pas perdre votre travail.",
+    "Envoyez votre CV en PDF. Donnez-lui un nom clair, comme Prenom-Nom-CV.pdf.",
+    "Vérifiez le fuseau horaire de la date limite. Envoyez au moins 1 jour avant, les sites peuvent être lents le dernier jour.",
+    "Après l'envoi, vous devriez voir un message ou recevoir un e-mail. Faites-en une capture d'écran."
+   ],
+   "label_sw": "Tovuti inachanganya",
+   "title_sw": "Kupitia tovuti ya maombi",
+   "points_sw": [
+    "Waajiri wengi wanakuomba kufungua akaunti kwanza. Andika barua pepe na nenosiri lako, utavihitaji tena.",
+    "Baada ya kujisajili, tafuta barua pepe ya uthibitisho. Angalia pia Spam na Promotions.",
+    "Kompyuta mara nyingi ni rahisi kuliko simu kwa fomu ndefu.",
+    "Tovuti nyingi huhifadhi fomu yako unapoendelea. Tafuta kitufe cha \"Save\" au \"Save draft\" ili usipoteze kazi yako.",
+    "Pakia CV yako kama PDF. Ipe jina wazi, kama Jina-Ukoo-CV.pdf.",
+    "Angalia saa za eneo za tarehe ya mwisho. Tuma angalau siku 1 kabla, tovuti zinaweza kuwa nzito siku ya mwisho.",
+    "Baada ya kutuma, unapaswa kuona ujumbe au kupata barua pepe. Piga picha ya skrini."
    ]
   },
   {
@@ -116,6 +184,26 @@
     "Koresha amagambo ari mu itangazo. Niba basaba gukorana n'abandi (teamwork), tanga urugero rumwe rw'ukuri.",
     "Andika ukuri gusa. Abakoresha barabigenzura, kandi ikinyoma gishobora gutuma ubusabe bwawe bwangwa.",
     "Saba umwarimu cyangwa inshuti izi Icyongereza neza kubisoma mbere yo kohereza."
+   ],
+   "label_fr": "Je ne sais pas quoi écrire",
+   "title_fr": "Quoi écrire dans votre CV et votre lettre",
+   "points_fr": [
+    "Gardez votre CV sur 1 ou 2 pages : coordonnées, études, expérience (aussi stages, volontariat, projets scolaires), compétences et langues.",
+    "Pour chaque expérience, écrivez ce que vous avez fait et ce que cela a changé. Utilisez des lignes courtes qui commencent par un verbe : « Organised », « Trained », « Served ».",
+    "Une lettre de motivation a 3 parties : pourquoi cet emploi et cet employeur, ce que vous pouvez apporter (2 ou 3 exemples réels), et un court remerciement.",
+    "Utilisez les mots de l'offre. Si elle demande le travail en équipe, donnez un vrai exemple de travail en équipe.",
+    "N'écrivez que des choses vraies. Les employeurs vérifient, et une fausse affirmation peut mettre fin à votre candidature.",
+    "Demandez à un enseignant ou un ami qui parle bien anglais de relire avant d'envoyer."
+   ],
+   "label_sw": "Sijui niandike nini",
+   "title_sw": "Cha kuandika kwenye CV na barua yako",
+   "points_sw": [
+    "CV yako iwe kurasa 1 au 2: mawasiliano, elimu, uzoefu (pia mafunzo kazini, kujitolea, miradi ya shule), ujuzi na lugha.",
+    "Kwa kila uzoefu, andika ulichofanya na kilichobadilika. Tumia mistari mifupi inayoanza na kitenzi: \"Organised\", \"Trained\", \"Served\".",
+    "Barua ya maombi ina sehemu 3: kwa nini kazi hii na mwajiri huyu, unachoweza kuleta (mifano 2 au 3 halisi), na shukrani fupi.",
+    "Tumia maneno yaliyo kwenye tangazo. Likiomba kazi ya pamoja, toa mfano mmoja halisi wa kazi ya pamoja.",
+    "Andika mambo ya kweli tu. Waajiri hukagua, na madai ya uongo yanaweza kumaliza maombi yako.",
+    "Muombe mwalimu au rafiki anayejua Kiingereza vizuri asome kabla ya kutuma."
    ]
   },
   {
@@ -132,12 +220,16 @@
     {
      "text": "Open the Scam check",
      "href": "index.html#check",
-     "text_rw": "Fungura Scam check"
+     "text_rw": "Fungura Scam check",
+     "text_fr": "Ouvrir Vérifier une annonce",
+     "text_sw": "Fungua Kagua tangazo"
     },
     {
      "text": "Open the official page on {host}",
      "href": "{url}",
-     "text_rw": "Fungura urupapuro rwemewe kuri {host}"
+     "text_rw": "Fungura urupapuro rwemewe kuri {host}",
+     "text_fr": "Ouvrir la page officielle sur {host}",
+     "text_sw": "Fungua ukurasa rasmi kwenye {host}"
     }
    ],
    "label_rw": "Sinzi niba ari ukuri",
@@ -147,6 +239,22 @@
     "Akabuto Apply kafungura {host}. Saba aho honyine, si kuri nimero ya WhatsApp cyangwa email y'ubuntu.",
     "Gusaba akazi ni ubuntu. Nihagira ugusaba amafaranga ya viza, ay'isuzuma ry'ubuzima cyangwa \"processing\", hagarara. Ni ubwambuzi.",
     "Hari uwakoherereje ubutumwa cyangwa itangazo kuri aka kazi? Bishyire muri Scam check."
+   ],
+   "label_fr": "Je ne suis pas sûr que ce soit réel",
+   "title_fr": "Cet emploi est-il réel ?",
+   "points_fr": [
+    "Chaque emploi sur HanzeJobs a été vérifié sur le site officiel de l'employeur. La date de vérification est sur la page de l'emploi, sous « Est-ce sûr ? ».",
+    "Le bouton Postuler ouvre {host}. Postulez seulement là, pas via un numéro WhatsApp ou une adresse e-mail gratuite.",
+    "Postuler est gratuit. Si quelqu'un vous demande de l'argent, pour un visa, un examen médical ou un « traitement », arrêtez. C'est une arnaque.",
+    "Quelqu'un vous a envoyé un message ou une annonce sur cet emploi ? Collez-le dans Vérifier une annonce."
+   ],
+   "label_sw": "Sina uhakika kama ni halisi",
+   "title_sw": "Je, kazi hii ni halisi?",
+   "points_sw": [
+    "Kila kazi kwenye HanzeJobs imekaguliwa kwenye tovuti rasmi ya mwajiri. Tarehe ya ukaguzi iko kwenye ukurasa wa kazi, chini ya \"Je, ni salama?\".",
+    "Kitufe cha Tuma maombi kinafungua {host}. Tuma maombi hapo tu, si kupitia namba ya WhatsApp au barua pepe ya bure.",
+    "Kutuma maombi ni bure. Mtu akikuomba pesa, ya viza, uchunguzi wa afya au \"usindikaji\", acha. Ni utapeli.",
+    "Mtu amekutumia ujumbe au tangazo kuhusu kazi hii? Libandike kwenye Kagua tangazo."
    ]
   }
  ]

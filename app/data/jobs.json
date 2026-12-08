@@ -1,7 +1,7 @@
 {
-  "checked_on": "2026-12-03",
+  "checked_on": "2026-12-08",
   "filter": "Abroad; accepts 0-2 years experience or Bachelor's/undergraduate; deadline at least 7 days away (on or after 2026-11-26) or rolling; official source",
-  "scoring": "official source +30, no fee +25, website/email domain match +20, visa/sponsorship route stated +15, clear deadline and contact +10",
+  "scoring": "official source +30, no fee +25, website/email domain match +20, visa/sponsorship route stated +15, clear deadline +10 (rolling or per-vacancy deadline +5)",
   "jobs": [
     {
       "id": "HJ-UPDATE",
@@ -233,8 +233,19 @@
       "type": "Job (paid)",
       "paid": true,
       "deadline": "Rolling",
+      "education": "High school graduate (Grade 12)",
+      "experience": "More than 1 year in hospitality or customer service",
+      "url": "https://external.emiratesgroupcareers.com/en_US/careersmarketplace/JobDetail/Cabin-Crew-Opportunities/267",
       "score": 95,
+      "reasons": [
+        "Official Emirates Group Careers (+30)",
+        "No fee (+25)",
+        "emiratesgroupcareers.com domain (+20)",
+        "Employer-based UAE employment visa (+15)",
+        "Rolling, no fixed deadline (+5)"
+      ],
       "status": "pass",
+      "note": "No Kigali open day found; apply online. Strict appearance and medical rules.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -242,10 +253,39 @@
       "checked_on": "2026-11-26",
       "pay_text": "About AED 11,200/month (~US$3,100), tax-free, plus free shared housing",
       "pay_is_estimate": false,
+      "pay_source": "Emirates careers: AED 4,980 basic + AED 69.60/flying hour, average total AED 11,244/month",
+      "requirements": [
+        "More than 1 year of hospitality or customer service experience",
+        "High school graduate (Grade 12) minimum",
+        "Fluent written and spoken English",
+        "At least 160 cm tall and able to reach 212 cm on tiptoes",
+        "No visible tattoos in uniform",
+        "Able to meet the UAE employment visa requirements"
+      ],
       "pay_short": "~US$3,100/month",
       "title_short": "Cabin Crew",
       "org_short": "Emirates",
-      "pro": true
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "experience_min_years": 1,
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "More than 1 year in hospitality or customer service",
+          "At least 160 cm tall and able to reach 212 cm",
+          "No visible tattoos in uniform"
+        ]
+      }
     },
     {
       "id": "HJ-006",
@@ -255,8 +295,19 @@
       "type": "Job (paid)",
       "paid": true,
       "deadline": "Rolling (per recruitment event)",
+      "education": "Check posting",
+      "experience": "Check posting",
+      "url": "https://careers.qatarairways.com/global/en/c/cabin-crew-cabin-services-jobs",
       "score": 80,
+      "reasons": [
+        "Official Qatar Airways careers (+30)",
+        "No fee (+25)",
+        "qatarairways.com domain (+20)",
+        "Visa handling not yet confirmed on official page (0)",
+        "Deadline varies by event (+5)"
+      ],
       "status": "portal",
+      "note": "Check which recruitment events accept online applications from Rwanda. Link is the cabin crew jobs list, not one vacancy: pick a single posting when one accepts Rwandan applicants.",
       "safety": "Qatar: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Hiring site",
@@ -264,10 +315,10 @@
       "checked_on": "2026-11-24",
       "pay_text": "About QAR 8,000-10,000/month (~US$2,200-2,750), tax-free, plus housing",
       "pay_is_estimate": true,
+      "pay_source": "Aviation salary guides (aviationa2z, 2026)",
       "pay_short": "~US$2,200-2,750/month",
       "title_short": "Cabin Crew",
-      "org_short": "Qatar Airways",
-      "pro": true
+      "org_short": "Qatar Airways"
     },
     {
       "id": "HJ-007",
@@ -277,8 +328,19 @@
       "type": "Paid vocational training",
       "paid": true,
       "deadline": "Not stated",
+      "education": "School certificate; no degree needed",
+      "experience": "None",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207825424-S",
       "score": 90,
+      "reasons": [
+        "Official German government portal (+30)",
+        "No fee (+25)",
+        "Official domain (+20)",
+        "Official vocational training visa route, Section 16a (+15)",
+        "No deadline shown (0)"
+      ],
       "status": "pass_with_condition",
+      "note": "Ad is in German; German (usually B1+) is needed. Starts 2027.",
       "safety": "Germany: Level 2 (Exercise increased caution)",
       "region": "Europe",
       "type_simple": "Training",
@@ -286,10 +348,28 @@
       "checked_on": "2026-11-26",
       "pay_text": "About EUR 1,100-1,200/month in year 1 (legal minimum EUR 724)",
       "pay_is_estimate": true,
+      "pay_source": "BIBB/aubi-plus averages for Fachinformatiker; IHK minimum wage for trainees",
       "pay_short": "~€1,100/month",
       "title_short": "IT Apprentice",
       "org_short": "German employer",
-      "pro": true
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "German at B1 level or higher"
+        ]
+      }
     },
     {
       "id": "HJ-008",
@@ -635,19 +715,50 @@
       "type": "Paid internship",
       "paid": true,
       "deadline": "2026-12-07",
+      "education": "Bachelor's with 2+ years done, Master's student, or graduated within 6 months (political science, development or related)",
+      "experience": "None",
+      "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Rome-Italy/Internship---Partnerships-Team--WFP-London-Global-Office--UK_JR128640",
       "score": 85,
+      "reasons": [
+        "WFP's official Workday system (+30)",
+        "No fee (+25)",
+        "WFP's own job portal (+20)",
+        "WFP does not cover visa costs (0)",
+        "Clear deadline (+10)"
+      ],
       "status": "pass",
+      "note": "Open to all nationalities. 8 months, in person. Stipend up to US$1,000/month plus medical insurance. English level C needed. Travel paid only for nationals of developing countries studying at home.",
       "safety": "UK: not checked",
       "region": "Europe",
       "type_simple": "Internship",
       "country_code": "GB",
       "checked_on": "2026-11-26",
+      "pay_note": "Up to US$1,000/month",
       "pay_text": "Up to US$1,000/month stipend + medical insurance",
       "pay_is_estimate": false,
+      "pay_source": "WFP vacancy notice",
       "pay_short": "Up to US$1,000/month",
       "title_short": "Partnerships Intern",
       "org_short": "WFP",
-      "pro": true
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "fields_ok": [
+          "social"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "Very good English (level C)",
+          "Degree finished within the last 6 months, if graduated"
+        ]
+      }
     },
     {
       "id": "HJ-021",
@@ -860,8 +971,19 @@
       "type": "Job (paid)",
       "paid": true,
       "deadline": "Rolling",
+      "education": "High school (Grade 12)",
+      "experience": "Check the posting",
+      "url": "https://careers.etihad.com/",
       "score": null,
+      "reasons": [
+        "Official Etihad careers (+30)",
+        "No fee: Etihad says it never asks for payment (+25)",
+        "etihad.com domain (+20)",
+        "UAE employment visa via employer (+15)",
+        "Rolling (+5)"
+      ],
       "status": "portal",
+      "note": "Link updated 2026-12-08: the old cabin crew assessment page was removed; this is Etihad's official careers site. The single posting 732478522 showed 'Page not found' when checked by Selemani on 24 Nov 2026. Etihad's cabin crew page lists assessment days (nearest: Cairo, Alexandria, Marrakesh, Tunis, dates TBC). Add a single vacancy when one opens.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Hiring site",
@@ -869,10 +991,10 @@
       "checked_on": "2026-11-24",
       "pay_text": "About AED 10,000/month (~US$2,700), tax-free, plus free housing",
       "pay_is_estimate": true,
+      "pay_source": "Secondary guides citing Etihad vacancy; Etihad page says only 'competitive tax-free salary'",
       "pay_short": "~US$2,700/month",
       "title_short": "Cabin Crew",
-      "org_short": "Etihad",
-      "pro": true
+      "org_short": "Etihad"
     },
     {
       "id": "HJ-027",
@@ -882,8 +1004,19 @@
       "type": "Employer careers portal",
       "paid": true,
       "deadline": "No open vacancy now",
+      "education": "High school",
+      "experience": "1 year customer service required",
+      "url": "https://careers.flydubai.com/cabin-crew",
       "score": 75,
+      "reasons": [
+        "Official flydubai careers (+30)",
+        "No application fee (+25)",
+        "flydubai.com domain (+20)",
+        "Visa not stated (0)",
+        "No open vacancy (0)"
+      ],
       "status": "portal",
+      "note": "No vacancy listed now: join the Talent Community. Training bond of about US$2,650 for year 1 (owed only if you leave early). Age 21+, 158 cm+.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Hiring site",
@@ -891,10 +1024,10 @@
       "checked_on": "2026-11-24",
       "pay_text": "About AED 12,700/month (~US$3,450): AED 8,275 base package + about AED 4,500 flying pay",
       "pay_is_estimate": true,
+      "pay_source": "flydubai figures reported by Gulf News",
       "pay_short": "~US$3,450/month",
       "title_short": "Cabin Crew",
-      "org_short": "flydubai",
-      "pro": true
+      "org_short": "flydubai"
     },
     {
       "id": "HJ-028",
@@ -2190,8 +2323,19 @@
       "type": "Paid vocational training",
       "paid": true,
       "deadline": "Not stated",
+      "education": "School certificate; no degree needed",
+      "experience": "None",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207705111-S",
       "score": 90,
+      "reasons": [
+        "Official German government portal (+30)",
+        "No fee (+25)",
+        "Official domain (+20)",
+        "Official vocational training visa route, Section 16a (+15)",
+        "No deadline shown (0)"
+      ],
       "status": "pass_with_condition",
+      "note": "Ref 10000-1207705111-S. 3-year paid hotel training starting 2027. German at least A2 needed. Apply by email with CV and certificates as one PDF (address on the listing).",
       "safety": "Germany: Level 2 (Exercise increased caution)",
       "region": "Europe",
       "type_simple": "Training",
@@ -2199,10 +2343,28 @@
       "checked_on": "2026-12-03",
       "pay_text": "EUR 1,100 (year 1), 1,200 (year 2), 1,300 (year 3) per month, gross",
       "pay_is_estimate": false,
+      "pay_source": "Employer's listing on Make it in Germany",
       "pay_short": "€1,100–1,300/month",
       "title_short": "Hotel Apprentice",
       "org_short": "Dein Engel",
-      "pro": true
+      "needs": {
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "German at A2 level or higher"
+        ]
+      }
     },
     {
       "id": "HJ-056",
@@ -2567,5 +2729,5 @@
       "German"
     ]
   },
-  "pro_rule": "Jobs and hiring sites that pay about US$1,000/month or more are Pro: free users see title, employer, pay and deadline; the link, requirements and checklist are for Pro only."
+  "pro_rule": "Every job and hiring site is free (since 8 Dec 2026, back to the Mission-S-001 brief). Pro is apply help only: AI answers, tracker, CV templates, alerts."
 }

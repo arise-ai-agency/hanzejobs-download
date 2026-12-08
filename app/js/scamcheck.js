@@ -413,19 +413,20 @@ var SCAMCHECK = (function () {
     }
 
     // English / Kinyarwanda. The rule texts are switched in place (the compiled rules point at the same objects).
-    function rw() { return HJ.lang && HJ.lang() === "rw"; }
+    function code() { var l = HJ.lang ? HJ.lang() : "en"; return T[l] ? l : "en"; }
+    function rw() { return code() !== "en"; } // any non-English language
     function applyLang(rules) {
-      var k = rw();
+      var k = code();
       (rules.rules || []).forEach(function (r) {
         if (!r.reason_en) r.reason_en = r.reason;
-        r.reason = (k && r.reason_rw) || r.reason_en;
+        r.reason = r["reason_" + k] || r.reason_en;
       });
       if (!rules.messages_en) rules.messages_en = rules.messages;
-      rules.messages = (k && rules.messages_rw) || rules.messages_en;
+      rules.messages = rules["messages_" + k] || rules.messages_en;
       var s = rules.salary || {};
       ["reason_no_experience", "reason_very_high"].forEach(function (key) {
         if (!s[key + "_en"]) s[key + "_en"] = s[key];
-        s[key] = (k && s[key + "_rw"]) || s[key + "_en"];
+        s[key] = s[key + "_" + k] || s[key + "_en"];
       });
     }
     var T = {
@@ -456,7 +457,48 @@ var SCAMCHECK = (function () {
         empty: "Banza ushyiremo itangazo, ubutumwa cyangwa link.", run: "Genzura", running: "Biragenzurwa...",
         fail: "Isuzuma ntiryashoboye gufunguka. Reba interineti yawe hanyuma usubize urupapuro." }
     };
-    function t() { return T[rw() ? "rw" : "en"]; }
+    T.fr = { found: "Ce que nous avons trouvé", danger: "Danger : ", warn: "Attention : ", good: "Bon à savoir",
+        tip: "Astuce : collez l'annonce ou le message en entier pour une meilleure vérification.", todo: "Que faire maintenant",
+        todoList: [
+          "<strong>Ne payez jamais</strong> personne pour postuler ou obtenir un emploi. Ni pour un visa, un examen médical, une formation ou un &laquo; traitement &raquo;.",
+          "N'envoyez pas votre passeport, votre pièce d'identité ou vos coordonnées bancaires à quelqu'un que vous n'avez pas vérifié.",
+          "Cherchez le même emploi sur le site de l'employeur. S'il n'y est pas, il n'est probablement pas réel.",
+          "Demandez à quelqu'un de confiance (famille, enseignant, ami qui travaille à l'étranger) avant de répondre.",
+          "<strong>Signalez l'annonce :</strong> utilisez &laquo; Signaler &raquo; sur WhatsApp, Facebook ou le site où vous l'avez vue. " +
+            "Si vous avez perdu de l'argent ou si quelqu'un vous met la pression, appelez le RIB (Rwanda Investigation Bureau) au 166 (gratuit)."],
+        see: "Voir les emplois vérifiés sur HanzeJobs",
+        note: "Cette vérification utilise des règles simples. Elle ne peut pas détecter toutes les arnaques, et un avertissement ne veut pas toujours dire qu'une annonce est fausse.",
+        empty: "Collez d'abord une annonce, un message ou un lien.", run: "Vérifier", running: "Vérification...",
+        fail: "La vérification n'a pas pu se charger. Vérifiez votre connexion et actualisez la page.",
+        notText: "Ceci ne ressemble pas à une annonce. Collez le texte complet de l'annonce, du message ou le lien." };
+    T.sw = { found: "Tulichopata", danger: "Hatari: ", warn: "Tahadhari: ", good: "Vizuri kujua",
+        tip: "Dokezo: bandika tangazo au ujumbe wote kwa ukaguzi bora.", todo: "Cha kufanya sasa",
+        todoList: [
+          "<strong>Usilipe kamwe</strong> mtu yeyote ili kutuma maombi au kupata kazi. Si kwa viza, uchunguzi wa afya, mafunzo au &ldquo;usindikaji&rdquo;.",
+          "Usitume pasipoti, kitambulisho au taarifa za benki kwa mtu ambaye hujamkagua.",
+          "Tafuta kazi hiyo hiyo kwenye tovuti ya mwajiri mwenyewe. Isipokuwepo, huenda si halisi.",
+          "Muulize mtu unayemwamini (familia, mwalimu, rafiki anayefanya kazi nje) kabla ya kujibu.",
+          "<strong>Ripoti tangazo:</strong> tumia &ldquo;Report&rdquo; kwenye WhatsApp, Facebook au tovuti ulipoliona. " +
+            "Ukipoteza pesa au mtu akikushinikiza, piga simu RIB (Rwanda Investigation Bureau) kwa 166 (bure)."],
+        see: "Ona kazi zilizokaguliwa kwenye HanzeJobs",
+        note: "Ukaguzi huu unatumia kanuni rahisi. Hauwezi kugundua kila utapeli, na onyo halimaanishi kila mara kwamba tangazo ni la uongo.",
+        empty: "Bandika kwanza tangazo, ujumbe au kiungo.", run: "Kagua", running: "Inakagua...",
+        fail: "Ukaguzi haukuweza kupakia. Kagua muunganisho wako na upakie ukurasa upya.",
+        notText: "Hii haionekani kama tangazo. Bandika maandishi yote ya tangazo, ujumbe au kiungo." };
+    T.en.notText = "This does not look like an ad. Paste the full text of the ad, the message or the link.";
+    T.rw.notText = "Ibi ntibisa n'itangazo. Shyiramo inyandiko yose y'itangazo, ubutumwa cyangwa link.";
+    LEVELS_FR = {
+      danger: { title: "Danger", lead: "Nous avons trouvé de forts signes d'arnaque. Ne payez rien. N'envoyez pas votre passeport, votre pièce d'identité ou vos coordonnées bancaires." },
+      careful: { title: "Prudence", lead: "Nous avons trouvé quelques signes d'alerte. Vérifiez bien l'annonce avant de répondre ou d'envoyer quoi que ce soit." },
+      clear: { title: "Aucun signe d'alerte trouvé", lead: "Nous n'avons pas trouvé de signes d'arnaque courants. Postulez quand même uniquement sur le site de l'employeur." }
+    };
+    LEVELS_SW = {
+      danger: { title: "Hatari", lead: "Tumepata dalili kubwa za utapeli. Usilipe chochote. Usitume pasipoti, kitambulisho au taarifa za benki." },
+      careful: { title: "Kuwa mwangalifu", lead: "Tumepata dalili kadhaa za onyo. Kagua tangazo kwa makini kabla ya kujibu au kutuma chochote." },
+      clear: { title: "Hakuna dalili za onyo", lead: "Hatukupata dalili za kawaida za utapeli. Hata hivyo, tuma maombi kwenye tovuti ya mwajiri pekee." }
+    };
+    function t() { return T[code()]; }
+    var LEVELS_FR, LEVELS_SW;
     var LEVELS_RW = {
       danger: { title: "Akaga", lead: "Twabonye ibimenyetso bikomeye by'ubwambuzi. Ntiwishyure ikintu na kimwe. Ntiwohereze pasiporo, indangamuntu cyangwa amakuru ya banki." },
       careful: { title: "Witonde", lead: "Twabonye ibimenyetso bimwe biteye impungenge. Banza ugenzure neza itangazo mbere yo gusubiza cyangwa kohereza ikintu." },
@@ -479,7 +521,8 @@ var SCAMCHECK = (function () {
 
     function render(result, shortText) {
       var L = LEVELS[result.level];
-      if (rw()) L = { cls: L.cls, ico: L.ico, title: LEVELS_RW[result.level].title, lead: LEVELS_RW[result.level].lead };
+      var LL = { rw: LEVELS_RW, fr: LEVELS_FR, sw: LEVELS_SW }[code()];
+      if (LL) L = { cls: L.cls, ico: L.ico, title: LL[result.level].title, lead: LL[result.level].lead };
       var X = t();
       var html =
         '<div class="verdict ' + L.cls + '" role="status">' +
@@ -521,6 +564,13 @@ var SCAMCHECK = (function () {
       var text = input.value.trim();
       err.hidden = true;
       if (!text) { err.textContent = t().empty; err.hidden = false; input.focus(); return; }
+      // Random letters (e.g. "fdjhfbcjdv") are not an ad: say so instead of "no warning signs".
+      var words = text.split(/\s+/).filter(function (w) { return /[a-z\u00c0-\u024f]{2,}/i.test(w); });
+      var vowels = (text.match(/[aeiouy\u00e0-\u00fc]/gi) || []).length / Math.max(1, (text.match(/[a-z\u00c0-\u024f]/gi) || []).length);
+      if (!/https?:\/\/|www\.|@/i.test(text) && (words.length < 4 || vowels < 0.2)) {
+        out.innerHTML = ""; out.hidden = true;
+        err.textContent = t().notText; err.hidden = false; input.focus(); return;
+      }
       run.disabled = true;
       run.textContent = t().running;
       if (window.COUNT && COUNT.event) COUNT.event("scam_check", null, null);

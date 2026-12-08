@@ -92,20 +92,16 @@ var HJ = (function () {
   }
   // ---------- Language for help texts (English / Kinyarwanda) ----------
   // Used by the "I'm stuck" helper and the scam check. Saved on this phone.
+  var LANG_CODES = ["en", "fr", "sw", "rw"];
   function lang() {
-    try { return localStorage.getItem("hj_lang") === "rw" ? "rw" : "en"; } catch (e) { return "en"; }
+    try { var l = localStorage.getItem("hj_lang"); return LANG_CODES.indexOf(l) >= 0 ? l : "en"; } catch (e) { return "en"; }
   }
   function setLang(l) {
-    try { localStorage.setItem("hj_lang", l === "rw" ? "rw" : "en"); } catch (e) {}
+    try { localStorage.setItem("hj_lang", LANG_CODES.indexOf(l) >= 0 ? l : "en"); } catch (e) {}
     window.dispatchEvent(new Event("hj:lang"));
   }
-  // Small "English | Kinyarwanda" switch. The buttons carry data-lang; wireLang() hooks them up.
-  function langSwitch() {
-    var l = lang();
-    return '<div class="lang-switch" role="group" aria-label="Language / Ururimi">' +
-      '<button type="button" class="lang-btn" data-lang="en" aria-pressed="' + (l === "en") + '">English</button>' +
-      '<button type="button" class="lang-btn" data-lang="rw" aria-pressed="' + (l === "rw") + '">Kinyarwanda</button></div>';
-  }
+  // The language picker now lives in the header (js/i18n.js), so no extra switch is needed here.
+  function langSwitch() { return ""; }
   function wireLang(root) {
     Array.prototype.forEach.call((root || document).querySelectorAll(".lang-btn"), function (b) {
       b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });

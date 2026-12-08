@@ -33,7 +33,7 @@ var STUCK = (function () {
   }
 
   // English or Kinyarwanda text of a help item (falls back to English).
-  function tr(o, key) { return (HJ.lang && HJ.lang() === "rw" && o[key + "_rw"]) || o[key]; }
+  function tr(o, key) { var l = HJ.lang ? HJ.lang() : "en"; return (l !== "en" && o[key + "_" + l]) || o[key]; }
 
   function linkHtml(l) {
     var href = l.href === "{url}" ? HJ.safeUrl(job.url) : l.href;
@@ -49,10 +49,10 @@ var STUCK = (function () {
     panel.innerHTML = '<p class="count">Loading...</p>';
     loadHelp().then(function (data) {
       var topics = (data && data.topics) || [];
-      var rw = HJ.lang && HJ.lang() === "rw";
+      var Q = { en: "What is hard?", fr: "Qu'est-ce qui est difficile ?", sw: "Nini kigumu?", rw: "Ni iki kikugoye?" };
       panel.innerHTML =
         (HJ.langSwitch ? HJ.langSwitch() : "") +
-        '<h3 class="stuck-q">' + (rw ? "Ni iki kikugoye?" : "What is hard?") + "</h3>" +
+        '<h3 class="stuck-q">' + (Q[HJ.lang ? HJ.lang() : "en"] || Q.en) + "</h3>" +
         '<div class="stuck-topics">' +
           topics.map(function (t, i) {
             return '<button type="button" class="opt stuck-topic" aria-pressed="false" data-topic="' + i + '">' + esc(tr(t, "label")) + "</button>";
