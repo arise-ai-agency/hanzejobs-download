@@ -274,80 +274,88 @@
 },
 "patterns": [
 [
-"^(?P<n>\\d+) open opportunities \\(jobs, internships and training\\)$",
+"^(?<n>\\d+) open opportunities \\(jobs, internships and training\\)$",
 "Nafasi {n} zilizo wazi (kazi, mafunzo kazini na mafunzo)"
 ],
 [
-"^(?P<n>\\d+) days left$",
+"^(?<n>\\d+) days left$",
 "Siku {n} zimebaki"
 ],
 [
-"^Closed jobs \\((?P<n>\\d+)\\)$",
+"^Closed jobs \\((?<n>\\d+)\\)$",
 "Kazi zilizofungwa ({n})"
 ],
 [
-"^(?P<n>\\d+) of (?P<m>\\d+)$",
+"^(?<n>\\d+) of (?<m>\\d+)$",
 "{n} kati ya {m}"
 ],
 [
-"^(?P<n>\\d+)\\+ years? experience$",
+"^(?<n>\\d+)\\+ years? experience$",
 "Uzoefu wa mwaka {n}+"
 ],
 [
-"^HanzeJobs version (?P<x>.+)$",
+"^HanzeJobs version (?<x>.+)$",
 "HanzeJobs toleo {x}"
 ],
 [
-"^Legit score (?P<n>\\d+) out of 100$",
+"^Legit score (?<n>\\d+) out of 100$",
 "Alama ya uhalali {n} kati ya 100"
 ],
 [
-"^Flag of (?P<x>[A-Z]{2})$",
+"^Flag of (?<x>[A-Z]{2})$",
 "Bendera ya {x}"
 ],
 [
-"^Share (?P<t>.+)$",
+"^Share (?<t>.+)$",
 "Shiriki {t}"
 ],
 [
-"^Save (?P<t>.+)$",
+"^Save (?<t>.+)$",
 "Hifadhi {t}"
 ],
 [
-"^Remove filter: (?P<t>.+)$",
+"^Remove filter: (?<t>.+)$",
 "Ondoa kichujio: {t}"
 ],
 [
-"^Opens (?P<x>\\S+) ·$",
+"^Opens (?<x>\\S+) ·$",
 "Inafungua {x} ·"
 ],
 [
-"^Added (?P<d>.+) · Deadline (?P<t>.+)$",
+"^Added (?<d>.+) · Deadline (?<t>.+)$",
 "Imeongezwa {d} · Tarehe ya mwisho: {t}"
 ],
 [
-"^The deadline passed on (?P<d>.+)\\. You can no longer apply\\.$",
+"^The deadline passed on (?<d>.+)\\. You can no longer apply\\.$",
 "Tarehe ya mwisho ilipita {d}. Huwezi kutuma maombi tena."
 ],
 [
-"^✓ Checked on (?P<d>.+)$",
+"^✓ Checked on (?<d>.+)$",
 "✓ Imekaguliwa {d}"
 ],
 [
-"^Get Pro · (?P<p>.+) / month$",
+"^Get Pro · (?<p>.+) / month$",
 "Pata Pro · {p} / mwezi"
 ],
 [
-"^(?P<p>[\\d,]+ RWF) / month$",
+"^(?<p>[\\d,]+ RWF) / month$",
 "{p} / mwezi"
 ],
 [
-"^~(?P<p>.+)/month$",
+"^~(?<p>.+)/month$",
 "~{p}/mwezi"
 ],
 [
-"^Deadline (?P<t>.+)$",
+"^Deadline (?<t>.+)$",
 "Tarehe ya mwisho: {t}"
+],
+[
+"^(?<x>.+) Intern$",
+"Mwanafunzi wa mafunzo kazini – {x}"
+],
+[
+"^~(?<p>.+) \\(year 1\\)$",
+"~{p} (mwaka 1)"
 ]
 ]
 }

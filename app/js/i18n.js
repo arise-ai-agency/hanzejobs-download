@@ -14,7 +14,7 @@
 
   function load(code) {
     if (code === "en" || dicts[code]) return Promise.resolve(dicts[code]);
-    return fetch("data/i18n/" + code + ".json?v=1").then(function (r) { return r.json(); }).then(function (d) {
+    return fetch("data/i18n/" + code + ".json?v=2").then(function (r) { return r.json(); }).then(function (d) {
       d.re = (d.patterns || []).map(function (p) { return [new RegExp(p[0]), p[1]]; });
       dicts[code] = d; return d;
     }).catch(function () { return null; });
