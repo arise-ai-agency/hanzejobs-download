@@ -1,6 +1,6 @@
 {
- "about": "Help for the \"I'm stuck\" button on each job page (js/stuck.js). {org} = the employer, {job} = the short job name, {host} = the official website. A link href \"{url}\" opens the official job page.",
- "updated": "2026-11-25",
+ "about": "Help for the \"I'm stuck\" button on each job page (js/stuck.js). {org} = the employer, {job} = the short job name, {host} = the official website. A link href \"{url}\" opens the official job page. Fields ending in _rw are the Kinyarwanda text (shown when the person picks Kinyarwanda).",
+ "updated": "2026-12-08",
  "topics": [
   {
    "id": "requirement",
@@ -14,7 +14,23 @@
     "\"Fluent\" means you can work all day in that language. \"Working knowledge\" means you can read and write emails in it.",
     "If you meet most of the \"required\" points, it is usually worth applying. If you miss a \"required\" point, your application may be rejected."
    ],
-   "links": [{ "text": "Read the full vacancy on {host}", "href": "{url}" }]
+   "links": [
+    {
+     "text": "Read the full vacancy on {host}",
+     "href": "{url}",
+     "text_rw": "Soma itangazo ryose kuri {host}"
+    }
+   ],
+   "label_rw": "Sinumva icyo basaba",
+   "title_rw": "Kumva ibyo akazi gasaba",
+   "points_rw": [
+    "\"Required\" cyangwa \"must have\" bivuga ko ari ngombwa. \"Desirable\", \"an asset\" cyangwa \"a plus\" bivuga ko byagufasha, ariko ushobora gusaba utabifite.",
+    "\"Bachelor's degree\" ni impamyabumenyi ya kaminuza (A0 mu Rwanda). \"Advanced degree\" akenshi ni Master's.",
+    "\"Enrolled in\" bivuga ko ukiri kwiga ubu. \"Graduated within the last year\" bibarwa uhereye ku itariki iri ku mpamyabumenyi yawe.",
+    "\"Years of experience\" ni imyaka wakoze nyuma yo kwiga. Bamwe babara na stage (internship) n'ubukorerabushake. Soma itangazo ry'akazi urebe.",
+    "\"Fluent\" bivuga ko ushobora gukoresha urwo rurimi umunsi wose ku kazi. \"Working knowledge\" bivuga ko ushobora gusoma no kwandika email muri urwo rurimi.",
+    "Niba wujuje byinshi mu byo bavuga ko ari ngombwa (\"required\"), akenshi biba bikwiye gusaba. Niba hari icya ngombwa udafite, ubusabe bwawe bushobora kwangwa."
+   ]
   },
   {
    "id": "document",
@@ -28,7 +44,23 @@
     "Recommendation letter: ask a teacher, a supervisor or a manager who knows your work. Give them 1 to 2 weeks.",
     "Never pay an \"agent\" to make or \"fast-track\" documents for a job. Get them only from the official office."
    ],
-   "links": [{ "text": "Open IremboGov", "href": "https://irembo.gov.rw" }]
+   "links": [
+    {
+     "text": "Open IremboGov",
+     "href": "https://irembo.gov.rw",
+     "text_rw": "Fungura IremboGov"
+    }
+   ],
+   "label_rw": "Hari icyangombwa ntafite",
+   "title_rw": "Iyo hari icyangombwa kibura",
+   "points_rw": [
+    "Ongera usome itangazo: ibyangombwa bimwe bisabwa nyuma yo gutoranywa. Ushobora gusaba ubu utarabibona.",
+    "Pasiporo: yisabe kare, ishobora gutinda ibyumweru. Mu Rwanda uyisaba kuri IremboGov (irembo.gov.rw).",
+    "Icyemezo cy'uko nta cyaha wakatiwe (criminal record): mu Rwanda nacyo ugisaba kuri IremboGov.",
+    "Niba impamyabumenyi cyangwa transcript bitaraboneka: saba kaminuza yawe ibaruwa yemeza ko wiga cyangwa ko warangije. Abakoresha benshi barayemera mbere.",
+    "Ibaruwa y'ubuhamya (recommendation): yisabe umwarimu, umuyobozi wawe ku kazi cyangwa umuntu uzi akazi kawe. Muhe ibyumweru 1 cyangwa 2.",
+    "Ntuzigere wishyura \"umukomisiyoneri\" ngo agukorere cyangwa akwihutishirize ibyangombwa by'akazi. Bisabe gusa ku biro byemewe."
+   ]
   },
   {
    "id": "website",
@@ -43,7 +75,24 @@
     "Check the time zone of the deadline. Submit at least 1 day early, sites can be slow on the last day.",
     "After you submit, you should see a message or get an email. Take a screenshot of it."
    ],
-   "links": [{ "text": "Open the official page on {host}", "href": "{url}" }]
+   "links": [
+    {
+     "text": "Open the official page on {host}",
+     "href": "{url}",
+     "text_rw": "Fungura urupapuro rwemewe kuri {host}"
+    }
+   ],
+   "label_rw": "Urubuga rwo gusabiraho rurangora",
+   "title_rw": "Uko wanyura ku rubuga rwo gusaba akazi",
+   "points_rw": [
+    "Abakoresha benshi bagusaba kubanza gufungura konti. Andika email n'ijambobanga wakoresheje, uzabikenera nanone.",
+    "Nyuma yo kwiyandikisha, reba email ikwemeza. Reba no muri Spam na Promotions.",
+    "Mudasobwa (laptop) akenshi yoroshye kuruta telefoni ku mafishi maremare.",
+    "Imbuga nyinshi zibika ifishi yawe uko ugenda wuzuza. Shaka akabuto \"Save\" cyangwa \"Save draft\" kugira ngo udatakaza ibyo wanditse.",
+    "Ohereza CV yawe ari PDF. Yihe izina risobanutse, nka Izina-Irindi-CV.pdf.",
+    "Reba isaha (time zone) y'itariki ntarengwa. Ohereza nibura umunsi umwe mbere, kuko imbuga zishobora gutinda ku munsi wa nyuma.",
+    "Numara kohereza, ugomba kubona ubutumwa cyangwa email. Bifotore (screenshot)."
+   ]
   },
   {
    "id": "write",
@@ -57,7 +106,17 @@
     "Only write true things. Employers check, and a false claim can end your application.",
     "Ask a teacher or a friend with good English to read it before you send it."
    ],
-   "links": []
+   "links": [],
+   "label_rw": "Sinzi icyo nandika",
+   "title_rw": "Icyo wandika muri CV n'ibaruwa",
+   "points_rw": [
+    "CV yawe ibe impapuro 1 cyangwa 2: aho ubarizwa, amashuri, uburambe (na stage, ubukorerabushake, imishinga y'ishuri), ubumenyi n'indimi.",
+    "Kuri buri burambe, andika icyo wakoze n'icyo byahinduye. Koresha imirongo migufi itangirwa n'inshinga: \"Organised\", \"Trained\", \"Served\".",
+    "Ibaruwa isaba akazi (motivation letter) igira ibice 3: impamvu ushaka aka kazi n'uyu mukoresha, icyo wazana (ingero 2 cyangwa 3 z'ukuri), no gushimira mu magambo make.",
+    "Koresha amagambo ari mu itangazo. Niba basaba gukorana n'abandi (teamwork), tanga urugero rumwe rw'ukuri.",
+    "Andika ukuri gusa. Abakoresha barabigenzura, kandi ikinyoma gishobora gutuma ubusabe bwawe bwangwa.",
+    "Saba umwarimu cyangwa inshuti izi Icyongereza neza kubisoma mbere yo kohereza."
+   ]
   },
   {
    "id": "real",
@@ -70,8 +129,24 @@
     "Got a message or an ad about this job from someone else? Paste it in the Scam check."
    ],
    "links": [
-    { "text": "Open the Scam check", "href": "index.html#check" },
-    { "text": "Open the official page on {host}", "href": "{url}" }
+    {
+     "text": "Open the Scam check",
+     "href": "index.html#check",
+     "text_rw": "Fungura Scam check"
+    },
+    {
+     "text": "Open the official page on {host}",
+     "href": "{url}",
+     "text_rw": "Fungura urupapuro rwemewe kuri {host}"
+    }
+   ],
+   "label_rw": "Sinzi niba ari ukuri",
+   "title_rw": "Ese aka kazi ni ak'ukuri?",
+   "points_rw": [
+    "Buri kazi kari kuri HanzeJobs kagenzuwe ku rubuga rwemewe rw'umukoresha. Itariki kagenzuweho iri ku rupapuro rw'akazi, ahanditse \"Is it safe?\".",
+    "Akabuto Apply kafungura {host}. Saba aho honyine, si kuri nimero ya WhatsApp cyangwa email y'ubuntu.",
+    "Gusaba akazi ni ubuntu. Nihagira ugusaba amafaranga ya viza, ay'isuzuma ry'ubuzima cyangwa \"processing\", hagarara. Ni ubwambuzi.",
+    "Hari uwakoherereje ubutumwa cyangwa itangazo kuri aka kazi? Bishyire muri Scam check."
    ]
   }
  ]

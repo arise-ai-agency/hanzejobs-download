@@ -54,7 +54,25 @@ var ADMIN = (function () {
       stat(n.accounts, "accounts", "People who registered. See the list below.") +
       (jobs ? stat(jobs.jobs, "open jobs (Jobs tab)", "Checked jobs, not past their deadline.") +
               stat(jobs.sites, "hiring sites (Hiring sites tab)", "Official career pages of big employers, not one single job.") : "") +
-      "</div></div>";
+      "</div></div>" + testHtml(n);
+  }
+  // Mission-S-001 brief: "Success in 2 weeks". Each line shows the number now against the target.
+  function testHtml(n) {
+    if (n.job_opens == null) return "";
+    function row(label, now, target) {
+      var ok = Number(now) >= target;
+      return "<li><span>" + esc(label) + "</span><strong" + (ok ? ' class="ok"' : "") + ">" + esc(String(now)) + " / " + target + (ok ? " &#10003;" : "") + "</strong></li>";
+    }
+    return '<div class="admin-numbers"><h3>Customer test: brief targets</h3><ul class="admin-targets">' +
+      row("Devices that tried it", n.visitors_total, 8) +
+      row("Opened at least 3 jobs", n.opened_3_jobs, 2) +
+      row("Clicked Apply on a real job", n.appliers, 3) +
+      row("Came back on another day", n.returned, 1) +
+      row("Shared a job", n.sharers, 1) +
+      "</ul>" +
+      '<p class="admin-meta">Also: ' + esc(String(n.job_opens)) + " job pages opened, " + esc(String(n.apply_clicks)) + " apply clicks, " +
+        esc(String(n.shares)) + " shares, " + esc(String(n.helper_uses)) + " &ldquo;I&rsquo;m stuck&rdquo; uses, " + esc(String(n.scam_checks)) +
+        " scam checks. &ldquo;Paid or said they would pay&rdquo; (target 1) comes from your calls with testers.</p></div>";
   }
   function loadNumbers() {
     var nums = AUTH.client().rpc("admin_numbers").then(function (res) { return res.error ? null : res.data; }, function () { return null; });

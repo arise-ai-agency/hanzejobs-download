@@ -1,6 +1,6 @@
 // HanzeJobs Pro: the pricing page (#pro) and the templates page (#templates).
-// Most jobs, their links, checklists, the scam check and sharing are FREE forever. Pro adds high-pay jobs
-// (about US$1,000/month or more: apply link, requirements, checklist) and extra tools.
+// Every job, its link, checklist, the scam check and sharing are FREE forever (Mission-S-001 brief).
+// Pro is apply help only: AI answers in "I'm stuck", application tracker, CV templates and alerts.
 // There is no payment in the app yet (the company has not decided its payment policy).
 // During testing Pro is free: testers get an unlock code from the team and type it here.
 // "I want Pro", "Get Pro" and "See Pro" taps are counted by js/counters.js (data-pro-src).
@@ -8,8 +8,8 @@
 // When Pro changes (code unlocked), the event "hj:pro" is sent so the header and lists can redraw.
 var PRO = (function () {
   var esc = HJ.esc;
-  var PRICE = "5,000 RWF";
-  var MONTHS = 3;
+  var PRICE = "1,000 RWF";
+  var MONTHS = 1;
   var CHECK = '<span class="pl-ico" aria-hidden="true">&#10003;</span>';
 
   function relayout() { window.dispatchEvent(new Event("resize")); }
@@ -21,10 +21,10 @@ var PRO = (function () {
     return '<div class="help-card alert">' +
         "<h3>&#9989; Jobs are free. Always.</h3>" +
         "<ul>" +
-          "<li>Most jobs, their apply links, checklists, the scam check and sharing are <strong>free forever</strong>. High-pay jobs are part of Pro.</li>" +
+          "<li>Every job, its apply link, checklist, the scam check and sharing are <strong>free forever</strong>.</li>" +
           "<li>HanzeJobs <strong>never</strong> charges you to apply or to get a job.</li>" +
           "<li>We are not an agent. We never take a placement fee.</li>" +
-          "<li>Pro pays for HanzeJobs&rsquo; checking work, not for the job itself.</li>" +
+          "<li>Pro is help to apply (answers, tracker, CV, alerts), never the job itself.</li>" +
           "<li>Pro is optional. You never need it to apply for a job.</li>" +
         "</ul>" +
       "</div>";
@@ -32,7 +32,7 @@ var PRO = (function () {
 
   function plans() {
     var free = [
-      "All other checked jobs and hiring sites",
+      "Every checked job and hiring site",
       "Official apply links",
       "Legit score and travel safety",
       "&ldquo;What you need&rdquo; checklist",
@@ -42,11 +42,11 @@ var PRO = (function () {
       "&ldquo;I&rsquo;m stuck&rdquo; help"
     ];
     var pro = [
-      { t: "High-pay jobs (about US$1,000/month or more): apply link, requirements and checklist" },
+      { t: "&ldquo;I&rsquo;m stuck&rdquo; answers written for your form, from your profile", soon: true },
       { t: "Application tracker: Interested, Applied, Interview&hellip; with a short note" },
       { t: "CV and cover letter templates in simple English" },
       { t: "Deadline reminders on WhatsApp", soon: true },
-      { t: "Unlimited &ldquo;Ask a question&rdquo; in I&rsquo;m stuck", soon: true }
+      { t: "New-job alerts on WhatsApp", soon: true }
     ];
     return '<div class="plans">' +
       '<div class="plan">' +
@@ -56,7 +56,7 @@ var PRO = (function () {
       "</div>" +
       '<div class="plan pro">' +
         '<h2 class="plan-name">Pro <span class="pro-badge">Pro</span></h2>' +
-        '<p class="plan-price">' + (salesOpen() ? PRICE + " <span>/ " + MONTHS + " months</span>" : "Free <span>during testing</span>") + "</p>" +
+        '<p class="plan-price">' + (salesOpen() ? PRICE + " <span>/ month</span>" : "Free <span>during testing</span>") + "</p>" +
         '<p class="small">' + (salesOpen() ? "One payment. It does not renew by itself." : "There is no payment yet.") + "</p>" +
         '<p class="plan-plus">Everything in Free, plus:</p>' +
         '<ul class="plan-list">' + pro.map(function (p) {
@@ -141,8 +141,8 @@ var PRO = (function () {
   function faq() {
     return '<div class="help-card faq"><h3>Questions</h3>' +
       "<dl>" +
-        "<dt>Is it a subscription?</dt><dd>" + (salesOpen() ? "No. It is one price for " + MONTHS + " months, and it does not renew by itself." : "No. During testing, Pro is free. There is no payment.") + "</dd>" +
-        "<dt>Do I need Pro to apply for a job?</dt><dd>No. You apply on the employer&rsquo;s own site for free. Pro only shows you our checked list of high-pay jobs and extra tools.</dd>" +
+        "<dt>Is it a subscription?</dt><dd>" + (salesOpen() ? "No. You pay " + PRICE + " for one month, and it does not renew by itself." : "No. During testing, Pro is free. There is no payment.") + "</dd>" +
+        "<dt>Do I need Pro to apply for a job?</dt><dd>No. You apply on the employer&rsquo;s own site for free. Every job is free. Pro only adds help to apply.</dd>" +
       "</dl></div>";
   }
 
@@ -221,7 +221,7 @@ var PRO = (function () {
           return "<li>" + CHECK + "<span><strong>" + esc(t.title) + "</strong><br><span class=\"small\">" + esc(t.use_for) + "</span></span></li>";
         }).join("") + "</ul>" +
         (lines ? '<div class="tpl-preview" aria-hidden="true"><pre class="tpl-text">' + esc(lines) + "</pre></div>" : "") +
-        '<p><a class="btn" href="#pro" data-pro-src="templates_get">Get Pro &middot; ' + PRICE + " / " + MONTHS + " months</a></p>" +
+        '<p><a class="btn" href="#pro" data-pro-src="templates_get">Get Pro &middot; ' + PRICE + " / month</a></p>" +
         '<p class="small">Jobs and apply links stay free. You do not need Pro to apply.</p>' +
       "</div>";
   }
@@ -303,7 +303,7 @@ var PRO = (function () {
     }
     return '<a class="profile-cta pro-cta" href="#pro">' +
       '<span class="cta-ico" aria-hidden="true">&#11088;</span>' +
-      "<span><strong>HanzeJobs Pro</strong> &ndash; high-pay jobs, application tracker and CV templates." + PRICE + " for " + MONTHS + " months. " +
+      "<span><strong>HanzeJobs Pro</strong> &ndash; help to apply: tracker, CV templates and alerts. " + PRICE + " / month. " +
       '<span class="cta-time">Jobs stay free.</span></span>' +
       '<span class="cta-arrow" aria-hidden="true">&rarr;</span></a>';
   }

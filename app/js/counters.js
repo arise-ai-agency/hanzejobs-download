@@ -81,7 +81,31 @@ var COUNT = (function () {
     setTimeout(go, 800);
   });
 
-  try { visit(); } catch (e) { /* never break the app */ }
+  // ---------- What people do (for the customer test, Mission-S-001 brief) ----------
+  //   public.events : job_open, apply_click, share, helper_use, scam_check (insert only, no name or email).
+  function event(kind, jobId, detail) {
+    return add("events", { device_id: deviceId(), kind: String(kind).slice(0, 20),
+      job_id: jobId ? String(jobId).slice(0, 20) : null, detail: detail ? String(detail).slice(0, 40) : null });
+  }
+  function pageJobId() {
+    try { return /job\.html$/i.test(location.pathname) ? new URLSearchParams(location.search).get("id") : null; } catch (e) { return null; }
+  }
+  // Apply / official-site buttons on a job page, and Share buttons anywhere.
+  document.addEventListener("click", function (ev) {
+    try {
+      var t = ev.target && ev.target.closest ? ev.target : null;
+      if (!t) return;
+      var share = t.closest("[data-share]");
+      if (share) { event("share", share.getAttribute("data-share"), null); return; }
+      var id = pageJobId();
+      var a = t.closest("a[target=_blank]");
+      var main = document.getElementById("apply");
+      if (id && a && main && a.href === main.href) event("apply_click", id, a === main ? "button" : "link");
+    } catch (e) { /* never break the app */ }
+  }, true);
 
-  return { deviceId: deviceId, proTap: proTap };
+  try { visit(); } catch (e) { /* never break the app */ }
+  try { var openId = pageJobId(); if (openId) event("job_open", openId, null); } catch (e) { /* never break the app */ }
+
+  return { deviceId: deviceId, proTap: proTap, event: event };
 })();

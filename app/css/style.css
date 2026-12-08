@@ -80,9 +80,8 @@ button { font: inherit; }
 .search input:focus { border-color: var(--orange); box-shadow: 0 0 0 4px var(--orange-soft); }
 
 .chips {
-  display: flex; gap: 5px;
-  overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
-  margin: 0 -16px; padding: 2px 16px 4px;
+  display: flex; gap: 5px; flex-wrap: wrap; /* wrap so no filter (e.g. Saved) hides off the right edge */
+  margin: 0; padding: 2px 0 4px;
 }
 .chips::-webkit-scrollbar { display: none; }
 .chip {
@@ -694,3 +693,10 @@ a.jobcard:active { transform: scale(0.99); }
 .update-bar .btn { width: auto; flex: none; }
 .chip-toggle { font-family: inherit; cursor: pointer; }
 .chip-toggle[aria-pressed="true"] { background: var(--green-soft); border-color: #1F5130; color: #1F5130; font-weight: 700; }
+/* English / Kinyarwanda switch (I'm stuck helper and Check an ad) */
+.lang-switch { display: inline-flex; gap: 4px; padding: 3px; margin: 0 0 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--card); }
+.lang-btn { font: inherit; font-size: .82rem; font-weight: 700; border: 0; border-radius: 999px; padding: 6px 12px; background: transparent; color: var(--muted); cursor: pointer; min-height: 32px; }
+.lang-btn[aria-pressed="true"] { background: var(--green-soft); color: #1F5130; }
+.admin-targets { list-style: none; margin: 0; padding: 0; }
+.admin-targets li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.admin-targets strong.ok { color: #1F5130; }

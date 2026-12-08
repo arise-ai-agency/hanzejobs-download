@@ -24,7 +24,7 @@ var TRACKER = (function () {
           FIT.STATUSES.map(function (s) { return s.label; }).join(", ").replace(/, ([^,]*)$/, " or $1") +
           ", and add a short note.</p>" +
         (app ? '<p class="small">Your last status: <span class="tag st st-' + esc(app.status) + '">' + esc(FIT.statusLabel(app.status)) + "</span></p>" : "") +
-        '<p><a class="btn outline small-btn" href="index.html#pro" data-pro-src="tracker_get">Get Pro &middot; ' + (window.PRO ? PRO.PRICE : "5,000 RWF") + " / 3 months</a></p>" +
+        '<p><a class="btn outline small-btn" href="index.html#pro" data-pro-src="tracker_get">Get Pro &middot; ' + (window.PRO ? PRO.PRICE : "1,000 RWF") + " / month</a></p>" +
         '<p class="small">Applying is free. You never need Pro to apply.</p>' +
       "</div>";
   }

@@ -32,13 +32,16 @@ var STUCK = (function () {
     });
   }
 
+  // English or Kinyarwanda text of a help item (falls back to English).
+  function tr(o, key) { return (HJ.lang && HJ.lang() === "rw" && o[key + "_rw"]) || o[key]; }
+
   function linkHtml(l) {
     var href = l.href === "{url}" ? HJ.safeUrl(job.url) : l.href;
     if (!href) return "";
     var external = /^https:\/\//i.test(href);
     if (!external && !/^(index\.html|#)/.test(href)) return ""; // only app pages or https sites
     return '<a class="btn outline small-btn" href="' + esc(href) + '"' + (external ? ' target="_blank" rel="noopener noreferrer"' : "") + ">" +
-      esc(fill(l.text)) + (external ? ' <span aria-hidden="true">&#8599;</span>' : "") + "</a>";
+      esc(fill(tr(l, "text"))) + (external ? ' <span aria-hidden="true">&#8599;</span>' : "") + "</a>";
   }
 
   // ---------- Step 1: topics ----------
@@ -46,17 +49,21 @@ var STUCK = (function () {
     panel.innerHTML = '<p class="count">Loading...</p>';
     loadHelp().then(function (data) {
       var topics = (data && data.topics) || [];
+      var rw = HJ.lang && HJ.lang() === "rw";
       panel.innerHTML =
-        '<h3 class="stuck-q">What is hard?</h3>' +
+        (HJ.langSwitch ? HJ.langSwitch() : "") +
+        '<h3 class="stuck-q">' + (rw ? "Ni iki kikugoye?" : "What is hard?") + "</h3>" +
         '<div class="stuck-topics">' +
           topics.map(function (t, i) {
-            return '<button type="button" class="opt stuck-topic" aria-pressed="false" data-topic="' + i + '">' + esc(t.label) + "</button>";
+            return '<button type="button" class="opt stuck-topic" aria-pressed="false" data-topic="' + i + '">' + esc(tr(t, "label")) + "</button>";
           }).join("") +
         "</div>" +
         '<div class="stuck-help" id="stuck-help" aria-live="polite"></div>' +
         '<div class="stuck-ask" id="stuck-ask"></div>';
+      if (HJ.wireLang) HJ.wireLang(panel);
       Array.prototype.forEach.call(panel.querySelectorAll("[data-topic]"), function (b) {
         b.addEventListener("click", function () {
+          if (window.COUNT && COUNT.event) COUNT.event("helper_use", job && job.id, topics[Number(b.getAttribute("data-topic"))].id);
           Array.prototype.forEach.call(panel.querySelectorAll("[data-topic]"), function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
           showTopic(topics[Number(b.getAttribute("data-topic"))]);
         });
@@ -74,8 +81,8 @@ var STUCK = (function () {
     var links = (t.links || []).map(linkHtml).filter(Boolean).join("");
     box.innerHTML =
       '<div class="stuck-card">' +
-        "<h4>" + esc(fill(t.title)) + "</h4>" +
-        "<ul>" + (t.points || []).map(function (p) { return "<li>" + esc(fill(p)) + "</li>"; }).join("") + "</ul>" +
+        "<h4>" + esc(fill(tr(t, "title"))) + "</h4>" +
+        "<ul>" + (tr(t, "points") || []).map(function (p) { return "<li>" + esc(fill(p)) + "</li>"; }).join("") + "</ul>" +
         (links ? '<div class="stuck-links">' + links + "</div>" : "") +
       "</div>";
     relayout();
@@ -163,7 +170,7 @@ var STUCK = (function () {
   function block() {
     return '<div class="stuck">' +
       '<button type="button" class="btn outline stuck-btn" id="stuck-open" aria-expanded="false" aria-controls="stuck-panel">' +
-        '<span aria-hidden="true">&#128587;</span> I&rsquo;m stuck</button>' +
+        '<span aria-hidden="true">&#128587;</span> I&rsquo;m stuck &middot; Nkeneye ubufasha</button>' +
       '<div class="stuck-panel" id="stuck-panel" hidden></div>' +
     "</div>";
   }
@@ -180,6 +187,7 @@ var STUCK = (function () {
       if (show && !panel.childNodes.length) renderTopics(panel);
       relayout();
     });
+    window.addEventListener("hj:lang", function () { if (!panel.hidden) renderTopics(panel); });
     if (!watching && window.AUTH) {
       watching = true;
       AUTH.onChange(function () { renderAsk(); });

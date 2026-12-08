@@ -90,6 +90,28 @@ var HJ = (function () {
     }
     return false;
   }
+  // ---------- Language for help texts (English / Kinyarwanda) ----------
+  // Used by the "I'm stuck" helper and the scam check. Saved on this phone.
+  function lang() {
+    try { return localStorage.getItem("hj_lang") === "rw" ? "rw" : "en"; } catch (e) { return "en"; }
+  }
+  function setLang(l) {
+    try { localStorage.setItem("hj_lang", l === "rw" ? "rw" : "en"); } catch (e) {}
+    window.dispatchEvent(new Event("hj:lang"));
+  }
+  // Small "English | Kinyarwanda" switch. The buttons carry data-lang; wireLang() hooks them up.
+  function langSwitch() {
+    var l = lang();
+    return '<div class="lang-switch" role="group" aria-label="Language / Ururimi">' +
+      '<button type="button" class="lang-btn" data-lang="en" aria-pressed="' + (l === "en") + '">English</button>' +
+      '<button type="button" class="lang-btn" data-lang="rw" aria-pressed="' + (l === "rw") + '">Kinyarwanda</button></div>';
+  }
+  function wireLang(root) {
+    Array.prototype.forEach.call((root || document).querySelectorAll(".lang-btn"), function (b) {
+      b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+    });
+  }
+
   // "HanzeJobs version ..." under Help, so we can tell which copy a phone has.
   function showVersion() {
     var el = document.getElementById("app-version");
@@ -360,6 +382,7 @@ var HJ = (function () {
   }
 
   return {
+    lang: lang, setLang: setLang, langSwitch: langSwitch, wireLang: wireLang,
     meta: meta, loadJobs: loadJobs, toast: toast, esc: esc, txt: txt, formatDate: formatDate, safeUrl: safeUrl,
     parseISO: parseISO, daysFromToday: daysFromToday,
     SIMPLE_TYPES: SIMPLE_TYPES, simpleType: simpleType, countryCode: countryCode, region: region,

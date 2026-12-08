@@ -412,6 +412,57 @@ var SCAMCHECK = (function () {
       return data;
     }
 
+    // English / Kinyarwanda. The rule texts are switched in place (the compiled rules point at the same objects).
+    function rw() { return HJ.lang && HJ.lang() === "rw"; }
+    function applyLang(rules) {
+      var k = rw();
+      (rules.rules || []).forEach(function (r) {
+        if (!r.reason_en) r.reason_en = r.reason;
+        r.reason = (k && r.reason_rw) || r.reason_en;
+      });
+      if (!rules.messages_en) rules.messages_en = rules.messages;
+      rules.messages = (k && rules.messages_rw) || rules.messages_en;
+      var s = rules.salary || {};
+      ["reason_no_experience", "reason_very_high"].forEach(function (key) {
+        if (!s[key + "_en"]) s[key + "_en"] = s[key];
+        s[key] = (k && s[key + "_rw"]) || s[key + "_en"];
+      });
+    }
+    var T = {
+      en: { found: "What we found", danger: "Danger: ", warn: "Warning: ", good: "Good to know",
+        tip: "Tip: paste the full ad or message for a better check.", todo: "What to do now",
+        todoList: [
+          "<strong>Never pay</strong> anyone to apply or to get a job. Not for a visa, a medical test, training or &ldquo;processing&rdquo;.",
+          "Do not send your passport, ID or bank details to anyone you have not checked.",
+          "Find the same job on the employer's own website. If it is not there, it is probably not real.",
+          "Ask someone you trust (family, a teacher, a friend who works abroad) before you reply.",
+          "<strong>Report the ad:</strong> use &ldquo;Report&rdquo; in WhatsApp, Facebook or the website where you saw it. " +
+            "If you lost money or someone puts pressure on you, call the Rwanda Investigation Bureau (RIB) on 166 (free)."],
+        see: "See checked jobs on HanzeJobs",
+        note: "This check uses simple rules. It cannot catch every scam, and a warning does not always mean an ad is fake.",
+        empty: "Paste a job ad, a message or a link first.", run: "Check it", running: "Checking...",
+        fail: "The check could not load. Check your connection and refresh the page." },
+      rw: { found: "Ibyo twabonye", danger: "Akaga: ", warn: "Icyitonderwa: ", good: "Byiza kumenya",
+        tip: "Inama: shyiramo itangazo ryose cyangwa ubutumwa bwose kugira ngo isuzuma rirusheho kuba ryiza.", todo: "Icyo wakora ubu",
+        todoList: [
+          "<strong>Ntuzigere wishyura</strong> umuntu ngo usabe cyangwa ubone akazi. Haba kuri viza, isuzuma ry'ubuzima, amahugurwa cyangwa &ldquo;processing&rdquo;.",
+          "Ntiwohereze pasiporo, indangamuntu cyangwa amakuru ya banki ku muntu utagenzuye.",
+          "Shaka ako kazi ku rubuga rw'umukoresha ubwe. Niba katariho, birashoboka ko atari ak'ukuri.",
+          "Baza umuntu wizera (umuryango, umwarimu, inshuti ikorera mu mahanga) mbere yo gusubiza.",
+          "<strong>Tanga raporo y'iri tangazo:</strong> koresha &ldquo;Report&rdquo; kuri WhatsApp, Facebook cyangwa urubuga warubonyeho. " +
+            "Niba wahombye amafaranga cyangwa hari ugushyiraho igitutu, hamagara Urwego rw'Igihugu rw'Ubugenzacyaha (RIB) kuri 166 (ku buntu)."],
+        see: "Reba akazi kagenzuwe kuri HanzeJobs",
+        note: "Iri suzuma rikoresha amategeko yoroheje. Ntirishobora gufata ubwambuzi bwose, kandi umuburo ntusobanura buri gihe ko itangazo ari irihimbano.",
+        empty: "Banza ushyiremo itangazo, ubutumwa cyangwa link.", run: "Genzura", running: "Biragenzurwa...",
+        fail: "Isuzuma ntiryashoboye gufunguka. Reba interineti yawe hanyuma usubize urupapuro." }
+    };
+    function t() { return T[rw() ? "rw" : "en"]; }
+    var LEVELS_RW = {
+      danger: { title: "Akaga", lead: "Twabonye ibimenyetso bikomeye by'ubwambuzi. Ntiwishyure ikintu na kimwe. Ntiwohereze pasiporo, indangamuntu cyangwa amakuru ya banki." },
+      careful: { title: "Witonde", lead: "Twabonye ibimenyetso bimwe biteye impungenge. Banza ugenzure neza itangazo mbere yo gusubiza cyangwa kohereza ikintu." },
+      clear: { title: "Nta kimenyetso kibi twabonye", lead: "Ntitwabonye ibimenyetso bisanzwe by'ubwambuzi. Ariko saba akazi gusa ku rubuga rw'umukoresha ubwe." }
+    };
+
     var LEVELS = {
       danger: { cls: "danger", ico: "&#9940;", title: "Danger",
         lead: "We found strong scam signs. Do not pay anything. Do not send your passport, ID or bank details." },
@@ -428,6 +479,8 @@ var SCAMCHECK = (function () {
 
     function render(result, shortText) {
       var L = LEVELS[result.level];
+      if (rw()) L = { cls: L.cls, ico: L.ico, title: LEVELS_RW[result.level].title, lead: LEVELS_RW[result.level].lead };
+      var X = t();
       var html =
         '<div class="verdict ' + L.cls + '" role="status">' +
           '<span class="v-ico" aria-hidden="true">' + L.ico + "</span>" +
@@ -435,32 +488,27 @@ var SCAMCHECK = (function () {
         "</div>";
 
       if (result.reasons.length) {
-        html += '<div class="help-card"><h3>What we found</h3><ul class="found">' +
+        html += '<div class="help-card"><h3>' + X.found + '</h3><ul class="found">' +
           result.reasons.map(function (r) {
             return '<li class="' + r.level + '"><span class="dot" aria-hidden="true"></span><span><strong>' +
-              (r.level === "danger" ? "Danger: " : "Warning: ") + "</strong>" + esc(r.text) + "</span></li>";
+              (r.level === "danger" ? X.danger : X.warn) + "</strong>" + esc(r.text) + "</span></li>";
           }).join("") + "</ul></div>";
       }
       if (result.good.length) {
-        html += '<div class="help-card"><h3>Good to know</h3><ul class="found good">' +
+        html += '<div class="help-card"><h3>' + X.good + '</h3><ul class="found good">' +
           result.good.map(function (g) { return '<li><span class="dot" aria-hidden="true"></span><span>' + esc(g) + "</span></li>"; }).join("") +
           "</ul></div>";
       }
       if (result.level === "clear" && shortText) {
-        html += '<p class="small">Tip: paste the full ad or message for a better check.</p>';
+        html += '<p class="small">' + X.tip + "</p>";
       }
 
       html +=
-        '<div class="help-card alert"><h3>What to do now</h3><ul>' +
-          "<li><strong>Never pay</strong> anyone to apply or to get a job. Not for a visa, a medical test, training or &ldquo;processing&rdquo;.</li>" +
-          "<li>Do not send your passport, ID or bank details to anyone you have not checked.</li>" +
-          "<li>Find the same job on the employer's own website. If it is not there, it is probably not real.</li>" +
-          "<li>Ask someone you trust (family, a teacher, a friend who works abroad) before you reply.</li>" +
-          "<li><strong>Report the ad:</strong> use &ldquo;Report&rdquo; in WhatsApp, Facebook or the website where you saw it. " +
-            "If you lost money or someone puts pressure on you, call the Rwanda Investigation Bureau (RIB) on 166 (free)." + contact() + "</li>" +
+        '<div class="help-card alert"><h3>' + X.todo + "</h3><ul>" +
+          X.todoList.map(function (li, i) { return "<li>" + li + (i === X.todoList.length - 1 ? contact() : "") + "</li>"; }).join("") +
         "</ul>" +
-        '<p><a class="btn outline small-btn" href="#jobs">See checked jobs on HanzeJobs</a></p></div>' +
-        '<p class="small">This check uses simple rules. It cannot catch every scam, and a warning does not always mean an ad is fake.</p>';
+        '<p><a class="btn outline small-btn" href="#jobs">' + X.see + "</a></p></div>" +
+        '<p class="small">' + X.note + "</p>";
 
       out.innerHTML = html;
       out.hidden = false;
@@ -472,18 +520,20 @@ var SCAMCHECK = (function () {
     run.addEventListener("click", function () {
       var text = input.value.trim();
       err.hidden = true;
-      if (!text) { err.textContent = "Paste a job ad, a message or a link first."; err.hidden = false; input.focus(); return; }
+      if (!text) { err.textContent = t().empty; err.hidden = false; input.focus(); return; }
       run.disabled = true;
-      run.textContent = "Checking...";
+      run.textContent = t().running;
+      if (window.COUNT && COUNT.event) COUNT.event("scam_check", null, null);
       load().then(function (d) {
+        applyLang(d.rules);
         var result = analyse(text, d.rules, d.index);
         render(result, !result.links && text.split(/\s+/).length < 8);
       }).catch(function () {
-        err.textContent = "The check could not load. Check your connection and refresh the page.";
+        err.textContent = t().fail;
         err.hidden = false;
       }).then(function () {
         run.disabled = false;
-        run.textContent = "Check it";
+        run.textContent = t().run;
       });
     });
 
@@ -493,6 +543,15 @@ var SCAMCHECK = (function () {
       out.hidden = true;
       err.hidden = true;
       input.focus();
+    });
+
+    // Language switch above the box (same choice as the "I'm stuck" helper).
+    var sw = document.getElementById("check-lang");
+    function drawSwitch() { if (sw && HJ.langSwitch) { sw.innerHTML = HJ.langSwitch(); HJ.wireLang(sw); } run.textContent = t().run; }
+    drawSwitch();
+    window.addEventListener("hj:lang", function () {
+      drawSwitch();
+      if (!out.hidden && input.value.trim()) run.click(); // show the result again in the new language
     });
 
     load(); // get the rules ready in the background
