@@ -14,20 +14,21 @@
 
   function load(code) {
     if (code === "en" || dicts[code]) return Promise.resolve(dicts[code]);
-    return fetch("data/i18n/" + code + ".json?v=2").then(function (r) { return r.json(); }).then(function (d) {
+    return fetch("data/i18n/" + code + ".json?v=3").then(function (r) { return r.json(); }).then(function (d) {
       d.re = (d.patterns || []).map(function (p) { return [new RegExp(p[0]), p[1]]; });
       dicts[code] = d; return d;
     }).catch(function () { return null; });
   }
 
-  function tr(text) {
+  function tr(text, depth) {
+    depth = depth || 0;
     var d = dicts[cur]; if (cur === "en" || !d) return null;
     var k = norm(text); if (!k) return null;
     if (d.exact[k] != null) return d.exact[k];
     for (var i = 0; i < d.re.length; i++) {
       var m = k.match(d.re[i][0]);
       if (m) return d.re[i][1].replace(/\{(\w+)\}/g, function (a, g) {
-        var v = (m.groups && m.groups[g]) || ""; return d.exact[v] != null ? d.exact[v] : v;
+        var v = (m.groups && m.groups[g]) || ""; var x = depth < 2 ? tr(v, depth + 1) : null; return x == null ? v : x;
       });
     }
     return null;
@@ -53,10 +54,14 @@
   function walk(root) {
     if (!root) return;
     if (root.nodeType === 3) { if (!skip(root.parentNode)) doText(root); return; }
+    if (root.nodeType === 1 && (root.tagName === "INPUT" || root.tagName === "TEXTAREA") && !root.hasAttribute("data-no-tr")) doEl(root);
     if (root.nodeType !== 1 || skip(root)) return;
     doEl(root);
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, {
-      acceptNode: function (n) { return n.nodeType === 1 && skip(n) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }
+      acceptNode: function (n) {
+        if (n.nodeType === 1 && (n.tagName === "INPUT" || n.tagName === "TEXTAREA")) { doEl(n); return NodeFilter.FILTER_REJECT; }
+        return n.nodeType === 1 && skip(n) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      }
     }), n;
     while ((n = w.nextNode())) { if (n.nodeType === 3) doText(n); else doEl(n); }
   }
@@ -100,7 +105,7 @@
       try {
         list.forEach(function (m) {
           if (m.type === "characterData") { if (!skip(m.target.parentNode) && m.target.nodeValue !== m.target.__tr) doText(m.target); }
-          else if (m.type === "attributes") { if (!skip(m.target)) doEl(m.target); }
+          else if (m.type === "attributes") { if (!skip(m.target) || m.target.tagName === "INPUT" || m.target.tagName === "TEXTAREA") doEl(m.target); }
           else Array.prototype.forEach.call(m.addedNodes, walk);
         });
       } finally { busy = false; }
