@@ -14,6 +14,6 @@ var HJ_CONFIG = {
   proSales: false,
   // Version of the Android app. When version.json on the download page has a higher number,
   // the app shows an "Update" banner. Raise both together when a new APK is published.
-  appVersion: "1.1.0",
+  appVersion: "1.2.0",
   updateUrl: "https://arise-ai-agency.github.io/hanzejobs-download/"
 };
