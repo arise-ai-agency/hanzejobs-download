@@ -692,3 +692,5 @@ a.jobcard:active { transform: scale(0.99); }
   background: var(--card); border: 1.5px solid var(--orange); box-shadow: 0 10px 30px rgba(0,0,0,.15); font-size: .92rem; }
 .update-bar span { flex: 1; }
 .update-bar .btn { width: auto; flex: none; }
+.chip-toggle { font-family: inherit; cursor: pointer; }
+.chip-toggle[aria-pressed="true"] { background: var(--green-soft); border-color: #1F5130; color: #1F5130; font-weight: 700; }

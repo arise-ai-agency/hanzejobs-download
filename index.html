@@ -210,7 +210,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></header>
 
 <div class="stats"><div class="wrap">
-  <div class="stat"><strong>30+</strong><span>checked jobs</span></div>
+  <div class="stat"><strong id="live-jobs">30+</strong><span>open jobs, internships &amp; training</span></div>
   <div class="stat"><strong>0 RWF</strong><span>to apply, always</span></div>
   <div class="stat"><strong>10+</strong><span>countries</span></div>
   <div class="stat"><strong>1 min</strong><span>to see what fits you</span></div>
@@ -303,6 +303,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: .12 });
     document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
   } catch (e) { document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); }); }
+</script>
+<script src="app/js/config.js"></script>
+<script>
+// Live count from the same database the app uses: open jobs, internships and training (closed ones not counted).
+(function () {
+  var c = window.HJ_CONFIG;
+  if (!c || !c.supabaseUrl || !c.supabaseKey || !window.fetch) return;
+  var d = new Date(), today = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  fetch(c.supabaseUrl + "/rest/v1/jobs?select=data", { headers: { apikey: c.supabaseKey } })
+    .then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (rows) {
+      var n = 0;
+      (rows || []).forEach(function (row) {
+        var j = row.data || {}, dl = /^\d{4}-\d{2}-\d{2}/.test(j.deadline || "") ? j.deadline.slice(0, 10) : null;
+        if (dl && dl < today) return;
+        if (j.status === "pass" || j.status === "pass_with_condition") n++;
+      });
+      if (n) document.getElementById("live-jobs").textContent = n;
+    }).catch(function () {});
+})();
 </script>
 </body>
 </html>

@@ -9,13 +9,16 @@
   // through them. "#jobs" (or no hash) means All.
   var FILTERS = {
     foryou: { label: "For you" },
-    paid: { label: "Paid jobs", test: function (j) { return j.paid === true; } },
+    // Type filters do not overlap: Jobs + Internships + Training + Volunteer = All.
+    // "Paid only" is a separate switch (state.paid) that works with any of them.
+    work: { label: "Jobs", test: function (j) { return HJ.simpleType(j) === "Job"; } },
     internships: { label: "Internships", test: function (j) { return HJ.simpleType(j) === "Internship"; } },
     training: { label: "Training", test: function (j) { return HJ.simpleType(j) === "Training"; } },
+    volunteer: { label: "Volunteer", test: function (j) { return HJ.simpleType(j) === "Volunteer"; } },
     saved: { label: "Saved" }
   };
 
-  var state = { q: "", filter: "", region: "", sort: "closing" };
+  var state = { q: "", filter: "", region: "", sort: "closing", paid: false };
   var jobs = [];
   var sites = [];
   var loaded = false;
@@ -102,6 +105,7 @@
     var q = state.q.trim().toLowerCase();
     return list.filter(function (j) {
       if (state.region && HJ.region(j) !== state.region) return false;
+      if (state.paid && j.paid !== true) return false;
       return matches(j, q);
     });
   }
@@ -148,9 +152,10 @@
 
   // ---------- Rendering ----------
   function renderChips() {
-    Array.prototype.forEach.call(document.querySelectorAll(".chip"), function (chip) {
+    Array.prototype.forEach.call(document.querySelectorAll(".chip[data-filter]"), function (chip) {
       var f = chip.getAttribute("data-filter");
       if (f === "foryou") chip.hidden = !profile;
+      if (f === "volunteer") chip.hidden = !(loaded && listFor(f).length) && state.filter !== f;
       var on = f === state.filter;
       var label = f ? FILTERS[f].label : "All";
       var count = loaded ? '<span class="n">' + listFor(f).length + "</span>" : "";
@@ -173,13 +178,25 @@
     $("profile-cta").hidden = !!profile;
     if (!loaded) return;
     var shown = sorted(listFor(state.filter));
-    $("count").textContent = shown.length + (shown.length === 1 ? " checked job" : " checked jobs");
+    $("count").textContent = countText(shown.length);
+    var pt = $("paid-toggle");
+    if (pt) pt.setAttribute("aria-pressed", state.paid ? "true" : "false");
     var empty = state.filter === "saved"
       ? (FIT.signedIn() ? "No saved jobs yet. Tap the bookmark on a job to save it." : "Sign in to save jobs. Tap Sign in at the top.")
       : state.filter === "foryou"
         ? "No jobs fit your answers yet. Check “All” or edit your profile."
         : 'No jobs match. Try "All" or a different search.';
     $("jobs").innerHTML = trackerHint(shown) + (shown.length ? shown.map(jobCard).join("") : '<li class="empty">' + esc(empty) + "</li>");
+  }
+
+  // The line under "Find work abroad": the number of cards shown right now, in plain words.
+  var NOUNS = { "": ["open opportunity", "open opportunities"], work: ["open job", "open jobs"],
+    internships: ["open internship", "open internships"], training: ["open training place", "open training places"],
+    volunteer: ["open volunteer place", "open volunteer places"], foryou: ["opportunity fits you", "opportunities fit you"],
+    saved: ["saved", "saved"] };
+  function countText(n) {
+    var w = NOUNS[state.filter] || NOUNS[""];
+    return n + " " + (n === 1 ? w[0] : w[1]) + (state.paid ? " (paid only)" : "");
   }
 
   // Saved tab: one line about the application tracker (Pro).
@@ -206,6 +223,7 @@
   function route() {
     var h = location.hash.replace("#", "");
     var view = h, filter = "", step = 0;
+    if (h === "paid") { view = "jobs"; state.paid = true; } // old link: "Paid jobs" is now the "Paid only" switch
     if (FILTERS[h]) { view = "jobs"; filter = h; }
     var q = /^q([1-5])$/.exec(h);
     if (q) { view = "quiz"; step = Number(q[1]); }
@@ -249,6 +267,7 @@
   $("q").addEventListener("input", function (e) { state.q = e.target.value; renderJobs(); });
   $("region").addEventListener("change", function (e) { state.region = e.target.value; renderJobs(); });
   $("sort").addEventListener("change", function (e) { state.sort = e.target.value; renderJobs(); });
+  if ($("paid-toggle")) $("paid-toggle").addEventListener("click", function () { state.paid = !state.paid; renderJobs(); });
   REGIONS.forEach(function (r) {
     var o = document.createElement("option");
     o.value = r;

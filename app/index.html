@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="vendor/flag-icons/css/flag-icons.min.css?v=7.2.3">
-  <link rel="stylesheet" href="css/style.css?v=25">
+  <link rel="stylesheet" href="css/style.css?v=26">
 </head>
 <body>
   <main class="wrap">
@@ -35,10 +35,12 @@
         <nav class="chips" id="chips" aria-label="Filter jobs">
           <a class="chip" href="#jobs" data-filter="">All</a>
           <a class="chip" href="#foryou" data-filter="foryou" hidden>For you</a>
-          <a class="chip" href="#paid" data-filter="paid">Paid jobs</a>
+          <a class="chip" href="#work" data-filter="work">Jobs</a>
           <a class="chip" href="#internships" data-filter="internships">Internships</a>
           <a class="chip" href="#training" data-filter="training">Training</a>
+          <a class="chip" href="#volunteer" data-filter="volunteer" hidden>Volunteer</a>
           <a class="chip" href="#saved" data-filter="saved">Saved</a>
+          <button type="button" class="chip chip-toggle" id="paid-toggle" aria-pressed="false">&#128176; Paid only</button>
         </nav>
 
         <div class="controls">
@@ -244,6 +246,6 @@
   <script src="js/pro.js?v=7"></script>
   <script src="js/admin.js?v=4"></script>
   <script src="js/profile.js?v=17"></script>
-  <script src="js/list.js?v=17"></script>
+  <script src="js/list.js?v=18"></script>
 </body>
 </html>
