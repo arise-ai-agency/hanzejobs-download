@@ -72,7 +72,8 @@ var ADMIN = (function () {
     pricing_want: "\u201cI want Pro\u201d (signed in)",
     pricing_want_guest: "\u201cI want Pro\u201d (not signed in \u2192 sent to Sign in)",
     templates_get: "\u201cGet Pro\u201d on CV templates",
-    tracker_get: "\u201cGet Pro\u201d on the application tracker"
+    tracker_get: "\u201cGet Pro\u201d on the application tracker",
+    job_locked_see: "\u201cSee Pro\u201d on a locked Pro job"
   };
   var REQ = { pending: "Pro request waiting", approved: "Pro request approved", declined: "Pro request declined" };
   function timeText(iso) {
