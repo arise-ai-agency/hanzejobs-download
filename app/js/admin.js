@@ -1,4 +1,4 @@
-// Admin portal (#admin): approve or decline "I want Pro" requests.
+// Admin portal (#admin): numbers, Pro requests (approve/decline), every account and every Pro button tap.
 // Who is admin is decided ONLY by the database (rpc is_admin). There is no password or email here.
 // Every admin call (admin_list_pro_requests, admin_decide_pro) is checked again by the database,
 // so opening #admin without being admin shows nothing but "Not allowed."
@@ -36,27 +36,81 @@ var ADMIN = (function () {
     "</li>";
   }
 
-  // Numbers card for the report: visits, returning users, Get Pro taps, requests, open jobs.
-  function stat(n, label) {
-    return '<div class="admin-stat"><strong>' + esc(String(n)) + "</strong><span>" + esc(label) + "</span></div>";
+  // Numbers card for the report. Each number says exactly what it counts.
+  function stat(n, label, hint) {
+    return '<div class="admin-stat"><strong>' + esc(String(n)) + "</strong><span>" + esc(label) + "</span>" +
+      (hint ? '<small class="admin-hint">' + esc(hint) + "</small>" : "") + "</div>";
   }
   function numbersHtml(n, jobs) {
     if (!n) return "";
     return '<div class="admin-numbers"><h3>Numbers</h3><div class="admin-stats">' +
-      stat(n.visitors_today, "visitors today") + stat(n.visitors_week, "visitors, last 7 days") +
-      stat(n.visitors_total, "visitors in total") + stat(n.returned, "came back another day") +
-      stat(n.pro_taps, "\u201cI want Pro\u201d taps") + stat(n.pro_tappers, "people who tapped it") +
-      stat(n.req_pending + " / " + n.req_approved, "requests waiting / approved") +
-      stat(n.accounts, "accounts") + (jobs != null ? stat(jobs, "open jobs in the app") : "") +
+      stat(n.visitors_today, "devices opened the app today", "Phones or computers, counted once a day. No account needed.") +
+      stat(n.visitors_week, "devices, last 7 days") +
+      stat(n.visitors_total, "devices in total") +
+      stat(n.returned, "devices came back another day", "Opened the app on 2 or more different days.") +
+      stat(n.pro_taps, "Pro button taps", "Every tap on \u201cI want Pro\u201d or \u201cGet Pro\u201d, signed in or not. See the list below.") +
+      stat(n.pro_tappers, "devices that tapped a Pro button") +
+      stat(n.req_pending + " / " + n.req_approved, "Pro requests waiting / approved", "Only signed-in people can send a request.") +
+      stat(n.accounts, "accounts", "People who registered. See the list below.") +
+      (jobs ? stat(jobs.jobs, "open jobs (Jobs tab)", "Checked jobs, not past their deadline.") +
+              stat(jobs.sites, "hiring sites (Hiring sites tab)", "Official career pages of big employers, not one single job.") : "") +
       "</div></div>";
   }
   function loadNumbers() {
     var nums = AUTH.client().rpc("admin_numbers").then(function (res) { return res.error ? null : res.data; }, function () { return null; });
     var jobs = HJ.loadJobs().then(function (d) {
       var a = Array.isArray(d) ? d : (d && d.jobs) || [];
-      return a.filter(function (j) { return HJ.isVisible(j) && !HJ.isExpired(j); }).length;
+      var open = a.filter(function (j) { return HJ.isVisible(j) && !HJ.isExpired(j); });
+      var sites = open.filter(function (j) { return HJ.category(j) === "portal"; }).length;
+      return { jobs: open.length - sites, sites: sites };
     }, function () { return null; });
     return Promise.all([nums, jobs]).then(function (x) { return numbersHtml(x[0], x[1]); });
+  }
+
+  // Accounts and Pro button taps (admin_accounts, admin_pro_taps). Empty string if the database has no such function yet.
+  var SOURCES = {
+    pricing_want: "\u201cI want Pro\u201d (signed in)",
+    pricing_want_guest: "\u201cI want Pro\u201d (not signed in \u2192 sent to Sign in)",
+    templates_get: "\u201cGet Pro\u201d on CV templates",
+    tracker_get: "\u201cGet Pro\u201d on the application tracker"
+  };
+  var REQ = { pending: "Pro request waiting", approved: "Pro request approved", declined: "Pro request declined" };
+  function timeText(iso) {
+    var t = iso ? Date.parse(iso) : NaN;
+    if (isNaN(t)) return "&mdash;";
+    var d = new Date(t);
+    return dateText(iso) + " " + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);
+  }
+  function accountsHtml(list) {
+    if (!list) return "";
+    return '<h3 class="admin-sub">Accounts (' + list.length + ")</h3>" +
+      (list.length ? '<ul class="admin-list">' + list.map(function (a) {
+        var pro = a.pro_until && Date.parse(a.pro_until) > Date.now() ? "Pro until " + dateText(a.pro_until) : "No Pro";
+        return '<li class="admin-row"><p class="admin-email">' + esc(a.email || "(no email)") + "</p>" +
+          '<p class="admin-meta">Registered ' + dateText(a.created_at) + " with " + esc(a.provider === "google" ? "Google" : "email code") +
+          " &middot; Last sign-in " + timeText(a.last_sign_in_at) + "</p>" +
+          '<p class="admin-meta">' + pro + " &middot; " + esc(REQ[a.request_status] || "No Pro request") +
+          " &middot; " + esc(String(a.pro_taps)) + " Pro button tap" + (a.pro_taps == 1 ? "" : "s") + "</p></li>";
+      }).join("") + "</ul>" : '<p class="empty">No accounts yet.</p>');
+  }
+  function tapsHtml(list) {
+    if (!list) return "";
+    var guests = list.filter(function (t) { return !t.email; }).length;
+    return '<h3 class="admin-sub">Pro button taps (' + list.length + ")</h3>" +
+      '<p class="admin-meta">' + (list.length - guests) + " by signed-in people, " + guests +
+      " by people who were not signed in (no email; shown by device code).</p>" +
+      (list.length ? '<ul class="admin-list">' + list.map(function (t) {
+        return '<li class="admin-row"><p class="admin-email">' + (t.email ? esc(t.email) : "Not signed in &middot; device " + esc(t.device || "")) + "</p>" +
+          '<p class="admin-meta">' + timeText(t.tapped_at) + " &middot; " + esc(SOURCES[t.source] || t.source) + "</p></li>";
+      }).join("") + "</ul>" : '<p class="empty">No taps yet.</p>');
+  }
+  function loadLists() {
+    function call(fn) {
+      return AUTH.client().rpc(fn).then(function (res) { return res.error ? null : res.data || []; }, function () { return null; });
+    }
+    return Promise.all([call("admin_accounts"), call("admin_pro_taps")]).then(function (x) {
+      return accountsHtml(x[0]) + tapsHtml(x[1]);
+    });
   }
 
   function load() {
@@ -64,8 +118,9 @@ var ADMIN = (function () {
     if (!r) return;
     r.innerHTML = '<p class="count">Loading...</p>';
     var numbers = loadNumbers();
+    var lists = loadLists();
     AUTH.client().rpc("admin_list_pro_requests").then(function (res) {
-      return numbers.then(function (h) { res.numbers = h; return res; });
+      return Promise.all([numbers, lists]).then(function (h) { res.numbers = h[0]; res.lists = h[1]; return res; });
     }).then(function (res) {
       if (res.error) {
         if (/not allowed/i.test(res.error.message || "")) { notAllowed(); return; }
@@ -83,7 +138,7 @@ var ADMIN = (function () {
         '<p class="count admin-count" role="status">' + waiting + " waiting</p>" +
         '<div class="row-btns admin-tools"><button type="button" class="btn outline small-btn" id="admin-refresh">Refresh</button></div>' +
         (list.length ? '<ul class="admin-list">' + list.map(row).join("") + "</ul>"
-          : '<p class="empty">No Pro requests yet.</p>');
+          : '<p class="empty">No Pro requests yet.</p>') + res.lists;
       wire();
       relayout();
     }).catch(function () {

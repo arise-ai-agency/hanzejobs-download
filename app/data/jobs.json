@@ -1090,8 +1090,8 @@
         "Employer covers visa and flights for hires from abroad (+15)",
         "Rolling, no fixed deadline (+5)"
       ],
-      "status": "pass",
-      "note": "Ref REF90646B. Full-time, permanent. The hotel says it covers visa costs and flights for selected candidates from abroad. No closing date shown: apply soon.",
+      "status": "removed",
+      "note": "Removed 2026-12-08: official job page shows \"page not found\" (job closed or taken down). Ref REF90646B. Full-time, permanent. The hotel says it covers visa costs and flights for selected candidates from abroad. No closing date shown: apply soon.",
       "safety": "UAE: Level 3 (Reconsider travel)",
       "region": "Gulf",
       "type_simple": "Job",
@@ -2254,6 +2254,219 @@
           "CV in English",
           "German at B1 level (usual for vocational school)",
           "Health certificate"
+        ]
+      }
+    },
+    {
+      "id": "HJ-058",
+      "title": "Human Rights Intern (UN Human Rights Funds)",
+      "org": "OHCHR (UN Human Rights Office)",
+      "country": "Switzerland (Geneva)",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2027-01-02",
+      "education": "Final year of a bachelor's, or a graduate programme (enrolled or finished)",
+      "experience": "None",
+      "url": "https://careers.un.org/jobSearchDescription/280477?language=en",
+      "score": 85,
+      "reasons": [
+        "Official UN Careers system (+30)",
+        "No fee: the UN never charges (+25)",
+        "careers.un.org domain (+20)",
+        "Visa not sponsored (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Job opening 280477. 3 to 6 months in Geneva, any time up to June 2027. Unpaid. Open to all nationalities. Fluent English or French needed.",
+      "safety": "Switzerland: not checked",
+      "region": "Europe",
+      "type_simple": "Internship",
+      "country_code": "CH",
+      "checked_on": "2026-12-03",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "Human Rights Intern",
+      "org_short": "UN Human Rights",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "Cover note",
+          "Can pay own travel, visa and living costs"
+        ],
+        "languages_any": [
+          "English",
+          "French"
+        ],
+        "fields_ok": [
+          "law",
+          "social"
+        ]
+      }
+    },
+    {
+      "id": "HJ-059",
+      "title": "Intern - Economic Cooperation and Trade Division",
+      "org": "UN Economic Commission for Europe (UNECE)",
+      "country": "Switzerland (Geneva)",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2026-12-15",
+      "education": "Final year of a bachelor's, or a graduate programme (enrolled or finished)",
+      "experience": "None",
+      "url": "https://careers.un.org/jobSearchDescription/289230?language=en",
+      "score": 85,
+      "reasons": [
+        "Official UN Careers system (+30)",
+        "No fee: the UN never charges (+25)",
+        "careers.un.org domain (+20)",
+        "Visa not sponsored (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Job opening 289230. Starts 1 Feb 2027 in Geneva. Unpaid. For international relations, law or economics students. Fluent English needed.",
+      "safety": "Switzerland: not checked",
+      "region": "Europe",
+      "type_simple": "Internship",
+      "country_code": "CH",
+      "checked_on": "2026-12-03",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "Trade Intern",
+      "org_short": "UNECE",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "Cover note",
+          "Can pay own travel, visa and living costs"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "fields_ok": [
+          "social",
+          "law",
+          "business"
+        ]
+      }
+    },
+    {
+      "id": "HJ-060",
+      "title": "Information Management Intern: UX Design",
+      "org": "UN ESCAP (UN Secretariat)",
+      "country": "Thailand (Bangkok)",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2026-12-18",
+      "education": "Final year of a bachelor's, or a graduate programme (enrolled or finished)",
+      "experience": "None",
+      "url": "https://careers.un.org/jobSearchDescription/289074?language=en",
+      "score": 85,
+      "reasons": [
+        "Official UN Careers system (+30)",
+        "No fee: the UN never charges (+25)",
+        "careers.un.org domain (+20)",
+        "Visa not sponsored (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Job opening 289074. Full-time in Bangkok, some flexibility. Unpaid. For design, IT or related study. Fluent English needed.",
+      "safety": "Thailand: not checked",
+      "region": "Asia",
+      "type_simple": "Internship",
+      "country_code": "TH",
+      "checked_on": "2026-12-03",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "UX Design Intern",
+      "org_short": "UN ESCAP",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "Cover note",
+          "Can pay own travel, visa and living costs"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "fields_ok": [
+          "it"
+        ]
+      }
+    },
+    {
+      "id": "HJ-061",
+      "title": "Policy and Partnership Building Intern",
+      "org": "UN Environment Programme (UNEP)",
+      "country": "Belgium (Brussels)",
+      "type": "Internship",
+      "paid": false,
+      "deadline": "2026-12-16",
+      "education": "Final year of a bachelor's, master's or PhD, or finished one",
+      "experience": "None",
+      "url": "https://careers.un.org/jobSearchDescription/288854?language=en",
+      "score": 85,
+      "reasons": [
+        "Official UN Careers system (+30)",
+        "No fee: the UN never charges (+25)",
+        "careers.un.org domain (+20)",
+        "Visa not sponsored (0)",
+        "Clear deadline (+10)"
+      ],
+      "status": "pass",
+      "note": "Job opening 288854. Brussels office. Unpaid. International relations, European or environmental studies preferred. English needed; French or Dutch is a plus.",
+      "safety": "Belgium: not checked",
+      "region": "Europe",
+      "type_simple": "Internship",
+      "country_code": "BE",
+      "checked_on": "2026-12-03",
+      "pay_text": "No salary",
+      "pay_is_estimate": false,
+      "cost_note": "Unpaid: you pay your own flights, visa, housing and food for the whole internship. Only apply if you have savings, a scholarship or a sponsor.",
+      "pay_short": "No salary",
+      "title_short": "Policy Intern",
+      "org_short": "UNEP",
+      "needs": {
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "extra": [
+          "Valid passport (or apply for one early)",
+          "CV in English",
+          "Cover note",
+          "Can pay own travel, visa and living costs"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "fields_ok": [
+          "social",
+          "social"
         ]
       }
     }

@@ -674,6 +674,8 @@ a.jobcard:active { transform: scale(0.99); }
 .admin-stat { background:#fff7ef; border-radius:12px; padding:10px 12px; }
 .admin-stat strong { display:block; font-size:1.5rem; line-height:1.2; }
 .admin-stat span { font-size:.85rem; opacity:.8; }
+.admin-stat span { display:block; }
+.admin-hint { display:block; margin-top:4px; font-size:.72rem; line-height:1.3; opacity:.65; }
 
 /* Sign in / Register */
 .auth-tabs { display:grid; grid-template-columns:1fr 1fr; gap:6px; background:var(--orange-soft, #FFEBDD); padding:5px; border-radius:14px; margin:0 0 16px; }
