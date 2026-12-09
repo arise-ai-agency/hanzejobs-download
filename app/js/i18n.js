@@ -82,7 +82,7 @@
     var row = document.querySelector(".top-row") || document.querySelector(".back-row"); if (!row || row.querySelector(".lang-pick")) return;
     var s = document.createElement("select");
     s.className = "lang-pick"; s.setAttribute("aria-label", "Language"); s.setAttribute("data-no-tr", "");
-    s.innerHTML = LANGS.map(function (l) { return '<option value="' + l[0] + '">🌐 ' + l[1] + "</option>"; }).join("");
+    s.innerHTML = LANGS.map(function (l) { return '<option value="' + l[0] + '">🌐 ' + l[0].toUpperCase() + " \u00a0 " + l[1] + "</option>"; }).join("");
     s.value = cur;
     s.addEventListener("change", function () { if (window.HJ && HJ.setLang) HJ.setLang(s.value); else set(s.value); });
     var acct = row.querySelector(".acct"); row.insertBefore(s, acct || null);

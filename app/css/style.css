@@ -707,3 +707,9 @@ a.jobcard:active { transform: scale(0.99); }
 .back-row .lang-pick { margin-right: 0; }
 .brand { flex-wrap: wrap; }
 .brand-sub { display: block; width: 100%; font-size: .8rem; font-weight: 600; color: var(--muted, #6b6b6b); letter-spacing: 0; margin-top: -4px; }
+
+/* Compact language picker + no squeezed buttons (9 Dec) */
+.lang-pick { max-width: none; width: 5.4rem; flex: none; overflow: hidden; text-overflow: clip; padding: 6px 8px; font-size: .8rem; }
+.top-row, .back-row { gap: 8px; }
+.top-row a, .top-row button, .back-row a, .back-row button, .acct * { white-space: nowrap; }
+.back-row { flex-wrap: wrap; }
