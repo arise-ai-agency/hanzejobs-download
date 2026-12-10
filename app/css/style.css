@@ -713,3 +713,8 @@ a.jobcard:active { transform: scale(0.99); }
 .top-row, .back-row { gap: 8px; }
 .top-row a, .top-row button, .back-row a, .back-row button, .acct * { white-space: nowrap; }
 .back-row { flex-wrap: wrap; }
+
+/* Job title first and biggest, pay smaller (Jennifer's feedback, 10 Dec) */
+.jobcard h3 { font-size: 1.3rem; line-height: 1.25; font-weight: 800; margin: 0; padding-right: 92px; }
+.jobcard .jc-pay, .jobcard .jc-pay.none { font-size: 1rem; font-weight: 700; padding-right: 0; margin: 4px 0 0; }
+.pay-big { font-size: 1.15rem; }

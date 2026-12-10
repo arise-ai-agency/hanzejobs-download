@@ -54,8 +54,8 @@
     var none = job.paid === false || /^no salary$/i.test(pay);
     var d = HJ.deadlineInfo(job);
     var proBadge = HJ.isProJob(job) ? ' <span class="pro-badge" title="Pro job: pays about US$1,000/month or more">Pro</span>' : "";
-    return '<p class="jc-pay' + (none ? " none" : "") + '">' + esc(pay) + proBadge + "</p>" +
-      "<h3>" + esc(HJ.shortTitle(job)) + "</h3>" +
+    return "<h3>" + esc(HJ.shortTitle(job)) + "</h3>" +
+      '<p class="jc-pay' + (none ? " none" : "") + '">' + esc(pay) + proBadge + "</p>" +
       '<p class="jc-org">' + esc(HJ.shortOrg(job)) + "</p>" +
       '<p class="jc-place">' + HJ.place(job) + "</p>" +
       '<p class="jc-dl' + (d.urgent ? " urgent" : "") + '">' + CLOCK + "<span>" + esc(d.text) + "</span></p>" +
