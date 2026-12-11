@@ -718,3 +718,6 @@ a.jobcard:active { transform: scale(0.99); }
 .jobcard h3 { font-size: 1.3rem; line-height: 1.25; font-weight: 800; margin: 0; padding-right: 92px; }
 .jobcard .jc-pay, .jobcard .jc-pay.none { font-size: 1rem; font-weight: 700; padding-right: 0; margin: 4px 0 0; }
 .pay-big { font-size: 1.15rem; }
+
+.student-hint { margin: 4px 0 0; font-weight: 700; }
+.student-hint a { color: var(--orange); text-decoration: none; }
