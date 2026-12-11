@@ -6,13 +6,13 @@
     {
       "id": "HJ-UPDATE",
       "notice": true,
-      "title": "Update HanzeJobs to the newest version",
-      "title_short": "📲 Update HanzeJobs",
+      "title": "New HanzeJobs app version (this is not a job)",
+      "title_short": "📲 New app version – not a job",
       "org": "HanzeJobs team",
-      "org_short": "Tap to update the app (free)",
+      "org_short": "HanzeJobs app update · tap here",
       "country": "Rwanda (Kigali)",
       "country_code": "RW",
-      "region": "Africa",
+      "region": "Worldwide",
       "type": "Job",
       "type_simple": "Job",
       "paid": null,
@@ -32,7 +32,7 @@
       "checked_on": "2026-12-08",
       "pay_text": "New version: free update",
       "pay_is_estimate": false,
-      "pay_short": "Free update",
+      "pay_short": "App update (not a job)",
       "requirements": [
         "Open the download page",
         "Tap Download for Android",
@@ -2682,6 +2682,1337 @@
           "social"
         ]
       }
+    },
+    {
+      "id": "HJ-1002",
+      "org": "United Nations Office for Disaster Risk Reduction (UNDRR), UN Secretariat",
+      "url": "https://careers.un.org/jobSearchDescription/289481?language=en",
+      "why": "Live UN Secretariat posting (API shows open, closes 1 Jan 2027 NY time); English is enough and no experience needed, but it is unpaid and the intern pays for Cairo living costs.",
+      "note": "6-month internship, 1 Feb to 31 July 2027, at the UNDRR Regional Office for Arab States in Cairo. UN interns are not paid; travel, visa and living costs are the intern's own. Apply on careers.un.org (job opening 289481).",
+      "paid": false,
+      "type": "Internship (unpaid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English",
+          "Proof of enrolment or degree"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Partnerships Intern",
+      "region": "Africa",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Egypt (Cairo)",
+      "reasons": [
+        "Official UN careers site (+30)",
+        "No fee - page says the UN never charges a fee (+25)",
+        "Domain matches employer (careers.un.org) (+20)",
+        "Deadline 14+ days away (+10)"
+      ],
+      "deadline": "2027-01-01",
+      "pay_text": "Not paid (UN Secretariat interns are not financially remunerated)",
+      "education": "Final year of a bachelor's degree, or enrolled in / finished a master's degree",
+      "org_short": "UNDRR",
+      "pay_short": "Unpaid",
+      "checked_on": "2026-12-08",
+      "experience": "No work experience needed",
+      "approved_on": "2026-12-08",
+      "title_short": "Partnerships Intern",
+      "type_simple": "Internship",
+      "country_code": "EG",
+      "requirements": [
+        "Final-year bachelor's student, or master's student/graduate",
+        "Good MS Office skills (Word, PowerPoint, Teams, Excel)",
+        "Fluent English; Arabic is a plus",
+        "Study in business, information management or social sciences is a plus",
+        "Survey/poll design skills are a plus"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1004",
+      "org": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "url": "https://careers.un.org/jobSearchDescription/288117?language=en",
+      "why": "Live OCHA posting; remote option makes it realistic from Kigali without a visa, but it is unpaid and asks for InDesign and training-support experience.",
+      "note": "Internship 1 Feb to 31 July 2027 supporting OCHA's UN-CMCoord training programme. Can be based in Istanbul, Geneva or Brussels, full- or part-time, in person, remote or hybrid. Unpaid.",
+      "paid": false,
+      "type": "Internship (unpaid)",
+      "needs": {
+        "extra": [
+          "CV in English",
+          "Proof of enrolment or degree",
+          "Laptop and stable internet if remote"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "CMCS Intern (Training) - OCHA Civil-Military Coordination Section",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Türkiye (Istanbul) / remote possible",
+      "reasons": [
+        "Official UN careers site (+30)",
+        "No fee - page says the UN never charges a fee (+25)",
+        "Domain matches employer (careers.un.org) (+20)",
+        "Deadline 14+ days away (+10)"
+      ],
+      "deadline": "2026-12-30",
+      "pay_text": "Not paid (UN Secretariat interns are not financially remunerated)",
+      "education": "Final year of a bachelor's degree, or enrolled in / recently finished a master's degree",
+      "org_short": "UN OCHA",
+      "pay_short": "Unpaid",
+      "checked_on": "2026-12-08",
+      "experience": "No professional experience needed; some experience supporting trainings is required",
+      "approved_on": "2026-12-08",
+      "title_short": "Training Intern",
+      "type_simple": "Internship",
+      "country_code": "TR",
+      "requirements": [
+        "Final-year bachelor's student, or master's student/recent graduate",
+        "Some experience supporting trainings or events",
+        "Good MS Office and Google Docs/Sheets/Slides skills",
+        "Adobe InDesign knowledge required",
+        "Fluent English; Spanish is a plus"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1003",
+      "org": "UN-Habitat (United Nations Human Settlements Programme)",
+      "url": "https://careers.un.org/jobSearchDescription/289512?language=en",
+      "why": "Real UN-Habitat HQ post in Nairobi, close to home and graduates are accepted; deadline is 18 Dec (10 days), so publish quickly, and it is unpaid.",
+      "note": "6-month in-person internship at UN-Habitat headquarters in Nairobi (Regional Programme Division). Unpaid; intern covers travel, visa and living costs. Apply on careers.un.org (job opening 289512) with proof of study/degree.",
+      "paid": false,
+      "type": "Internship (unpaid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English",
+          "Design portfolio / samples",
+          "Proof of enrolment or degree"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 75,
+      "title": "Intern - Communications and Graphic Design",
+      "region": "Africa",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Kenya (Nairobi)",
+      "reasons": [
+        "Official UN careers site (+30)",
+        "No fee - page says the UN never charges a fee (+25)",
+        "Domain matches employer (careers.un.org) (+20)"
+      ],
+      "deadline": "2026-12-18",
+      "pay_text": "Not paid (UN Secretariat interns are not financially remunerated)",
+      "education": "Final year of a bachelor's degree, master's/PhD student, or bachelor's/master's graduate",
+      "org_short": "UN-Habitat",
+      "pay_short": "Unpaid",
+      "checked_on": "2026-12-08",
+      "experience": "No professional experience needed, but graphic design / visual communication experience is required (e.g. social media graphics, infographics)",
+      "approved_on": "2026-12-08",
+      "title_short": "Comms & Design Intern",
+      "type_simple": "Internship",
+      "country_code": "KE",
+      "requirements": [
+        "Final-year bachelor's, master's or PhD student, or a graduate",
+        "Study in communication, graphic design, PR, journalism, media or development",
+        "Some graphic design work (social media graphics, infographics, layouts)",
+        "Fluent English",
+        "Good MS Office skills"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1005",
+      "org": "International Organization for Migration (IOM)",
+      "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24402",
+      "why": "Real IOM posting on its official Oracle portal (same system as the IOM job already in the app), paid stipend and no experience needed; note the posting still has a template line 'ADD DETAILS ABOUT THE INTERNSHIP', so check the page reads correctly before publishing.",
+      "note": "IOM internship in Nairobi for ages 20-36. IOM gives interns a small monthly stipend (amount not stated) and accident cover; interns pay their own medical insurance. Apply on the IOM careers portal (job 24402).",
+      "paid": true,
+      "type": "Internship (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English",
+          "Own medical insurance"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 55,
+      "title": "Intern - Programme support and coordination (Communications)",
+      "region": "Africa",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Kenya (Nairobi)",
+      "reasons": [
+        "Official IOM careers portal (Oracle) (+30)",
+        "No fee asked (+25)"
+      ],
+      "deadline": "2026-12-21",
+      "pay_text": "Small monthly stipend; amount not published",
+      "education": "Final year of a bachelor's or master's programme, or graduated in the last 12 months (communication, journalism, international relations/development or related)",
+      "org_short": "IOM",
+      "pay_short": "Small stipend",
+      "checked_on": "2026-12-08",
+      "experience": "No prior work experience required",
+      "approved_on": "2026-12-08",
+      "title_short": "Programme Intern",
+      "type_simple": "Internship",
+      "country_code": "KE",
+      "requirements": [
+        "Final-year student or graduated in the last 12 months",
+        "Study in communication, journalism, international relations/development or related",
+        "Age 20 to 36",
+        "Fluent English",
+        "Writing skills; Adobe, photo and video skills are a plus"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1006",
+      "org": "Hotel-Restaurant Bergeshöhe (Mettingen, North Rhine-Westphalia)",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208218493-S",
+      "why": "Government-run portal listing from a small family hotel that explicitly addresses applicants living abroad and may offer housing; page shows no German level but the training visa normally needs about B1 German, and the curl check hits a bot-protection page (200), so open it in a browser to confirm it is still online.",
+      "note": "3-year paid apprenticeship (Ausbildung) starting 1 August 2027; vocational school in Münster or Osnabrück; accommodation may be provided. The page tells applicants abroad to use the free ZAV service; apply by email to the hotel with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (German preferred)",
+          "School certificates",
+          "Ausbildung visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 55,
+      "title": "Ausbildung 2027 - Specialist for Restaurants and Event Catering (Fachmann/-frau Restaurants und Veranstaltungsgastronomie)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Mettingen)",
+      "reasons": [
+        "Official German government job portal (Make it in Germany / Federal Employment Agency) (+30)",
+        "No fee (+25)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published (apprentices in Germany receive a training allowance)",
+      "education": "Mittlere Reife (intermediate secondary school certificate) or equivalent",
+      "org_short": "Hotel Bergeshöhe",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-08",
+      "experience": "None required",
+      "approved_on": "2026-12-08",
+      "title_short": "Restaurant Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Intermediate school certificate (Rwandan S6 or S3 equivalent to check)",
+        "Motivation for restaurant and event service",
+        "CV and school certificates",
+        "German language skills needed for the visa and vocational school"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1007",
+      "org": "Accor (Mövenpick Hotel Apartments Downtown Dubai)",
+      "url": "https://careers.accor.com/job/housekeeping-attendant-in-moevenpick-hotel-apartments-downtown-dubai-dubai-u-jid-120045",
+      "why": "Real entry-level vacancy on Accor's own careers site with no experience or nationality rule; hotel recruits directly, so remind users never to pay any 'agent' for this job.",
+      "note": "Permanent full-time job (ref REF128635T) cleaning guest rooms and public areas. Benefits on the page: Accor staff discount card and training academies. Salary not published. Apply with the Apply button on the Accor page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Housekeeping Attendant - Mövenpick Hotel Apartments Downtown Dubai",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (careers.accor.com) (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "Not stated",
+      "org_short": "Accor / Mövenpick",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-08",
+      "experience": "None stated; must follow instructions and pass a background check",
+      "approved_on": "2026-12-08",
+      "title_short": "Housekeeping Attendant",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "Able to work nights and weekends",
+        "Reliable and punctual",
+        "Can understand and follow spoken and written instructions",
+        "Physically fit (pushing carts, bending, kneeling all day)",
+        "Must pass a background check"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1008",
+      "org": "Accor / Ennismore (SLS Dubai Hotel & Residences)",
+      "url": "https://careers.accor.com/job/assistant-waiter-ress-in-sls-dubai-hotel-and-residences-dubai-united-arab-e-jid-117861",
+      "why": "Real vacancy on Accor's own careers site, open to S6 leavers with 1-2 years of customer service (e.g. Kigali hotel/restaurant work); no nationality rule shown, salary not published.",
+      "note": "Permanent full-time job (ref REF126531H) at a 5-star hotel in Downtown Dubai, helping the head waiter with table set-up and service. Salary not published. Apply with the Apply button on the Accor page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 1
+      },
+      "score": 85,
+      "title": "Assistant Waiter/ress - SLS Dubai Hotel and Residences",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (careers.accor.com) (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "High school diploma or equivalent",
+      "org_short": "Accor / SLS Dubai",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-08",
+      "experience": "1-2 years in a public contact job, preferably in an upscale hotel",
+      "approved_on": "2026-12-08",
+      "title_short": "Assistant Waiter",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "High school diploma (S6) or equivalent",
+        "1-2 years in a customer-facing job, ideally a hotel",
+        "Good spoken and written English",
+        "Friendly, can multitask in a busy place",
+        "Good attention to detail"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1009",
+      "org": "Accor (Grand Mercure Dubai City)",
+      "url": "https://careers.accor.com/job/waiter-waitress-in-grand-mercure-dubai-city-dubai-united-arab-emirate-jid-120028",
+      "why": "Live entry-level vacancy on Accor's own careers site (posted 8 Dec 2026), S6 is enough and experience is only preferred; no nationality rule shown, salary not published.",
+      "note": "Permanent full-time waiter job (ref REF128617W): taking orders, serving food and drinks, handling payments. Salary not published. Apply with the Apply button on the Accor page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Waiter/ Waitress - Grand Mercure Dubai City",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (careers.accor.com) (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "High school diploma or equivalent",
+      "org_short": "Accor / Grand Mercure",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-08",
+      "experience": "Restaurant or hotel experience preferred, not required",
+      "approved_on": "2026-12-08",
+      "title_short": "Waiter",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "High school diploma (S6) or equivalent",
+        "Hotel/restaurant experience preferred",
+        "Good communication and customer service",
+        "Can work fast under pressure",
+        "Willing to learn food and drink menus"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1010",
+      "org": "Accor (Sofitel Bahrain Zallaq Thalassa Sea & Spa)",
+      "url": "https://careers.accor.com/job/spa-attendant-housekeeping-role-in-sofitel-bahrain-zallaq-thalassa-sea-and-spa-manama-jid-119804",
+      "why": "Real entry-level vacancy on Accor's own careers site with no experience or nationality requirement; adds Bahrain to the Gulf mix; salary not published.",
+      "note": "Full-time job (ref REF128399P) keeping the spa, treatment and changing rooms clean and stocked at a 5-star beach resort. Salary not published. Apply with the Apply button on the Accor page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Spa Attendant (Housekeeping Role) - Sofitel Bahrain Zallaq Thalassa Sea & Spa",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Bahrain (Zallaq, near Manama)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (careers.accor.com) (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "Not stated",
+      "org_short": "Accor / Sofitel Bahrain",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-08",
+      "experience": "Housekeeping or spa experience is an advantage, not required",
+      "approved_on": "2026-12-08",
+      "title_short": "Spa Attendant",
+      "type_simple": "Job",
+      "country_code": "BH",
+      "requirements": [
+        "Attention to detail",
+        "Positive, reliable and well presented",
+        "Able to work in a multicultural team",
+        "Flexible for shifts, weekends and public holidays",
+        "Housekeeping/spa experience is a plus"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1011",
+      "org": "Accor (Sofitel Dubai Downtown)",
+      "url": "https://careers.accor.com/job/steward-in-sofitel-dubai-downtown-dubai-united-arab-emirates-jid-116861",
+      "why": "Very low-barrier real job on Accor's own site (no school or experience rule shown); posting is a few weeks old, so confirm the Apply button still works.",
+      "note": "Kitchen steward job (ref REF123723S): cleaning and sanitising kitchen surfaces and equipment and keeping work areas safe. Salary not published. Apply with the Apply button on the Accor page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Steward - Sofitel Dubai Downtown",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (careers.accor.com) (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "Not stated",
+      "org_short": "Accor / Sofitel Dubai",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-08",
+      "experience": "Not stated",
+      "approved_on": "2026-12-08",
+      "title_short": "Kitchen Steward",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "Organised and a good team player",
+        "Cares about a clean, safe workplace",
+        "Understands food safety and hygiene",
+        "Able to use kitchen cleaning equipment"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1012",
+      "org": "Accor / Ennismore (25hours Hotel Dubai One Central)",
+      "url": "https://careers.accor.com/job/kids-club-attendant-in-25hours-hotel-dubai-one-central-dubai-united-arab--jid-120036",
+      "why": "Live vacancy on Accor's own careers site (posted 8 Dec 2026), good for S6 leavers with babysitting, teaching or youth-group experience; salary not published.",
+      "note": "Permanent full-time job (ref REF128624I) running games, crafts and activities for children at a hotel kids club. Benefits on the page: 10 free nights a year at 25hours hotels and staff discounts. Salary not published.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Kids Club Attendant - 25hours Hotel Dubai One Central",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (careers.accor.com) (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "High school diploma or equivalent; childcare studies are a plus",
+      "org_short": "Accor / 25hours Dubai",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-08",
+      "experience": "Experience with children preferred, not required",
+      "approved_on": "2026-12-08",
+      "title_short": "Kids Club Attendant",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "High school diploma (S6) or equivalent",
+        "Experience with children preferred",
+        "Good communication with children and parents",
+        "Patient, energetic and safety-minded",
+        "Willing to work nights, weekends and holidays"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1013",
+      "org": "Kursana Care GmbH - Kursana Domizil Otzberg",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207849110-S",
+      "why": "Government job portal listing that directly addresses applicants from abroad and publishes real pay; the B2 German requirement is the big hurdle. The link check hits a bot-protection page (200), so open it in a browser to confirm.",
+      "note": "3-year paid nursing apprenticeship at a care home; starts twice a year. The page says pay starts at EUR 1,340 per month and rises each year, plus shift and holiday allowances. Apply by post or email (Kursana-otzberg@dussmann.de) with CV and certificates. Needs German at B2 level and a work and residence permit (the Ausbildung visa).",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "German B2 certificate",
+          "CV (German preferred)",
+          "School certificates",
+          "Ausbildung visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 55,
+      "title": "Ausbildung 2027 - Nursing Specialist (Pflegefachmann/-frau)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Otzberg, Hesse)",
+      "reasons": [
+        "Official German government job portal (Make it in Germany / Federal Employment Agency) (+30)",
+        "No fee (+25)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "From EUR 1,340 per month, rising each year, plus shift and holiday allowances",
+      "education": "Realschulabschluss (secondary school certificate) or equivalent",
+      "org_short": "Kursana Otzberg",
+      "pay_short": "~EUR 1,340/month",
+      "checked_on": "2026-12-08",
+      "experience": "None required",
+      "approved_on": "2026-12-08",
+      "title_short": "Nursing Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school certificate (Rwandan S6 should qualify; check recognition)",
+        "German at B2 level (certificate) for non-German applicants",
+        "Work and residence permit (training visa)",
+        "CV and school certificates"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1014",
+      "org": "VKA St. Liborius gGmbH - St. Laurentius Bad Pyrmont",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207489832-S",
+      "why": "Government job portal listing with published pay; open to all origins but does not mention applicants abroad, and needs B2 German. Online since Aug 2026, so confirm it is still listed.",
+      "note": "3-year paid nursing apprenticeship starting 2027. The page gives EUR 1,340.69 pay in the first training year. Apply by PDF email to a.brosch@vka-pb.de with CV and certificates. Needs German at B2 level and a work and residence permit (the Ausbildung visa).",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "German B2 certificate",
+          "CV (German preferred)",
+          "School certificates",
+          "Ausbildung visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 55,
+      "title": "Ausbildung 2027 - Nursing Specialist (Pflegefachmann/-frau)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Bad Pyrmont, Lower Saxony)",
+      "reasons": [
+        "Official German government job portal (Make it in Germany / Federal Employment Agency) (+30)",
+        "No fee (+25)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "EUR 1,340.69 in the first training year (page does not say per month)",
+      "education": "Middle school certificate (mittlerer Schulabschluss) or a completed vocational training",
+      "org_short": "St. Laurentius Bad Pyrmont",
+      "pay_short": "~EUR 1,340 (year 1)",
+      "checked_on": "2026-12-08",
+      "experience": "None required",
+      "approved_on": "2026-12-08",
+      "title_short": "Nursing Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Middle school certificate or completed vocational training",
+        "German at least B2",
+        "CV and school certificates",
+        "Training visa needed for non-EU applicants"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1019",
+      "org": "Accor (Rixos Bab Al Bahr)",
+      "url": "https://careers.accor.com/global/en/job/housekeeping-attendant-in-rixos-bab-al-bahr-ras-al-khaimah-united-arab-emira-jid-119293",
+      "why": "Single real vacancy on careers.accor.com (jid-119293) with vacation tickets and medical insurance listed; experience is only 'preferred'. Salary is not shown - admin may want to note that the employer arranges the visa only after an offer, never for a fee.",
+      "note": "Full-time job cleaning and preparing guest rooms at a luxury beach resort. The hotel provides duty meals, vacation tickets and medical insurance; salary is 'competitive' (amount not shown). Apply online on the Accor page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Housekeeping Attendant - Rixos Bab Al Bahr",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Ras Al Khaimah)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Competitive salary (amount not published); duty meals, vacation tickets and medical insurance provided",
+      "education": "Not specified",
+      "org_short": "Accor / Rixos",
+      "pay_short": "Not published (+ meals, tickets, insurance)",
+      "checked_on": "2026-12-09",
+      "experience": "Housekeeping experience in a luxury hotel preferred (not required)",
+      "approved_on": "2026-12-09",
+      "title_short": "Housekeeping Attendant",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "Strong attention to detail and cleanliness",
+        "Physically fit for the work",
+        "Professional appearance and positive attitude",
+        "Can work weekends and holidays",
+        "Luxury hotel housekeeping experience is preferred"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1020",
+      "org": "Accor (Mövenpick Kuwait Al Bidaa)",
+      "url": "https://careers.accor.com/global/en/job/laundry-valet-in-moevenpick-kuwait-al-bidaa-kuwait-city-kuwait-jid-120024",
+      "why": "New single vacancy on careers.accor.com (jid-120024), true entry level (S6, basic English) and adds Kuwait as a new country. Salary and visa details are not on the page.",
+      "note": "Full-time job collecting, checking and delivering guests' laundry and dry-cleaning at a Mövenpick hotel. Accor offers training programmes and growth across its hotels worldwide. Apply online on the Accor page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Laundry Valet - Mövenpick Kuwait Al Bidaa",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Kuwait (Kuwait City)",
+      "reasons": [
+        "Official Accor careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "High school diploma or equivalent preferred",
+      "org_short": "Accor / Mövenpick",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-09",
+      "experience": "Hotel laundry or housekeeping experience is an advantage (not required)",
+      "approved_on": "2026-12-09",
+      "title_short": "Laundry Valet",
+      "type_simple": "Job",
+      "country_code": "KW",
+      "requirements": [
+        "High school (S6) diploma or equivalent preferred",
+        "Basic English",
+        "Careful and organised",
+        "Physically fit, can stand and carry laundry for long periods",
+        "Can work shifts, weekends and public holidays"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1021",
+      "org": "Accor (SO/ Ras Al Khaimah)",
+      "url": "https://careers.accor.com/global/en/job/steward-in-so-ras-al-khaimah-ras-al-khaimah-united-arab-emira-jid-119860",
+      "why": "Real vacancy on Accor's official site, posted 7 Dec 2026, true entry level (S6 enough); page does not state nationality limits or visa details, so admin may want to note that the employer arranges the UAE work visa only if hired.",
+      "note": "Kitchen steward: washing dishes and kitchen equipment, keeping kitchen clean, helping chefs. Posted 7 Dec 2026; apply online on the Accor careers page. Page mentions 'a competitive package'.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Steward - SO/ Ras Al Khaimah",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Ras Al Khaimah)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Page is on the employer's own domain (+20)",
+        "No deadline / rolling (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "High school diploma or equivalent",
+      "org_short": "Accor",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-09",
+      "experience": "Prior stewarding experience preferred (not required)",
+      "approved_on": "2026-12-09",
+      "title_short": "Kitchen Steward",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "High school diploma or equivalent",
+        "Stewarding experience preferred",
+        "Physical stamina and reliability",
+        "Attention to cleanliness and detail",
+        "Able to follow instructions"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1022",
+      "org": "Accor (Mövenpick Al Mamzar Dubai)",
+      "url": "https://careers.accor.com/global/en/job/steward-in-movenpick-al-mamzar-dubai-united-arab-emirates-jid-119704",
+      "why": "Real entry-level vacancy on Accor's official site (posted 4 Dec 2026); no nationality limit on the page. Similar to the SO/ steward role but a different hotel in Dubai.",
+      "note": "Kitchen steward: cleaning dishes, pots and kitchen areas, following HACCP hygiene rules. Posted 4 Dec 2026; apply online on the Accor careers page.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Steward - Mövenpick Al Mamzar Dubai",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Page is on the employer's own domain (+20)",
+        "No deadline / rolling (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "High school diploma or equivalent",
+      "org_short": "Accor",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-09",
+      "experience": "Prior stewarding experience preferred (not required)",
+      "approved_on": "2026-12-09",
+      "title_short": "Kitchen Steward",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "High school diploma or equivalent",
+        "Stewarding experience preferred",
+        "Physical stamina and reliability",
+        "Fluent English",
+        "Positive team attitude"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1024",
+      "org": "Marriott International (Sheraton The Walk Dubai)",
+      "url": "https://careers.marriott.com/f-b-service-expert-barista-coffee-tree-sheraton-the-walk-dubai/job/P1-7880916-0",
+      "why": "Real vacancy on Marriott's official careers site (posted 7 Dec 2026) that explicitly asks for less than 1 year experience; first Marriott job in the app.",
+      "note": "Full-time barista / guest service role at the Coffee Tree outlet, Jumeirah Beach Residence. Posted 7 Dec 2026; apply online on Marriott Careers.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "F&B Service Expert (Barista - Coffee Tree) - Sheraton The Walk Dubai",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Page is on the employer's own domain (+20)",
+        "No deadline / rolling (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "High school diploma or equivalent",
+      "org_short": "Marriott",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-09",
+      "experience": "Less than 1 year related work experience",
+      "approved_on": "2026-12-09",
+      "title_short": "Barista",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "High school diploma or equivalent",
+        "Less than 1 year experience is fine",
+        "No licence or certificate needed",
+        "Able to stand and walk for long periods",
+        "Professional appearance and communication"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1025",
+      "org": "Marriott International (The Ritz-Carlton Abu Dhabi, Grand Canal)",
+      "url": "https://careers.marriott.com/housekeeping-room-attendant-the-ritz-carlton-abu-dhabi-grand-canal/job/P1-7843680-0",
+      "why": "Real full-time vacancy on Marriott's official site (posted 4 Dec 2026) at a luxury hotel in Abu Dhabi; page lists no education or experience minimum, admin may want to double-check before publishing.",
+      "note": "Full-time housekeeping role: cleaning guest rooms and public areas, stocking carts, delivering guest requests. Posted 4 Dec 2026; apply online on Marriott Careers.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Housekeeping Room Attendant - The Ritz-Carlton Abu Dhabi, Grand Canal",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Abu Dhabi)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Page is on the employer's own domain (+20)",
+        "No deadline / rolling (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published",
+      "education": "Not stated on the page",
+      "org_short": "Marriott",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-09",
+      "experience": "Not stated on the page",
+      "approved_on": "2026-12-09",
+      "title_short": "Room Attendant",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "Able to lift up to about 23 kg (50 lb)",
+        "Able to stand and walk for long periods",
+        "Follow safety and quality standards",
+        "Professional appearance and communication"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1034",
+      "org": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "url": "https://careers.un.org/jobSearchDescription/286292?language=en",
+      "why": "Official UN Secretariat vacancy; remote option makes it possible from Kigali without visa or travel costs. Unpaid; deadline 21 Dec 2026 (11 days).",
+      "note": "3 months, extendable. In person, hybrid or remote; full-time or part-time. Apply on careers.un.org with a Cover Note and Personal History Profile.",
+      "paid": false,
+      "type": "Internship (unpaid)",
+      "needs": {
+        "extra": [
+          "Online application on careers.un.org (Cover Note + Personal History Profile)",
+          "Proof of enrolment or degree"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 75,
+      "title": "Artificial Intelligence Intern",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Netherlands (The Hague) or Remote",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)"
+      ],
+      "deadline": "2026-12-21",
+      "pay_text": "Unpaid: 'Interns are not financially remunerated by the United Nations'",
+      "education": "Final year of a bachelor's degree, or a master's degree (enrolled or completed), in a related field",
+      "org_short": "UN OCHA",
+      "pay_short": "Unpaid",
+      "checked_on": "2026-12-10",
+      "experience": "No work experience required",
+      "approved_on": "2026-12-10",
+      "title_short": "AI Intern",
+      "type_simple": "Internship",
+      "country_code": "NL",
+      "requirements": [
+        "Final-year bachelor's or master's student/graduate",
+        "Field of study related to AI or data",
+        "Fluent English",
+        "Good MS Word, PowerPoint and Teams skills",
+        "No work experience needed"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1029",
+      "org": "Zentralklinik Bad Berka GmbH",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207858621-S",
+      "why": "Real hospital apprenticeship on Germany's official Make it in Germany portal; page says international applicants are welcome with B2 German and pay is published. Check: S6 certificate must be accepted as equal to Realschule, and B2 German is a must.",
+      "note": "3-year nursing apprenticeship at a hospital, starting 1 September 2027. Apply only through the clinic's online applicant portal with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf) and certificates",
+          "Recognition of school certificate in Germany"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "German (B2)"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Ausbildung 2027 - Nursing Specialist (Pflegefachmann/Pflegefachfrau)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Bad Berka, Thuringia)",
+      "reasons": [
+        "Official German government portal (Make it in Germany) (+30)",
+        "No fee (+25)",
+        "Listed on official federal portal (+20)",
+        "Deadline 14+ days away (+10)"
+      ],
+      "deadline": "2027-03-31",
+      "pay_text": "EUR 1,480/month (year 1), EUR 1,538 (year 2), EUR 1,631 (year 3)",
+      "education": "Realschule (10-year school) certificate or equivalent; good grades in biology, German and social studies",
+      "org_short": "Zentralklinik Bad Berka",
+      "pay_short": "~EUR 1,480-1,631/month",
+      "checked_on": "2026-12-10",
+      "experience": "None; at least a 14-day nursing internship (practice period) is required",
+      "approved_on": "2026-12-10",
+      "title_short": "Nursing Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school certificate (Realschule level or equivalent)",
+        "German at B2 level or higher for international applicants",
+        "At least a 14-day nursing internship",
+        "Medical fitness certificate from a doctor",
+        "Teamwork, responsibility and empathy"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1036",
+      "org": "International Court of Justice (ICJ)",
+      "url": "https://careers.un.org/jobSearchDescription/288608?language=en",
+      "why": "Official UN vacancy open to current bachelor's students and recent graduates (not only final-year). Unpaid; travel, visa and living costs are on the intern. Deadline 1 Jan 2027.",
+      "note": "Six-month internship at the UN's main court. Background in business administration, records or office management is a plus but not required.",
+      "paid": false,
+      "type": "Internship (unpaid)",
+      "needs": {
+        "extra": [
+          "Online application on careers.un.org (Cover Note + Personal History Profile)",
+          "Proof of enrolment or degree"
+        ],
+        "education_ok": [
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English or French"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Intern - Human Resources Administration",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Netherlands (The Hague)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Deadline 14+ days away (+10)"
+      ],
+      "deadline": "2027-01-01",
+      "pay_text": "Unpaid: 'Interns are not financially remunerated by the United Nations'",
+      "education": "Enrolled in a bachelor's, master's or PhD, or graduated within the past two years",
+      "org_short": "ICJ",
+      "pay_short": "Unpaid",
+      "checked_on": "2026-12-11",
+      "experience": "No work experience required",
+      "approved_on": "2026-12-11",
+      "title_short": "HR Intern",
+      "type_simple": "Internship",
+      "country_code": "NL",
+      "requirements": [
+        "Enrolled in a bachelor's, master's or PhD, or graduated in the last 2 years",
+        "Excellent English or French",
+        "Business/records/office management background is a plus",
+        "Work experience not required"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1028",
+      "org": "Elektrotechnik Volz GmbH, Bermatingen",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208676946-S",
+      "why": "Technical (non-hospitality) apprenticeship on the official Make it in Germany portal (online since 16 Nov 2026); good for S6 leavers strong in maths, but good German is required.",
+      "note": "Full-time electronics apprenticeship for 2027 at a small company (6-50 staff). Apply by email (elektro-volz.gmbh@web.de) or post with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in German",
+          "Good German skills"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung 2027 - Electronics technician (Elektroniker/in)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Bermatingen, Baden-Württemberg)",
+      "reasons": [
+        "Official German government portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline / rolling (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Not published (Ausbildung trainees in Germany receive a monthly training allowance; amount not on page)",
+      "education": "Hauptschulabschluss (lower secondary certificate); good maths",
+      "org_short": "Elektrotechnik Volz",
+      "pay_short": "Not published",
+      "checked_on": "2026-12-11",
+      "experience": "None required; career changers also considered",
+      "approved_on": "2026-12-11",
+      "title_short": "Electrician Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Lower secondary school certificate",
+        "Good German",
+        "Good maths",
+        "CV and school certificates"
+      ],
+      "pay_is_estimate": false
     }
   ],
   "safety_note": "Safety = US State Department travel advisory level (written for US citizens, not foreign nationals). Gulf states were Level 3 'Reconsider travel' in 2026 due to the Iran conflict.",
