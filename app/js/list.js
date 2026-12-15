@@ -214,6 +214,8 @@
   }
 
   function route() {
+    // Hidden admin door while sign-up is closed: open .../app/#staff to see the sign-in page.
+    if (location.hash === "#staff") { try { sessionStorage.setItem("hj_staff", "1"); } catch (e) {} location.replace("#signin"); return; }
     var h = location.hash.replace("#", "");
     if (h === "paid") h = "work"; // old "Paid jobs" link opens Jobs
     var view = h, filter = "", step = 0;
@@ -243,7 +245,7 @@
       renderJobs();
     }
     if (loaded && view === "profile") PROFILE.renderSummary();
-    if (view === "signin" && FIT.localOnly && !FIT.signedIn()) { location.replace("#profile"); return; }
+    if (view === "signin" && FIT.localOnly && !FIT.signedIn() && !(function () { try { return sessionStorage.getItem("hj_staff"); } catch (e) { return null; } })()) { location.replace("#profile"); return; }
     if (view === "signin") PROFILE.renderSignin();
     if (view === "pro") PRO.renderPricing();
     if (view === "templates") PRO.renderTemplates();
