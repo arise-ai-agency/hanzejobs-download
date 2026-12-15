@@ -7,7 +7,7 @@ var PROFILE = (function () {
   var draft = null;        // answers being edited
   var onChange = function () {};
 
-  var PRIVACY = "Your answers are saved in your HanzeJobs account. Only you can see them.";
+  var PRIVACY = (window.HJ_CONFIG && HJ_CONFIG.localOnly) ? "Your answers stay on this phone only. Nothing is sent to our server." : "Your answers are saved in your HanzeJobs account. Only you can see them.";
   function setTitle() {
     var h = document.querySelector("#view-profile .view-title");
     if (h) h.textContent = "Profile";
@@ -47,7 +47,7 @@ var PROFILE = (function () {
   // ---------- One question per screen ----------
   function showStep(n) {
     var root = document.getElementById("quiz-body");
-    if (!FIT.signedIn()) { root.innerHTML = ""; return; } // guests are sent to Sign in by the router
+    if (!FIT.canUse()) { root.innerHTML = ""; return; } // guests are sent to Sign in by the router
     n = n >= 1 && n <= STEPS.length ? n : 1;
     if (!draft || n === 1 && !root.getAttribute("data-open")) startDraft();
     root.setAttribute("data-open", "1");
@@ -150,6 +150,7 @@ var PROFILE = (function () {
 
   // Top of the Profile tab (signed in): who you are signed in as.
   function accountBlock() {
+    if (!FIT.signedIn()) return "";
     return '<div class="acct-card"><span class="avatar" aria-hidden="true">' + esc((AUTH.email() || "?").charAt(0).toUpperCase()) + "</span>" +
       '<div><p class="acct-who">Signed in as <strong>' + esc(AUTH.email()) + "</strong></p>" +
       '<p class="small">Your answers and saved jobs are kept in your account, on any phone.</p></div>' +
@@ -206,7 +207,7 @@ var PROFILE = (function () {
     document.getElementById("quiz-body").removeAttribute("data-open");
     draft = null;
     setTitle();
-    if (!FIT.signedIn()) {
+    if (!FIT.canUse()) {
       // Guest: no quiz. Only a way to delete old guest data if some is still on this phone.
       root.innerHTML = guestBlock() + proBlock() + (FIT.hasLocalData() ? deleteBlock() : "");
       wire(root);

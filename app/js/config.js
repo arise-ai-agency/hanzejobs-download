@@ -15,5 +15,8 @@ var HJ_CONFIG = {
   // Version of the Android app. When version.json on the download page has a higher number,
   // the app shows an "Update" banner. Raise both together when a new APK is published.
   appVersion: "1.3.0",
+  // Customer test (10–20 Dec 2026): no sign-up. Profile answers and saved jobs stay on the phone only;
+  // nothing personal is sent to the server (Managing Director, 15 Dec).
+  localOnly: true,
   updateUrl: "https://arise-ai-agency.github.io/hanzejobs-download/"
 };

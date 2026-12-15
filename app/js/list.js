@@ -179,7 +179,7 @@
     var shown = sorted(listFor(state.filter));
     $("count").textContent = countText();
     var empty = state.filter === "saved"
-      ? (FIT.signedIn() ? "No saved jobs yet. Tap the bookmark on a job to save it." : "Sign in to save jobs. Tap Sign in at the top.")
+      ? (FIT.canUse() ? "No saved jobs yet. Tap the bookmark on a job to save it." : "Sign in to save jobs. Tap Sign in at the top.")
       : state.filter === "foryou"
         ? "No jobs fit your answers yet. Check “All” or edit your profile."
         : 'No jobs match. Try "All" or a different search.';
@@ -194,7 +194,7 @@
 
   // Saved tab: one line about the application tracker (Pro).
   function trackerHint(shown) {
-    if (state.filter !== "saved" || !FIT.signedIn() || !shown.length) return "";
+    if (state.filter !== "saved" || !FIT.canUse() || !shown.length) return "";
     if (FIT.isPro()) return '<li class="pro-hint">Open a saved job to set its status: Interested, Applied, Interview&hellip;</li>';
     return '<li class="pro-hint">&#128274; Track each application (Applied, Interview, Offer&hellip;) with <a href="#pro">HanzeJobs Pro</a>.</li>';
   }
@@ -225,7 +225,7 @@
     if (filter === "foryou" && !profile) filter = "";
 
     // The 5 questions need an account. Wait until we know if the person is signed in.
-    if (view === "quiz" && loaded && !FIT.signedIn()) {
+    if (view === "quiz" && loaded && !FIT.canUse()) {
       askToSignIn();
       return;
     }
@@ -243,6 +243,7 @@
       renderJobs();
     }
     if (loaded && view === "profile") PROFILE.renderSummary();
+    if (view === "signin" && FIT.localOnly && !FIT.signedIn()) { location.replace("#profile"); return; }
     if (view === "signin") PROFILE.renderSignin();
     if (view === "pro") PRO.renderPricing();
     if (view === "templates") PRO.renderTemplates();
@@ -281,7 +282,7 @@
     var btn = e.target.closest ? e.target.closest("[data-save]") : null;
     if (!btn) return;
     e.preventDefault();
-    if (!FIT.signedIn()) {
+    if (!FIT.canUse()) {
       HJ.toast("Sign in to save jobs. It's free and takes 1 minute.");
       location.hash = "#signin";
       return;
@@ -320,7 +321,7 @@
         a.addEventListener("click", function () { box.querySelector("details").open = false; });
       });
     } else {
-      box.innerHTML = AUTH.available() ? '<a class="signin-btn" href="#signin">Sign in</a>' : "";
+      box.innerHTML = AUTH.available() && !FIT.localOnly ? '<a class="signin-btn" href="#signin">Sign in</a>' : "";
     }
   }
 

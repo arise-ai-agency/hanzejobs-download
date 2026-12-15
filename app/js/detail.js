@@ -85,7 +85,7 @@
     }).join("");
     return '<div class="ready-row"><p class="ready" id="ready"></p><div class="ready-bar" aria-hidden="true"><span id="ready-bar"></span></div></div>' +
       (rows ? '<p class="need-sub">' + (profile ? "From your answers" : "The job asks for") + '</p><ul class="needs">' + rows + "</ul>" : "") +
-      (!profile ? '<p class="need-cta">' + (FIT.signedIn()
+      (!profile ? '<p class="need-cta">' + (FIT.canUse()
         ? '<a class="btn outline" href="index.html#q1">Answer 5 questions to check yourself</a>'
         : '<a class="btn outline" id="need-signin" href="index.html#signin">Sign in to check yourself</a>') + "</p>" : "") +
       (extra.length ? '<p class="need-sub">Get these ready <span>(tick when done)</span></p><ul class="extras">' + extraRows + "</ul>" : "");
@@ -139,7 +139,7 @@
     var shareBtn = row.querySelector("[data-share]");
     if (shareBtn) shareBtn.addEventListener("click", function () { SHARE.open(job); });
     row.querySelector("[data-save]").addEventListener("click", function (e) {
-      if (!FIT.signedIn()) {
+      if (!FIT.canUse()) {
         HJ.toast("Sign in to save jobs. It's free and takes 1 minute.");
         setTimeout(function () { location.href = "index.html#signin"; }, 900);
         return;

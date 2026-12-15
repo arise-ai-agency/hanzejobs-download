@@ -35,6 +35,8 @@ var FIT = (function () {
   var onError = function () {};
 
   function signedIn() { return !!(window.AUTH && AUTH.user()); }
+  var LOCAL = !!(window.HJ_CONFIG && HJ_CONFIG.localOnly);
+  function canUse() { return signedIn() || LOCAL; } // test mode: guests use the fit check on this phone
   function db() { return AUTH.client(); }
   function uid() { return AUTH.user().id; }
 
@@ -235,11 +237,11 @@ var FIT = (function () {
   // The 5 questions need an account. Guests have no profile: old guest answers on this
   // phone are never shown or used (they can only be moved to an account, or deleted).
   function getProfile() {
-    var p = signedIn() ? cloud.profile : null;
+    var p = signedIn() ? cloud.profile : (LOCAL ? read(PROFILE_KEY, null) : null);
     return hasAnswers(p) ? p : null;
   }
   function saveProfile(p) {
-    if (!signedIn()) return Promise.resolve(); // not allowed for guests: the page sends them to Sign in
+    if (!signedIn()) { if (LOCAL) { if (hasAnswers(p)) write(PROFILE_KEY, p); else remove(PROFILE_KEY); } return Promise.resolve(); }
     if (hasAnswers(p)) { cloud.profile = p; return quiet(db().from("profiles").upsert(toRow(p))); }
     cloud.profile = null;
     return quiet(db().from("profiles").delete().eq("user_id", uid()));
@@ -360,15 +362,16 @@ var FIT = (function () {
   var SAVED_KEY = "hj_saved";
   function getSaved() {
     // Saving jobs needs an account. Guests have no saved jobs.
-    var s = signedIn() ? cloud.saved : [];
+    var s = signedIn() ? cloud.saved : (LOCAL ? read(SAVED_KEY, []) : []);
     return Array.isArray(s) ? s.slice() : [];
   }
   function isSaved(id) { return getSaved().indexOf(id) !== -1; }
   function toggleSaved(id) {
-    if (!signedIn()) return null; // not allowed for guests: the page sends them to Sign in
+    if (!signedIn() && !LOCAL) return null;
     var s = getSaved();
     var i = s.indexOf(id);
     if (i === -1) s.push(id); else s.splice(i, 1);
+    if (!signedIn()) { write(SAVED_KEY, s); return i === -1; }
     cloud.saved = s;
     quiet(i === -1
       ? db().from("saved_jobs").upsert({ user_id: uid(), job_id: id })
@@ -492,6 +495,7 @@ var FIT = (function () {
     getSaved: getSaved, isSaved: isSaved, toggleSaved: toggleSaved, saveButton: saveButton, syncSaveButton: syncSaveButton,
     getTicks: getTicks, setTicks: setTicks,
     ready: ready, reload: loadCloud, signedIn: signedIn,
+    canUse: canUse, localOnly: LOCAL,
     hasLocalData: hasLocalData, clearLocal: clearLocal, moveLocalToAccount: moveLocalToAccount,
     deleteAccountData: deleteAccountData, setOnError: function (fn) { onError = fn; },
     isPro: isPro, proUntilText: proUntilText, redeem: redeem, withProJobs: withProJobs,
