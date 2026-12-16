@@ -114,6 +114,12 @@ var HJ = (function () {
     var cfg = window.HJ_CONFIG || {};
     if (!el || !cfg.appVersion) return;
     el.textContent = "HanzeJobs version " + cfg.appVersion;
+    // Hidden admin door for the phone app (no address bar there): tap the version line 5 times.
+    var taps = 0, timer = null;
+    el.addEventListener("click", function () {
+      taps++; clearTimeout(timer); timer = setTimeout(function () { taps = 0; }, 2000);
+      if (taps >= 5) { taps = 0; location.hash = (window.AUTH && AUTH.user && AUTH.user()) ? "#admin" : "#staff"; }
+    });
     var app = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
     if (app && app.getInfo) app.getInfo().then(function (i) { if (i && i.version) el.textContent += " \u00b7 phone app " + i.version; }).catch(function () {});
   }
