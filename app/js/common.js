@@ -304,9 +304,11 @@ var HJ = (function () {
   }
 
   // ---------- Pay (only what jobs.json says; never invent amounts) ----------
+  // "Not published" alone looked like a job status, so always say it is the pay (tester feedback, 16 Dec).
+  function payWords(t) { return /^not published\.?$/i.test(t) ? "Salary not published" : t; }
   function payText(job) {
     var t = txt(job.pay_text) || txt(job.pay_note);
-    if (t) return t;
+    if (t) return payWords(t);
     if (job.paid === false) return "No salary";
     if (job.paid === true) return "Paid – amount on the official site";
     return "Pay: check the job page";
@@ -315,7 +317,7 @@ var HJ = (function () {
   // Short pay for cards: pay_short, else a plain word from "paid". Never an invented amount.
   function payShort(job) {
     var t = txt(job.pay_short);
-    if (t) return t;
+    if (t) return payWords(t);
     if (job.paid === false) return "No salary";
     if (job.paid === true) return "Paid";
     return "Pay: see details";

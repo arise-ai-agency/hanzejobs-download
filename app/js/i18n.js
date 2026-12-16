@@ -14,7 +14,7 @@
 
   function load(code) {
     if (code === "en" || dicts[code]) return Promise.resolve(dicts[code]);
-    return fetch("data/i18n/" + code + ".json?v=4").then(function (r) { return r.json(); }).then(function (d) {
+    return fetch("data/i18n/" + code + ".json?v=5").then(function (r) { return r.json(); }).then(function (d) {
       d.re = (d.patterns || []).map(function (p) { return [new RegExp(p[0]), p[1]]; });
       dicts[code] = d; return d;
     }).catch(function () { return null; });
@@ -79,19 +79,26 @@
   function apply() { busy = true; try { walk(document.body); brand(); } finally { busy = false; } }
 
   function picker() {
-    var row = document.querySelector(".top-row") || document.querySelector(".back-row"); if (!row || row.querySelector(".lang-pick")) return;
+    var row = document.querySelector(".top-row") || document.querySelector(".back-row"); if (!row || row.querySelector(".lang-wrap")) return;
+    // Visible label shows only the short code (EN, FR, SW, RW); the real <select> sits on top, invisible,
+    // so tapping it opens the full list of language names.
+    var w = document.createElement("span");
+    w.className = "lang-wrap"; w.setAttribute("data-no-tr", "");
+    var label = document.createElement("span"); label.className = "lang-label"; label.setAttribute("aria-hidden", "true");
     var s = document.createElement("select");
-    s.className = "lang-pick"; s.setAttribute("aria-label", "Language"); s.setAttribute("data-no-tr", "");
-    s.innerHTML = LANGS.map(function (l) { return '<option value="' + l[0] + '">🌐 ' + l[0].toUpperCase() + " \u00a0 " + l[1] + "</option>"; }).join("");
-    s.value = cur;
+    s.className = "lang-pick"; s.setAttribute("aria-label", "Language");
+    s.innerHTML = LANGS.map(function (l) { return '<option value="' + l[0] + '">' + l[1] + "</option>"; }).join("");
+    s.value = cur; label.textContent = "🌐 " + cur.toUpperCase() + " ▾";
     s.addEventListener("change", function () { if (window.HJ && HJ.setLang) HJ.setLang(s.value); else set(s.value); });
-    var acct = row.querySelector(".acct"); row.insertBefore(s, acct || null);
+    w.appendChild(label); w.appendChild(s);
+    var acct = row.querySelector(".acct"); row.insertBefore(w, acct || null);
   }
   function set(code) {
     cur = CODES.indexOf(code) >= 0 ? code : "en";
     load(cur).then(function () {
       apply();
       Array.prototype.forEach.call(document.querySelectorAll(".lang-pick"), function (s) { s.value = cur; });
+      Array.prototype.forEach.call(document.querySelectorAll(".lang-label"), function (l) { l.textContent = "🌐 " + cur.toUpperCase() + " ▾"; });
     });
   }
 
