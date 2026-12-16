@@ -732,3 +732,7 @@ a.jobcard:active { transform: scale(0.99); }
 .fb-thanks { margin: 0; font-weight: 700; }
 #view-jobs .fb-card, main > .fb-card { margin: 18px 0; }
 .stuck-jump { display: block; margin: 6px auto 0; background: none; border: 0; color: var(--orange); font: inherit; font-weight: 700; cursor: pointer; }
+/* Feedback answers: compact pills that show the chosen answer (16 Dec fix) */
+.fb-opts .opt { width: auto; flex: 0 0 auto; padding: 10px 18px; border-radius: 999px; margin: 0; }
+.fb-opts .opt[aria-pressed="true"] { border-color: var(--orange); background: #FFF4EC; color: var(--orange); font-weight: 800; }
+.fb-opts .opt[aria-pressed="true"]::before { content: "✓ "; }
