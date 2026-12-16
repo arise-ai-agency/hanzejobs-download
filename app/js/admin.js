@@ -178,12 +178,25 @@ var ADMIN = (function () {
     });
   }
 
+  // Tester answers to the brief's 4 questions (anonymous).
+  function feedbackHtml(list) {
+    if (!list) return "";
+    function n(k, v) { return list.filter(function (r) { return r[k] === v; }).length; }
+    var words = list.filter(function (r) { return r.stuck; }).map(function (r) {
+      return "<li>" + HJ.esc(r.stuck) + ' <span class="small">(' + HJ.esc(String(r.created_at).slice(0, 10)) + ")</span></li>"; }).join("");
+    return '<h3 class="admin-sub">Tester answers (' + list.length + ")</h3>" +
+      '<p class="admin-hint">Trusted the score: yes ' + n("trust", "yes") + " · not sure " + n("trust", "unsure") + " · no " + n("trust", "no") +
+      "<br>Found a job they qualify for: yes " + n("found", "yes") + " · no " + n("found", "no") +
+      "<br><strong>Would pay 1,000 RWF/month: yes " + n("pay", "yes") + " · maybe " + n("pay", "maybe") + " · no " + n("pay", "no") + "</strong></p>" +
+      (words ? '<p class="admin-hint">Where they got stuck:</p><ul class="admin-list">' + words + "</ul>" : "");
+  }
+
   function loadLists() {
     function call(fn) {
       return AUTH.client().rpc(fn).then(function (res) { return res.error ? null : res.data || []; }, function () { return null; });
     }
-    return Promise.all([call("admin_accounts"), call("admin_pro_taps"), call("admin_list_candidates"), call("admin_link_checks")]).then(function (x) {
-      return { top: candidatesHtml(x[2]) + closedLinksHtml(x[3]), bottom: accountsHtml(x[0]) + tapsHtml(x[1]) };
+    return Promise.all([call("admin_accounts"), call("admin_pro_taps"), call("admin_list_candidates"), call("admin_link_checks"), call("admin_feedback")]).then(function (x) {
+      return { top: feedbackHtml(x[4]) + candidatesHtml(x[2]) + closedLinksHtml(x[3]), bottom: accountsHtml(x[0]) + tapsHtml(x[1]) };
     });
   }
 

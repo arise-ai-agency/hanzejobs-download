@@ -300,8 +300,15 @@
         '<a class="btn" id="apply" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
           (portal ? "Open careers site" : "Apply on official site") +
           ' <span aria-hidden="true">&#8599;</span></a>' +
-        '<p class="small">Opens ' + esc(host) + " &middot; <strong>Never pay anyone to get a job. Real employers don&rsquo;t charge you.</strong></p>";
+        '<p class="small">Opens ' + esc(host) + " &middot; <strong>Never pay anyone to get a job. Real employers don&rsquo;t charge you.</strong></p>" +
+        (document.getElementById("stuck-open") ? '<button type="button" class="stuck-jump" id="stuck-jump">🙋 I&rsquo;m stuck? Get help</button>' : "");
       applybar.hidden = false;
+      var jump = document.getElementById("stuck-jump");
+      if (jump) jump.addEventListener("click", function () {
+        var open = document.getElementById("stuck-open"), panel = document.getElementById("stuck-panel");
+        if (open && panel && panel.hidden) open.click();
+        if (open) open.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
       var strip = document.getElementById("strip");
       if (strip) strip.hidden = true; // the money warning is in the apply bar now
     }

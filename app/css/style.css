@@ -721,3 +721,14 @@ a.jobcard:active { transform: scale(0.99); }
 
 .student-hint { margin: 4px 0 0; font-weight: 700; }
 .student-hint a { color: var(--orange); text-decoration: none; }
+
+/* Tester feedback card + "I'm stuck" shortcut (16 Dec) */
+.fb-card h3 { margin: 0 0 8px; }
+.fb-q { margin: 12px 0 6px; font-weight: 700; }
+.fb-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.fb-stuck { width: 100%; font: inherit; padding: 10px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--card); color: inherit; }
+.fb-send { margin-top: 14px; }
+.fb-err { color: #c0392b; margin: 8px 0 0; }
+.fb-thanks { margin: 0; font-weight: 700; }
+#view-jobs .fb-card, main > .fb-card { margin: 18px 0; }
+.stuck-jump { display: block; margin: 6px auto 0; background: none; border: 0; color: var(--orange); font: inherit; font-weight: 700; cursor: pointer; }
