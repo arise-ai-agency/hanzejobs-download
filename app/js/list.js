@@ -58,7 +58,7 @@
       '<p class="jc-pay' + (none ? " none" : "") + '">' + esc(pay) + proBadge + "</p>" +
       '<p class="jc-org">' + esc(HJ.shortOrg(job)) + "</p>" +
       '<p class="jc-place">' + HJ.place(job) + "</p>" +
-      '<p class="jc-dl' + (d.urgent ? " urgent" : "") + '">' + CLOCK + "<span>" + esc(d.text) + "</span></p>" +
+      '<p class="jc-dl' + (d.urgent ? " urgent" : (d.date || d.text === "Open all year" ? " open" : "")) + '">'  + CLOCK + "<span>" + esc(d.text) + "</span></p>" +
       tagLine(job);
   }
 

@@ -742,3 +742,6 @@ a.jobcard:active { transform: scale(0.99); }
 .back-row .lang-wrap { margin-right: 0; }
 .lang-label { padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--card); font-size: .85rem; font-weight: 700; white-space: nowrap; }
 .lang-wrap .lang-pick { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+
+/* Deadline still far away (more than 7 days, or open all year): green (16 Dec) */
+.jc-dl.open { color: #1E8E3E; font-weight: 700; }
