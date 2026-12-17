@@ -141,10 +141,19 @@
     }
   };
 
+  // Jobs with a published pay amount first, then estimates, then stipend/unknown, then unpaid.
+  function payRank(job) {
+    if (job.paid === false) return 3;
+    var t = String(job.pay_short || "");
+    if (!/\d/.test(t)) return 2;
+    return HJ.isEstimate(job) ? 1 : 0;
+  }
+
   function sorted(list) {
     var s = SORTS[state.sort] || SORTS.closing;
     return list.slice().sort(function (a, b) {
       if (state.filter === "foryou") { var r = fitRank(a) - fitRank(b); if (r) return r; }
+      if (state.sort !== "pay") { var p = payRank(a) - payRank(b); if (p) return p; }
       return s(a, b);
     });
   }
