@@ -49,7 +49,7 @@
 "Official careers sites, not one single job. Open the site and look for a current opening that fits you.": "Imbuga zemewe z'akazi, si akazi kamwe gusa. Fungura urubuga ushake umwanya ufunguye ukubereye.",
 "Open careers site": "Fungura urubuga rw'akazi",
 "Check an ad": "Genzura itangazo",
-"Got a job ad, a WhatsApp message or a link? Paste it here. We look for common scam signs.": "Ufite itangazo ry'akazi, ubutumwa bwa WhatsApp cyangwa link? Bishyire hano. Turareba ibimenyetso bisanzwe by'ubwambuzi.",
+"Got a job ad, a WhatsApp message or a link? Paste it here. We look for common scam signs.": "Ufite itangazo ry'akazi, ubutumwa bwa WhatsApp cyangwa link? Bishyire hano. Turareba ibimenyetso bisanzwe by'ubutekamutwe.",
 "Job ad, message or link · Itangazo, ubutumwa cyangwa link": "Itangazo, ubutumwa cyangwa link",
 "🔒 The check runs on your phone. What you paste is not sent anywhere and not saved.": "🔒 Isuzuma rikorerwa kuri telefoni yawe. Ibyo ushyizemo ntibyoherezwa ahandi kandi ntibibikwa.",
 "Paste the ad, the message or the link here": "Shyira hano itangazo, ubutumwa cyangwa link",
@@ -65,7 +65,7 @@
 "If an offer sounds too good, or someone rushes you, stop and check first.": "Niba ibyo bagusezeranya bisa n'ibirenze, cyangwa hari ukwihutisha, hagarara ubanze ugenzure.",
 "Got an ad or a message about a job?": "Ufite itangazo cyangwa ubutumwa ku kazi?",
 "Check it here": "Bigenzure hano",
-"HanzeJobs never takes money to get you a job, and we never charge employers’ fees.": "HanzeJobs ntijya yaka amafaranga ngo iguhe akazi, kandi ntitwishyuza amafaranga y'abakoresha.",
+"HanzeJobs never takes money to get you a job, and we never charge employers’ fees.": "HanzeJobs ntijya yaka amafaranga ngo iguhe akazi, kandi nta mafaranga twaka mu izina ry'abakoresha.",
 "Any HanzeJobs extra (like": "Ikindi cyose cyiyongera kuri HanzeJobs (nka",
 ") is optional and shown with its price first.": ") ni ku bushake kandi igiciro cyacyo kigaragazwa mbere.",
 "✅ How we score each job": "✅ Uko duha amanota buri kazi",
@@ -153,7 +153,7 @@
 "More than 2 years": "Imyaka irenga 2",
 "Extra tools to help you apply. Optional, and shown with the price first.": "Ibikoresho byiyongera bigufasha gusaba. Ni ku bushake, kandi igiciro kigaragazwa mbere.",
 "✅ Jobs are free. Always.": "✅ Gusaba akazi ni ubuntu. Iteka.",
-"Every job, its apply link, checklist, the scam check and sharing are": "Buri kazi, link yo gusaba, urutonde rw'ibisabwa, isuzuma ry'ubwambuzi no gusangiza ni",
+"Every job, its apply link, checklist, the scam check and sharing are": "Buri kazi, link yo gusaba, urutonde rw'ibisabwa, isuzuma ry'ubutekamutwe no gusangiza ni",
 "free forever": "ubuntu iteka",
 "We are not an agent. We never take a placement fee.": "Ntituri abakomisiyoneri. Ntitwaka amafaranga yo kukubonera akazi.",
 "Pro is help to apply (answers, tracker, CV, alerts), never the job itself.": "Pro ni ubufasha bwo gusaba (ibisubizo, gukurikirana, CV, kumenyeshwa), si akazi ubwako.",
@@ -164,7 +164,7 @@
 "Official apply links": "Links zemewe zo gusaba",
 "Legit score and travel safety": "Amanota y'icyizere n'umutekano w'urugendo",
 "“What you need” checklist": "Urutonde rw'“Ibyo ukeneye”",
-"Check an ad (scam check)": "Genzura itangazo (isuzuma ry'ubwambuzi)",
+"Check an ad (scam check)": "Genzura itangazo (isuzuma ry'ubutekamutwe)",
 "Share jobs on WhatsApp": "Sangiza akazi kuri WhatsApp",
 "Save jobs and “For you” (free account)": "Bika akazi na “Bikubereye” (konti y'ubuntu)",
 "“I’m stuck” help": "Ubufasha bwa “Nkeneye ubufasha”",
@@ -324,6 +324,14 @@
 "Interested": "Karanshishikaje"
 },
 "patterns": [
+[
+"^Added (?<d>.+) · Deadline Open all year$",
+"Kongewemo ku wa {d} · Itariki ntarengwa: Kazatangwa umwaka wose"
+],
+[
+"^Deadline Open all year$",
+"Itariki ntarengwa: Kazatangwa umwaka wose"
+],
 [
 "^(?<d>\\d{1,2}) Jan (?<y>\\d{4})$",
 "{d} Mutarama {y}"

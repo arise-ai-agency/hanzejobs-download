@@ -453,7 +453,7 @@ var SCAMCHECK = (function () {
           "<strong>Tanga raporo y'iri tangazo:</strong> koresha &ldquo;Report&rdquo; kuri WhatsApp, Facebook cyangwa urubuga waribonyeho. " +
             "Niba wahombye amafaranga cyangwa hari ugushyiraho igitutu, hamagara Urwego rw'Igihugu rw'Ubugenzacyaha (RIB) kuri 166 (ku buntu)."],
         see: "Reba akazi kagenzuwe kuri HanzeJobs",
-        note: "Iri suzuma rikoresha amabwiriza yoroheje. Ntirishobora gufata ubwambuzi bwose, kandi umuburo ntusobanura buri gihe ko itangazo ari irihimbano.",
+        note: "Iri suzuma rikoresha amabwiriza yoroheje. Ntirishobora gufata ubutekamutwe bwose, kandi umuburo ntusobanura buri gihe ko itangazo ari irihimbano.",
         empty: "Banza ushyiremo itangazo, ubutumwa cyangwa link.", run: "Genzura", running: "Biragenzurwa...",
         fail: "Isuzuma ntiryashoboye gufunguka. Reba interineti yawe hanyuma wongere ufungure urupapuro." }
     };
@@ -500,9 +500,9 @@ var SCAMCHECK = (function () {
     function t() { return T[code()]; }
     var LEVELS_FR, LEVELS_SW;
     var LEVELS_RW = {
-      danger: { title: "Akaga", lead: "Twabonye ibimenyetso bikomeye by'ubwambuzi. Ntiwishyure ikintu na kimwe. Ntiwohereze pasiporo, indangamuntu cyangwa amakuru ya banki." },
+      danger: { title: "Akaga", lead: "Twabonye ibimenyetso bikomeye by'ubutekamutwe. Ntiwishyure ikintu na kimwe. Ntiwohereze pasiporo, indangamuntu cyangwa amakuru ya banki." },
       careful: { title: "Witonde", lead: "Twabonye ibimenyetso bimwe biteye impungenge. Banza ugenzure neza itangazo mbere yo gusubiza cyangwa kohereza ikintu." },
-      clear: { title: "Nta kimenyetso kibi twabonye", lead: "Ntitwabonye ibimenyetso bisanzwe by'ubwambuzi. Ariko saba akazi gusa ku rubuga rw'umukoresha ubwe." }
+      clear: { title: "Nta kimenyetso kibi twabonye", lead: "Ntitwabonye ibimenyetso bisanzwe by'ubutekamutwe. Ariko saba akazi gusa ku rubuga rw'umukoresha ubwe." }
     };
 
     var LEVELS = {
