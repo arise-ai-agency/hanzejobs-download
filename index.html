@@ -168,13 +168,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .f1{left:0}.f2{right:0}
 }
 @media (prefers-reduced-motion:reduce){.feed,.f1,.f2{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+.lang-sw{background:none;border:1px solid var(--line);color:var(--text);font:inherit;font-weight:700;font-size:.85rem;padding:8px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang-sw::before{content:"🌐 "}
+@media (max-width:480px){.lang-sw::before{content:none}nav .brand{font-size:1rem;gap:7px}nav .wrap{gap:8px}.lang-sw{padding:8px 9px}nav .nav-cta{padding:10px 12px;font-size:.85rem;white-space:nowrap}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a class="brand" href="#top"><img src="https://arise-ai-agency.github.io/hanzejobs-download/logo.svg" alt="">HanzeJobs</a>
-  <span style="display:flex;gap:10px;align-items:center"><a href="https://arise-ai-agency.github.io/hanzejobs-download/app/" style="text-decoration:none;font-weight:700;font-size:.92rem;color:var(--muted)">Web app</a><a class="nav-cta" href="https://arise-ai-agency.github.io/hanzejobs-download/HanzeJobs.apk" download>Get the app</a></span>
+  <span style="display:flex;gap:10px;align-items:center"><button type="button" class="lang-sw" id="lang-sw" lang="rw" aria-label="Soma mu Kinyarwanda">RW</button><a href="https://arise-ai-agency.github.io/hanzejobs-download/app/" style="text-decoration:none;font-weight:700;font-size:.92rem;color:var(--muted)">Web app</a><a class="nav-cta" href="https://arise-ai-agency.github.io/hanzejobs-download/HanzeJobs.apk" download>Get the app</a></span>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -312,6 +315,128 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: .12 });
     document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
   } catch (e) { document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); }); }
+</script>
+<script>
+// English / Kinyarwanda. Uses the same saved language as the web app ("hj_lang").
+// First visit: ?lang=rw in the link, then the saved choice, then the phone's language, else English.
+(function () {
+  var RW = {
+    "Get the app": "Manura app",
+    "Free": "Ubuntu",
+    "· for young Rwandans · Android": "· ku rubyiruko rw'u Rwanda · Android",
+    "Work abroad.": "Kora mu mahanga.",
+    "Without the scams.": "Udatekewe umutwe.",
+    "Real jobs. Real pay. No scams.": "Akazi nyakuri. Umushahara nyakuri. Nta butekamutwe.",
+    "HanzeJobs finds real jobs, internships and paid training abroad, checks every one for fraud, and links you straight to the employer's own website.": "HanzeJobs ishaka akazi nyakuri, stage n'amahugurwa ahemberwa mu mahanga, ikagenzura buri kazi ko atari ubutekamutwe, maze ikakohereza ku rubuga rw'umukoresha ubwe.",
+    "Free download": "Manura ku buntu",
+    "Get it for Android": "Shyira kuri Android",
+    "💻 Use on computer": "💻 Koresha kuri mudasobwa",
+    "No fees, ever": "Nta mafaranga asabwa, iteka",
+    "Official employer links": "Links zemewe z'abakoresha",
+    "No sign-up needed": "Ntukeneye kwiyandikisha",
+    "All jobs": "Akazi kose",
+    "Gulf": "Ikigobe (Gulf)",
+    "Europe": "Uburayi",
+    "Internships": "Stage",
+    "~US$3,100/month": "~US$3,100/ukwezi",
+    "~US$600–900/month (estimate)": "~US$600–900/ukwezi (igereranya)",
+    "€1,100–1,300/month": "€1,100–1,300/ukwezi",
+    "~US$500–770/month (estimate)": "~US$500–770/ukwezi (igereranya)",
+    "No salary": "Nta mushahara",
+    "Checked · No fee": "Kagenzuwe · Nta mafaranga asabwa",
+    "Never pay anyone to get a job.": "Ntuzigere wishyura umuntu ngo ubone akazi.",
+    "Real employers don't charge you.": "Abakoresha nyabo ntibakwishyuza.",
+    "Checked job": "Akazi kagenzuwe",
+    "Official link · no fee": "Link yemewe · nta mafaranga asabwa",
+    "Scam warning": "Umuburo w'ubutekamutwe",
+    "\"Pay a visa fee first\"": "\"Banza wishyure amafaranga ya viza\"",
+    "open jobs, internships & training": "akazi, stage n'amahugurwa bifunguye",
+    "to apply, always": "gusaba akazi, iteka",
+    "countries": "ibihugu",
+    "1 min": "Umunota 1",
+    "to see what fits you": "ngo urebe ibikubereye",
+    "Why HanzeJobs": "Kuki HanzeJobs",
+    "Everything you need to apply abroad, in one free app.": "Ibyo ukeneye byose ngo usabe akazi mu mahanga, muri app imwe y'ubuntu.",
+    "Every job is checked first": "Buri kazi kabanza kugenzurwa",
+    "We look up the real employer, the official website and the deadline, and we throw out anything that asks you for money. You only see jobs that pass.": "Tureba umukoresha nyawe, urubuga rwemewe n'itariki ntarengwa, tugakuramo ikintu cyose kigusaba amafaranga. Ubona gusa akazi katsinze iryo genzura.",
+    "Germany training": "Amahugurwa mu Budage",
+    "UN offices": "Ibiro bya ONU",
+    "See what fits you": "Reba ibikubereye",
+    "Answer 5 quick questions. Each job then shows what you already have and what's missing: degree, language, passport.": "Subiza ibibazo 5 bigufi. Buri kazi kazakwereka ibyo ufite n'ibyo ubura: impamyabumenyi, ururimi, pasiporo.",
+    "Check any job ad": "Genzura itangazo ry'akazi iryo ari ryo ryose",
+    "Got an \"offer\" on WhatsApp or Facebook? Paste it in and see the warning signs in seconds.": "Wabonye \"akazi\" kuri WhatsApp cyangwa Facebook? Shyiramo ubwo butumwa urebe ibimenyetso by'ubutekamutwe mu masegonda make.",
+    "Save and track": "Bika kandi ukurikirane",
+    "Save jobs and follow each application: interested, applied, interview. On any phone, with your account.": "Bika akazi ukurikirane buri busabe: karanshishikaje, nasabye, ikiganiro. Kuri telefoni iyo ari yo yose, ukoresheje konti yawe.",
+    "Pro: high-pay jobs": "Pro: akazi gahemba menshi",
+    "Jobs paying about US$1,000+ a month, CV and letter templates. Free while we test.": "Akazi gahemba nka US$1,000 cyangwa arenga ku kwezi, ingero za CV n'amabaruwa. Ni ubuntu mu gihe cy'igerageza.",
+    "Stay safe": "Irinde",
+    "If they ask for money, it's not a job.": "Nibagusaba amafaranga, ako si akazi.",
+    "Fake \"agents\" target young people looking for work abroad. HanzeJobs never takes money and is not an agent: you always apply on the employer's own website, for free.": "Abiyita \"abakomisiyoneri\" bibasira urubyiruko rushaka akazi mu mahanga. HanzeJobs ntijya yaka amafaranga kandi si umukomisiyoneri: buri gihe usabira ku rubuga rw'umukoresha ubwe, ku buntu.",
+    "\"Pay a visa or processing fee first\"": "\"Banza wishyure amafaranga ya viza cyangwa ya processing\"",
+    "Real employers never charge you to hire you.": "Abakoresha nyabo ntibajya bakwishyuza ngo baguhe akazi.",
+    "\"Send your passport on WhatsApp\"": "\"Ohereza pasiporo yawe kuri WhatsApp\"",
+    "Never share your passport or ID with a stranger.": "Ntuzigere uha umuntu utazi pasiporo cyangwa indangamuntu yawe.",
+    "\"Job guaranteed, start next week\"": "\"Akazi urakabonye byanze bikunze, utangira icyumweru gitaha\"",
+    "Real hiring has interviews and takes time.": "Akazi nyakuri kagira ikiganiro (interview) kandi bifata igihe.",
+    "Get started": "Tangira",
+    "Install in under a minute.": "Shyiramo app mu gihe kitageze ku munota.",
+    "Download": "Manura",
+    "Tap": "Kanda",
+    ". Your phone saves": ". Telefoni yawe ibika",
+    "Install": "Shyiramo (Install)",
+    "Open the file. If asked, allow your browser to": "Fungura iyo dosiye. Nubisabwa, emerera browser yawe",
+    "install unknown apps": "gushyiramo app zitazwi (install unknown apps)",
+    ", which is normal for apps outside the Play Store. Then tap": ". Ibyo ni ibisanzwe kuri app zitari kuri Play Store. Hanyuma ukande",
+    "Open and start": "Fungura utangire",
+    "Open": "Fungura",
+    "and look at jobs right away. No account, no sign-up.": "uhite ureba akazi. Nta konti, nta kwiyandikisha.",
+    "🔒 Only download HanzeJobs from this page. If someone sends you the app on WhatsApp, don't install it.": "🔒 Manura HanzeJobs kuri uru rupapuro gusa. Nihagira uyikoherereza kuri WhatsApp, ntuyishyiremo.",
+    "Questions": "Ibibazo",
+    "Good to know": "Ibyiza kumenya",
+    "Is HanzeJobs really free?": "Ese koko HanzeJobs ni ubuntu?",
+    "Yes. Looking at jobs, checking ads and applying are free. Pro is also free while we test. We never charge to get you a job.": "Yego. Kureba akazi, kugenzura amatangazo no gusaba ni ubuntu. Pro na yo ni ubuntu mu gihe cy'igerageza. Ntitwaka amafaranga yo kukubonera akazi.",
+    "Does HanzeJobs hire people or act as an agent?": "Ese HanzeJobs itanga akazi cyangwa ni umukomisiyoneri?",
+    "No. We show you checked jobs and link you to the employer's official website. You apply directly to them.": "Oya. Tukwereka akazi kagenzuwe, tukakohereza ku rubuga rwemewe rw'umukoresha. Ni we usaba akazi, nta wundi unyuzeho.",
+    "Why isn't it on the Play Store?": "Kuki itari kuri Play Store?",
+    "We are testing first. Download it only from this page, and you'll get updates here.": "Turacyayigerageza. Yimanure kuri uru rupapuro gusa, ni na ho uzajya ubona inshya.",
+    "Can I use it on a computer or iPhone?": "Ese nayikoresha kuri mudasobwa cyangwa iPhone?",
+    "Yes. Open the": "Yego. Fungura",
+    "HanzeJobs web app": "HanzeJobs yo kuri web",
+    "in any browser. It has the same jobs and your same account. The download is for Android phones.": "muri browser iyo ari yo yose. Uhasanga akazi kamwe n'akari muri app, ugakoresha na konti yawe isanzwe. App yo kumanura ni iya telefoni za Android.",
+    "Your next job could be abroad.": "Akazi kawe gakurikira gashobora kuba mu mahanga.",
+    "Start with jobs you can trust.": "Tangirira ku kazi wakwizera.",
+    "Free · Android · 5 MB": "Ubuntu · Android · 5 MB",
+    "Download HanzeJobs": "Manura HanzeJobs",
+    "© 2026 HanzeJobs · Made in Rwanda": "© 2026 HanzeJobs · Yakorewe mu Rwanda",
+    "Privacy": "Ubuzima bwite",
+    "· Questions?": "· Ufite ikibazo?"
+  };
+  var TITLE = { en: document.title, rw: "HanzeJobs: Akazi nyakuri. Umushahara nyakuri. Nta butekamutwe." };
+  var btn = document.getElementById("lang-sw"), nodes = [], n;
+  var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while ((n = w.nextNode())) {
+    var p = n.parentNode, k = n.nodeValue.replace(/\s+/g, " ").trim();
+    if (k && p.tagName !== "SCRIPT" && p !== btn && RW[k]) nodes.push([n, n.nodeValue, n.nodeValue.match(/^\s*/)[0] + RW[k] + n.nodeValue.match(/\s*$/)[0]]);
+  }
+  var cur = "en";
+  function show(l) {
+    cur = l;
+    nodes.forEach(function (x) { x[0].nodeValue = l === "rw" ? x[2] : x[1]; });
+    document.documentElement.lang = l;
+    document.title = TITLE[l];
+    btn.textContent = l === "rw" ? "EN" : "RW"; // the language you switch to
+    btn.lang = l === "rw" ? "en" : "rw";
+    btn.setAttribute("aria-label", l === "rw" ? "Read in English" : "Soma mu Kinyarwanda");
+  }
+  btn.addEventListener("click", function () {
+    show(cur === "rw" ? "en" : "rw");
+    try { localStorage.setItem("hj_lang", cur); } catch (e) { /* private mode */ }
+  });
+  var q = (/[?&]lang=(en|rw)\b/.exec(location.search) || [])[1], saved = null;
+  try { saved = localStorage.getItem("hj_lang"); } catch (e) { /* private mode */ }
+  var first = q || saved || (/^rw\b/i.test(navigator.language || "") ? "rw" : "en");
+  if (first === "rw") show("rw");
+})();
 </script>
 <script src="app/js/config.js"></script>
 <script>

@@ -12,7 +12,7 @@
    "level": "danger",
    "negatable": false,
    "reason": "It asks you to pay money (“{match}”). Real employers never ask you to pay to apply or to get a job.",
-   "reason_rw": "Irasaba kwishyura amafaranga (“{match}”). Abakoresha nyabo ntibajya basaba kwishyura ngo usabe cyangwa ubone akazi.",
+   "reason_rw": "Rirasaba kwishyura amafaranga (“{match}”). Abakoresha nyabo ntibajya basaba kwishyura ngo usabe cyangwa ubone akazi.",
    "patterns": [
     "\\b(ishyura|wishyure|mwishyure|wishyura|mwishyura|tanga amafaranga|ohereza amafaranga|amafaranga y'?(viza|dosiye|kwiyandikisha|ibyangombwa|urugendo|ubuvuzi|isuzuma|amahugurwa|komisiyo))"
    ],
@@ -32,7 +32,7 @@
     "\\b(pay|payment|paying)\\b[^.!?\\n]{0,25}\\b(to secure|to reserve|to confirm|to book|to process|to start|to receive|to get (the|your|a) (job|visa|contract|ticket|offer))\\b",
     "\\b(refundable|non-refundable)\\b"
    ],
-   "reason_rw": "Irasaba kwishyura amafaranga (“{match}”). Abakoresha nyabo ntibajya basaba kwishyura ngo usabe cyangwa ubone akazi.",
+   "reason_rw": "Rirasaba kwishyura amafaranga (“{match}”). Abakoresha nyabo ntibajya basaba kwishyura ngo usabe cyangwa ubone akazi.",
    "reason_fr": "Il vous demande de payer (« {match} »). Les vrais employeurs ne demandent jamais de payer pour postuler ou obtenir un emploi.",
    "reason_sw": "Linakuomba ulipe pesa (“{match}”). Waajiri halisi hawakuombi kulipa ili kutuma maombi au kupata kazi."
   },
@@ -44,7 +44,7 @@
    "patterns": [
     "\\bdeposit\\b"
    ],
-   "reason_rw": "Irasaba ingwate (“{match}”). Akazi nyako ntikigera gasaba ko utanga ingwate.",
+   "reason_rw": "Rirasaba ingwate (“{match}”). Akazi nyako ntikigera gasaba ko utanga ingwate.",
    "reason_fr": "Il demande une caution (« {match} »). Un vrai emploi ne demande jamais de caution.",
    "reason_sw": "Linaomba amana (“{match}”). Kazi halisi haihitaji amana kutoka kwako."
   },
@@ -57,7 +57,7 @@
     "\\b(momo|mobile money|mtn money|mtn momo|airtel money|m-?pesa|western union|moneygram|money gram|world ?remit|sendwave|mukuru|ria money|bitcoin|btc|usdt|crypto|gift cards?|itunes cards?|google play cards?)\\b",
     "\\*182\\*"
    ],
-   "reason_rw": "Ivuga uburyo bwo kohereza amafaranga (“{match}”). Abatekamutwe bakunze gusaba Mobile Money, Western Union cyangwa crypto.",
+   "reason_rw": "Rivuga uburyo bwo kohereza amafaranga (“{match}”). Abatekamutwe bakunze gusaba Mobile Money, Western Union cyangwa crypto.",
    "reason_fr": "Il mentionne un moyen d'envoyer de l'argent (« {match} »). Les arnaqueurs demandent souvent Mobile Money, Western Union ou des cryptos.",
    "reason_sw": "Linataja njia ya kutuma pesa (“{match}”). Matapeli mara nyingi huomba Mobile Money, Western Union au crypto."
   },
@@ -69,7 +69,7 @@
    "patterns": [
     "\\b(fee|fees|charges)\\b"
    ],
-   "reason_rw": "Ivuga ikiguzi cyangwa amafaranga (“{match}”). Menya uwishyura. Ntugomba kwishyura ngo usabe cyangwa ubone akazi.",
+   "reason_rw": "Rivuga ikiguzi cyangwa amafaranga (“{match}”). Menya uwishyura. Ntugomba kwishyura ngo usabe cyangwa ubone akazi.",
    "reason_fr": "Il parle de frais ou de coût (« {match} »). Vérifiez qui paie. Vous ne devez jamais payer pour postuler ou obtenir l'emploi.",
    "reason_sw": "Linazungumzia ada au gharama (“{match}”). Jua nani analipa. Hupaswi kulipa ili kutuma maombi au kupata kazi."
   },
@@ -84,7 +84,7 @@
     "\\b(cvv|cvc|otp)\\b",
     "\\b(verification|confirmation|one[- ]time|security)\\s+code\\b"
    ],
-   "reason_rw": "Irasaba amakuru ya banki cyangwa kode y'ibanga (“{match}”). Ntuzabiha umuntu uwo ari we wese.",
+   "reason_rw": "Rirasaba amakuru ya banki cyangwa kode y'ibanga (“{match}”). Ntuzabiha umuntu uwo ari we wese.",
    "reason_fr": "Il demande des coordonnées bancaires ou un code secret (« {match} »). Ne les donnez jamais à personne.",
    "reason_sw": "Linaomba taarifa za benki au msimbo wa siri (“{match}”). Usimpe mtu yeyote."
   },
@@ -98,7 +98,7 @@
     "\\b(passport|id card|national id|identity card)\\s+(copy|copies|scan|photo|picture|number|details)\\b",
     "\\bcop(y|ies) of (your |the )?(passport|national id|id|id card|identity card)\\b"
    ],
-   "reason_rw": "Irasaba kopi ya pasiporo cyangwa indangamuntu yawe (“{match}”). Abakoresha nyabo babisaba nyuma y'ikiganiro (interview) cyangwa nyuma yo kukwemerera akazi mu nyandiko.",
+   "reason_rw": "Rirasaba kopi ya pasiporo cyangwa indangamuntu yawe (“{match}”). Abakoresha nyabo babisaba nyuma y'ikiganiro (interview) cyangwa nyuma yo kukwemerera akazi mu nyandiko.",
    "reason_fr": "Il demande une copie de votre passeport ou pièce d'identité (« {match} »). Les vrais employeurs la demandent seulement après un entretien ou une offre écrite.",
    "reason_sw": "Linaomba nakala ya pasipoti au kitambulisho chako (“{match}”). Waajiri halisi huiomba tu baada ya usaili au ofa ya maandishi."
   },
@@ -110,7 +110,7 @@
    "patterns": [
     "\\b(passport|national id|id card|id copy)\\b[^.!?\\n]{0,60}\\b(before|to book|to get|to secure|to reserve)\\b[^.!?\\n]{0,20}\\binterview\\b"
    ],
-   "reason_rw": "Irasaba pasiporo cyangwa indangamuntu mbere y'ikiganiro (interview) (“{match}”). Ni amayeri asanzwe y'abatekamutwe.",
+   "reason_rw": "Rirasaba pasiporo cyangwa indangamuntu mbere y'ikiganiro (interview) (“{match}”). Ni amayeri asanzwe y'abatekamutwe.",
    "reason_fr": "Il demande votre passeport ou pièce d'identité avant tout entretien (« {match} »). C'est une ruse courante des arnaqueurs.",
    "reason_sw": "Linaomba pasipoti au kitambulisho kabla ya usaili wowote (“{match}”). Hiyo ni hila ya kawaida ya matapeli."
   },
@@ -128,7 +128,7 @@
     "\\b100\\s?%\\s*(guarantee[ds]?|sure|success|approval|approved)\\b",
     "\\bdirect (hire|hiring|employment)\\b[^.!?\\n]{0,20}\\bno\\b"
    ],
-   "reason_rw": "Isezeranya ibirenze (“{match}”). Nta mukoresha nyawe ushobora kukwizeza viza cyangwa akazi, cyangwa kuguha akazi nta kiganiro.",
+   "reason_rw": "Risezeranya ibirenze (“{match}”). Nta mukoresha nyawe ushobora kukwizeza viza cyangwa akazi, cyangwa kuguha akazi nta kiganiro.",
    "reason_fr": "Il promet trop (« {match} »). Aucun vrai employeur ne peut garantir un visa ou un emploi, ou embaucher sans entretien.",
    "reason_sw": "Linaahidi mno (“{match}”). Hakuna mwajiri halisi anayeweza kuhakikisha viza au kazi, au kuajiri bila usaili."
   },
@@ -147,7 +147,7 @@
     "\\bwithin\\s+(24|48|12)\\s*(hours|hrs|h)\\b",
     "\\b(last chance|hurry|don'?t miss|act now|apply immediately|immediate start)\\b"
    ],
-   "reason_rw": "Irashaka kukwihutisha (“{match}”). Abatekamutwe bakwihutisha kugira ngo utabona umwanya wo kugenzura.",
+   "reason_rw": "Rirashaka kukwihutisha (“{match}”). Abatekamutwe bakwihutisha kugira ngo utabona umwanya wo kugenzura.",
    "reason_fr": "Il essaie de vous presser (« {match} »). Les arnaqueurs vous pressent pour que vous n'ayez pas le temps de vérifier.",
    "reason_sw": "Linajaribu kukuharakisha (“{match}”). Matapeli hukuharakisha ili usipate muda wa kukagua."
   }
@@ -686,10 +686,10 @@
  },
  "messages_rw": {
   "chat_only": "Uburyo bwonyine bwo kubavugisha ni WhatsApp cyangwa Telegram. Abakoresha nyabo bagira urubuga rwemewe na email.",
-  "free_email_org": "Ikoresha email y'ubuntu ({email}) mu izina rya {org}. Ibigo binini bikoresha email yabyo bwite, si iy'ubuntu.",
-  "free_email": "Ikoresha email y'ubuntu ({email}). Ibigo nyabo akenshi bikoresha email yabyo bwite.",
-  "shortener": "Ikoresha link ngufi ({host}) ihisha urubuga nyarwo.",
-  "form": "Irasaba gusaba ukoresheje ifishi y'ubuntu yo kuri interineti ({host}). Ibigo binini bikoresha urubuga rwabyo rw'akazi.",
+  "free_email_org": "Rikoresha email y'ubuntu ({email}) mu izina rya {org}. Ibigo binini bikoresha email yabyo bwite, si iy'ubuntu.",
+  "free_email": "Rikoresha email y'ubuntu ({email}). Ibigo nyabo akenshi bikoresha email yabyo bwite.",
+  "shortener": "Rikoresha link ngufi ({host}) ihisha urubuga nyarwo.",
+  "form": "Rirasaba gusaba ukoresheje ifishi y'ubuntu yo kuri interineti ({host}). Ibigo binini bikoresha urubuga rwabyo rw'akazi.",
   "lookalike_name": "Izina “{word}” risa na “{name}”, ariko ryanditse ukundi. Abatekamutwe bigana amazina akomeye bahinduyeho gato.",
   "lookalike_domain": "Aderesi {host} isa na {name}, ariko yanditse ukundi. Si urubuga nyarwo.",
   "name_in_domain": "Aderesi {host} ikoresha izina {name}, ariko si urubuga tuzi rwa {name}. Abatekamutwe bigana amazina akomeye.",

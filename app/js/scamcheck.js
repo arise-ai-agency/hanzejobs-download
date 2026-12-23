@@ -516,6 +516,7 @@ var SCAMCHECK = (function () {
 
     function contact() {
       var mail = window.HJ_CONFIG && HJ_CONFIG.contactEmail;
+      if (mail && code() === "rw") return ' Ushobora no <a href="mailto:' + esc(mail) + '?subject=Scam%20ad%20report">kubimenyesha HanzeJobs</a>.';
       return mail ? ' You can also <a href="mailto:' + esc(mail) + '?subject=Scam%20ad%20report">tell HanzeJobs</a>.' : "";
     }
 
