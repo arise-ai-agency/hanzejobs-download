@@ -1223,10 +1223,10 @@
       "type_simple": "Internship",
       "country_code": "",
       "checked_on": "2026-11-26",
-      "pay_text": "Monthly stipend (amount not published) if not sponsored",
+      "pay_text": "Monthly stipend up to US$700 (paid in local currency) for interns not sponsored by a university or other body.",
       "pay_is_estimate": false,
-      "pay_source": "FAO vacancy 2601980",
-      "pay_short": "Stipend (amount not published)",
+      "pay_source": "FAO Internship Programme FAQ (official)",
+      "pay_short": "Up to US$700/month",
       "title_short": "FAO Africa Intern",
       "org_short": "FAO",
       "requirements": [
@@ -2392,10 +2392,10 @@
       "type_simple": "Training",
       "country_code": "DE",
       "checked_on": "2026-12-03",
-      "pay_text": "Training pay (amount not in the ad)",
-      "pay_is_estimate": false,
-      "pay_source": "Employer's listing on Make it in Germany",
-      "pay_short": "Training pay (not stated)",
+      "pay_text": "About EUR 1,110 (year 1), 1,230 (year 2), 1,350 (year 3) a month, gross. Estimate from the national average for hotel specialists.",
+      "pay_is_estimate": true,
+      "pay_source": "BIBB 2025 average agreed training pay in Germany (official). The employer did not publish the amount; the legal minimum in 2026 is EUR 724 in year 1.",
+      "pay_short": "~€1,110–1,350/mo (est.)",
       "title_short": "Hotel Apprentice",
       "org_short": "A-ROSA Heringsdorf",
       "needs": {
@@ -2444,10 +2444,10 @@
       "type_simple": "Training",
       "country_code": "DE",
       "checked_on": "2026-12-03",
-      "pay_text": "Training pay by the DEHOGA Saxony agreement (amount not in the ad)",
-      "pay_is_estimate": false,
-      "pay_source": "Employer's listing on Make it in Germany",
-      "pay_short": "Training pay (not stated)",
+      "pay_text": "About EUR 1,120 (year 1), 1,230 (year 2), 1,350 (year 3) a month, gross. Estimate from the national average for cooks.",
+      "pay_is_estimate": true,
+      "pay_source": "BIBB 2025 average agreed training pay in Germany (official). The employer did not publish the amount; the legal minimum in 2026 is EUR 724 in year 1.",
+      "pay_short": "~€1,120–1,350/mo (est.)",
       "title_short": "Cook Apprentice",
       "org_short": "Hotel Meerane",
       "needs": {
@@ -2946,10 +2946,10 @@
         "No fee (+25)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published (apprentices in Germany receive a training allowance)",
+      "pay_text": "About EUR 1,110 (year 1) to 1,350 (year 3) a month, gross. Estimate from the national average for hospitality trainees.",
       "education": "Mittlere Reife (intermediate secondary school certificate) or equivalent",
       "org_short": "Hotel Bergeshöhe",
-      "pay_short": "Not published",
+      "pay_short": "~€1,110–1,350/mo (est.)",
       "checked_on": "2026-12-08",
       "experience": "None required",
       "approved_on": "2026-12-08",
@@ -2962,14 +2962,15 @@
         "CV and school certificates",
         "German language skills needed for the visa and vocational school"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "BIBB 2025 average agreed training pay in Germany (official). The employer did not publish the amount; the legal minimum in 2026 is EUR 724 in year 1."
     },
     {
       "id": "HJ-1007",
       "org": "Accor (Mövenpick Hotel Apartments Downtown Dubai)",
       "url": "https://careers.accor.com/job/housekeeping-attendant-in-moevenpick-hotel-apartments-downtown-dubai-dubai-u-jid-120045",
       "why": "Real entry-level vacancy on Accor's own careers site with no experience or nationality rule; hotel recruits directly, so remind users never to pay any 'agent' for this job.",
-      "note": "Permanent full-time job (ref REF128635T) cleaning guest rooms and public areas. Benefits on the page: Accor staff discount card and training academies. Salary not published. Apply with the Apply button on the Accor page.",
+      "note": "Removed 2026-12-15 by the daily link checker: official page answered 404 (page not found). Permanent full-time job (ref REF128635T) cleaning guest rooms and public areas. Benefits on the page: Accor staff discount card and training academies. Salary not published. Apply with the Apply button on the Accor page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -2995,7 +2996,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3028,7 +3029,7 @@
       "org": "Accor / Ennismore (SLS Dubai Hotel & Residences)",
       "url": "https://careers.accor.com/job/assistant-waiter-ress-in-sls-dubai-hotel-and-residences-dubai-united-arab-e-jid-117861",
       "why": "Real vacancy on Accor's own careers site, open to S6 leavers with 1-2 years of customer service (e.g. Kigali hotel/restaurant work); no nationality rule shown, salary not published.",
-      "note": "Permanent full-time job (ref REF126531H) at a 5-star hotel in Downtown Dubai, helping the head waiter with table set-up and service. Salary not published. Apply with the Apply button on the Accor page.",
+      "note": "Removed 2026-12-10 by the daily link checker: official page answered null (page not found). Permanent full-time job (ref REF126531H) at a 5-star hotel in Downtown Dubai, helping the head waiter with table set-up and service. Salary not published. Apply with the Apply button on the Accor page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3054,7 +3055,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3087,7 +3088,7 @@
       "org": "Accor (Grand Mercure Dubai City)",
       "url": "https://careers.accor.com/job/waiter-waitress-in-grand-mercure-dubai-city-dubai-united-arab-emirate-jid-120028",
       "why": "Live entry-level vacancy on Accor's own careers site (posted 8 Dec 2026), S6 is enough and experience is only preferred; no nationality rule shown, salary not published.",
-      "note": "Permanent full-time waiter job (ref REF128617W): taking orders, serving food and drinks, handling payments. Salary not published. Apply with the Apply button on the Accor page.",
+      "note": "Removed 2026-12-15 by the daily link checker: official page answered 404 (page not found). Permanent full-time waiter job (ref REF128617W): taking orders, serving food and drinks, handling payments. Salary not published. Apply with the Apply button on the Accor page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3113,7 +3114,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3181,10 +3182,10 @@
         "Rolling deadline (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published",
+      "pay_text": "About BHD 200–250 a month basic (about US$530–660). Estimate: the employer did not publish the salary.",
       "education": "Not stated",
       "org_short": "Accor / Sofitel Bahrain",
-      "pay_short": "Not published",
+      "pay_short": "~BHD 200–250/mo (est.)",
       "checked_on": "2026-12-08",
       "experience": "Housekeeping or spa experience is an advantage, not required",
       "approved_on": "2026-12-08",
@@ -3198,14 +3199,15 @@
         "Flexible for shifts, weekends and public holidays",
         "Housekeeping/spa experience is a plus"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
     },
     {
       "id": "HJ-1011",
       "org": "Accor (Sofitel Dubai Downtown)",
       "url": "https://careers.accor.com/job/steward-in-sofitel-dubai-downtown-dubai-united-arab-emirates-jid-116861",
       "why": "Very low-barrier real job on Accor's own site (no school or experience rule shown); posting is a few weeks old, so confirm the Apply button still works.",
-      "note": "Kitchen steward job (ref REF123723S): cleaning and sanitising kitchen surfaces and equipment and keeping work areas safe. Salary not published. Apply with the Apply button on the Accor page.",
+      "note": "Removed 2026-12-11 by the daily link checker: official page answered null (page not found). Kitchen steward job (ref REF123723S): cleaning and sanitising kitchen surfaces and equipment and keeping work areas safe. Salary not published. Apply with the Apply button on the Accor page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3231,7 +3233,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3298,10 +3300,10 @@
         "Rolling deadline (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published",
+      "pay_text": "About AED 1,500–2,500 a month basic (about US$400–680). Estimate: the employer did not publish the salary. Hotels in the Gulf often add meals, housing or transport; ask at interview.",
       "education": "High school diploma or equivalent; childcare studies are a plus",
       "org_short": "Accor / 25hours Dubai",
-      "pay_short": "Not published",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
       "checked_on": "2026-12-08",
       "experience": "Experience with children preferred, not required",
       "approved_on": "2026-12-08",
@@ -3315,7 +3317,8 @@
         "Patient, energetic and safety-minded",
         "Willing to work nights, weekends and holidays"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
     },
     {
       "id": "HJ-1013",
@@ -3438,7 +3441,7 @@
       "org": "Accor (Rixos Bab Al Bahr)",
       "url": "https://careers.accor.com/global/en/job/housekeeping-attendant-in-rixos-bab-al-bahr-ras-al-khaimah-united-arab-emira-jid-119293",
       "why": "Single real vacancy on careers.accor.com (jid-119293) with vacation tickets and medical insurance listed; experience is only 'preferred'. Salary is not shown - admin may want to note that the employer arranges the visa only after an offer, never for a fee.",
-      "note": "Full-time job cleaning and preparing guest rooms at a luxury beach resort. The hotel provides duty meals, vacation tickets and medical insurance; salary is 'competitive' (amount not shown). Apply online on the Accor page.",
+      "note": "Removed 2026-12-16 by the daily link checker: official page answered 404 (page not found). Full-time job cleaning and preparing guest rooms at a luxury beach resort. The hotel provides duty meals, vacation tickets and medical insurance; salary is 'competitive' (amount not shown). Apply online on the Accor page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3464,7 +3467,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Ras Al Khaimah)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3532,10 +3535,10 @@
         "Rolling deadline (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published",
+      "pay_text": "About KWD 200–260 a month basic (about US$650–850). Estimate: the employer did not publish the salary.",
       "education": "High school diploma or equivalent preferred",
       "org_short": "Accor / Mövenpick",
-      "pay_short": "Not published",
+      "pay_short": "~KWD 200–260/mo (est.)",
       "checked_on": "2026-12-09",
       "experience": "Hotel laundry or housekeeping experience is an advantage (not required)",
       "approved_on": "2026-12-09",
@@ -3549,7 +3552,8 @@
         "Physically fit, can stand and carry laundry for long periods",
         "Can work shifts, weekends and public holidays"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
     },
     {
       "id": "HJ-1021",
@@ -3591,10 +3595,10 @@
         "No deadline / rolling (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published",
+      "pay_text": "About AED 1,500–2,500 a month basic (about US$400–680). Estimate: the employer did not publish the salary. Hotels in the Gulf often add meals, housing or transport; ask at interview.",
       "education": "High school diploma or equivalent",
       "org_short": "Accor",
-      "pay_short": "Not published",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
       "checked_on": "2026-12-09",
       "experience": "Prior stewarding experience preferred (not required)",
       "approved_on": "2026-12-09",
@@ -3608,7 +3612,8 @@
         "Attention to cleanliness and detail",
         "Able to follow instructions"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
     },
     {
       "id": "HJ-1022",
@@ -3650,10 +3655,10 @@
         "No deadline / rolling (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published",
+      "pay_text": "About AED 1,500–2,500 a month basic (about US$400–680). Estimate: the employer did not publish the salary. Hotels in the Gulf often add meals, housing or transport; ask at interview.",
       "education": "High school diploma or equivalent",
       "org_short": "Accor",
-      "pay_short": "Not published",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
       "checked_on": "2026-12-09",
       "experience": "Prior stewarding experience preferred (not required)",
       "approved_on": "2026-12-09",
@@ -3667,7 +3672,8 @@
         "Fluent English",
         "Positive team attitude"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
     },
     {
       "id": "HJ-1024",
@@ -3709,10 +3715,10 @@
         "No deadline / rolling (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published",
+      "pay_text": "About AED 1,500–2,500 a month basic (about US$400–680). Estimate: the employer did not publish the salary. Hotels in the Gulf often add meals, housing or transport; ask at interview.",
       "education": "High school diploma or equivalent",
       "org_short": "Marriott",
-      "pay_short": "Not published",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
       "checked_on": "2026-12-09",
       "experience": "Less than 1 year related work experience",
       "approved_on": "2026-12-09",
@@ -3726,7 +3732,8 @@
         "Able to stand and walk for long periods",
         "Professional appearance and communication"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
     },
     {
       "id": "HJ-1025",
@@ -3768,10 +3775,10 @@
         "No deadline / rolling (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published",
+      "pay_text": "About AED 1,500–2,500 a month basic (about US$400–680). Estimate: the employer did not publish the salary. Hotels in the Gulf often add meals, housing or transport; ask at interview.",
       "education": "Not stated on the page",
       "org_short": "Marriott",
-      "pay_short": "Not published",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
       "checked_on": "2026-12-09",
       "experience": "Not stated on the page",
       "approved_on": "2026-12-09",
@@ -3784,7 +3791,8 @@
         "Follow safety and quality standards",
         "Professional appearance and communication"
       ],
-      "pay_is_estimate": false
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
     },
     {
       "id": "HJ-1034",
@@ -3996,10 +4004,10 @@
         "No deadline / rolling (+10)"
       ],
       "deadline": "Rolling",
-      "pay_text": "Not published (Ausbildung trainees in Germany receive a monthly training allowance; amount not on page)",
+      "pay_text": "About EUR 1,030–1,240 a month in year 1, rising each year, gross. Estimate from the national average for electronics technicians.",
       "education": "Hauptschulabschluss (lower secondary certificate); good maths",
       "org_short": "Elektrotechnik Volz",
-      "pay_short": "Not published",
+      "pay_short": "~€1,030–1,240/mo (est.)",
       "checked_on": "2026-12-11",
       "experience": "None required; career changers also considered",
       "approved_on": "2026-12-11",
@@ -4012,7 +4020,303 @@
         "Good maths",
         "CV and school certificates"
       ],
+      "pay_is_estimate": true,
+      "pay_source": "BIBB 2025 average agreed training pay in Germany (official). The employer did not publish the amount; the legal minimum in 2026 is EUR 724 in year 1."
+    },
+    {
+      "id": "HJ-1032",
+      "org": "Accor (Fairmont Dubai)",
+      "url": "https://careers.accor.com/global/en/job/housekeeping-attendant-in-fairmont-dubai-dubai-united-arab-emirates-jid-116728",
+      "why": "Official Accor careers page posted 9 Dec 2026; no degree or experience is asked. Check: salary not published.",
+      "note": "Full-time housekeeping job at Fairmont Dubai (Sheikh Zayed Road). Benefits listed: training academies and career growth. Apply online on Accor careers.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Housekeeping Attendant",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "About AED 1,500–2,500 a month basic (about US$400–680). Estimate: the employer did not publish the salary. Hotels in the Gulf often add meals, housing or transport; ask at interview.",
+      "education": "Not stated",
+      "org_short": "Accor",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
+      "checked_on": "2026-12-16",
+      "experience": "Not stated",
+      "approved_on": "2026-12-16",
+      "title_short": "Housekeeping",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "Good guest service skills",
+        "English (spoken and written); a second language is a plus",
+        "Attention to detail",
+        "Flexible working hours",
+        "Strong team player"
+      ],
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
+    },
+    {
+      "id": "HJ-1031",
+      "org": "Accor (Swissotel Al Murooj Dubai)",
+      "url": "https://careers.accor.com/global/en/job/waiter-in-swissotel-al-murooj-dubai-dubai-united-arab-emirat-jid-108213",
+      "why": "Official Accor careers page posted 9 Dec 2026; good for graduates with about 1 year of restaurant work. Check: salary and visa terms not on the page.",
+      "note": "Full-time waiter job at a hotel opposite Dubai Mall in downtown Dubai. Apply online on Accor careers.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 1
+      },
+      "score": 85,
+      "title": "Waiter",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dubai)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "About AED 1,500–2,500 a month basic, plus service charge (about US$400–680). Estimate: the employer did not publish the salary. Ask about meals and housing at interview.",
+      "education": "College graduate",
+      "org_short": "Accor",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
+      "checked_on": "2026-12-16",
+      "experience": "Minimum 1 year as a waiter or in food and beverage service",
+      "approved_on": "2026-12-16",
+      "title_short": "Waiter",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "College graduate",
+        "At least 1 year as waiter or similar",
+        "Can use computers and POS systems",
+        "Strong English (spoken and written)",
+        "Good personal hygiene and appearance"
+      ],
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
+    },
+    {
+      "id": "HJ-1030",
+      "org": "Accor (Fairmont Fujairah Beach Resort)",
+      "url": "https://careers.accor.com/global/en/job/pool-and-beach-attendant-in-fairmont-fujairah-beach-resort-dibba-al-fujairah-u-jid-116075",
+      "why": "Official Accor careers page posted 9 Dec 2026; only asks for a high school diploma, so S6 leavers can apply. Check: page does not publish salary or say if visa/flight are paid.",
+      "note": "Full-time job at a luxury beach resort: set up pool area, serve drinks, help guests and keep the area safe and clean. Apply online on Accor careers.",
+      "paid": true,
+      "type": "Job (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "bachelor_older",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Pool and Beach Attendant",
+      "region": "Gulf",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "UAE (Dibba Al-Fujairah)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Rolling deadline (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "About AED 1,500–2,500 a month basic (about US$400–680). Estimate: the employer did not publish the salary. Hotels in the Gulf often add meals, housing or transport; ask at interview.",
+      "education": "High school diploma or equivalent",
+      "org_short": "Accor",
+      "pay_short": "~AED 1,500–2,500/mo (est.)",
+      "checked_on": "2026-12-16",
+      "experience": "Hotel experience preferred, not required",
+      "approved_on": "2026-12-16",
+      "title_short": "Pool Attendant",
+      "type_simple": "Job",
+      "country_code": "AE",
+      "requirements": [
+        "High school diploma or equivalent",
+        "Hospitality experience preferred",
+        "Good team worker",
+        "Can work evenings, weekends and holidays",
+        "Friendly customer service"
+      ],
+      "pay_is_estimate": true,
+      "pay_source": "Typical entry-level hotel pay in the Gulf (GulfTalent and Naukrigulf salary data, 2026). The employer did not publish the salary."
+    },
+    {
+      "id": "HJ-1018",
+      "org": "International Organization for Migration (IOM)",
+      "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24312",
+      "why": "IOM's official recruitment portal (same Oracle site as other IOM jobs in the app), job 24312, with no local-only rule on the page; good for young Rwandan designers/communicators. Check visa needs for Türkiye; the stipend is small.",
+      "note": "Supports communications for an IOM programme in Istanbul: social media, videos, graphics, web stories. IOM gives a small monthly stipend (if not funded by a university) and accident cover; interns need their own health insurance.",
+      "paid": true,
+      "type": "Internship (paid)",
+      "needs": {
+        "extra": [
+          "CV in English",
+          "Portfolio of design/video work",
+          "Own medical insurance",
+          "Valid passport"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 75,
+      "title": "Communications Intern",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Türkiye (Istanbul)",
+      "reasons": [
+        "Official IOM careers portal (Oracle Cloud site used by IOM) (+30)",
+        "No fee (+25)",
+        "Deadline 14+ days (+10)",
+        "Small monthly stipend (+10 partial)"
+      ],
+      "deadline": "2026-12-29",
+      "pay_text": "Small monthly stipend, depending on experience and location (amount not published)",
+      "education": "Final-year bachelor's student, graduate student, or graduate within 1 year (communications, digital media, design, social sciences)",
+      "org_short": "IOM",
+      "pay_short": "Small stipend",
+      "checked_on": "2026-12-16",
+      "experience": "Less than 2 years; experience with Adobe tools, video editing and social media",
+      "approved_on": "2026-12-16",
+      "title_short": "Communications Intern",
+      "type_simple": "Internship",
+      "country_code": "TR",
+      "requirements": [
+        "Age 20 to 36, less than 2 years of work experience",
+        "Final-year bachelor's, master's student, or graduated within the last year",
+        "Fluent English (Farsi, Arabic or Turkish is a plus)",
+        "Skills in Photoshop, Illustrator, Premiere Pro or similar, and video editing",
+        "Social media content skills"
+      ],
       "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1017",
+      "org": "Food and Agriculture Organization of the United Nations (FAO)",
+      "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2601979",
+      "why": "Official FAO call (job 2601979, different from the FAO Africa RAF call already in the app); paid stipend and LDCs/LLDCs like Rwanda are encouraged. Closure shown as 01 Jan 2027 00:59 Rome time, so use 31 Dec as the deadline; check the age limit 21-30.",
+      "note": "Internships of 3 to 11 months at FAO headquarters in Rome. FAO pays a monthly stipend if you are not sponsored by a university or other body. Apply with an online profile, motivation letter and proof of studies.",
+      "paid": true,
+      "type": "Internship (paid)",
+      "needs": {
+        "extra": [
+          "Motivation letter",
+          "Proof of studies or degree",
+          "Valid passport"
+        ],
+        "education_ok": [
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Call for Expression of Interest - Internship Programme for FAO headquarters (HQ)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Italy (Rome)",
+      "reasons": [
+        "Official FAO careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Deadline 14+ days (+10)"
+      ],
+      "deadline": "2026-12-31",
+      "pay_text": "Monthly stipend up to US$700 (paid in local currency) for interns not sponsored by a university or other body.",
+      "education": "Enrolled in an undergraduate or graduate degree, or recent graduate, in a field related to FAO's work (university must be in the WHED list)",
+      "org_short": "FAO",
+      "pay_short": "Up to US$700/month",
+      "checked_on": "2026-12-16",
+      "experience": "Not required",
+      "approved_on": "2026-12-16",
+      "title_short": "FAO HQ Internship",
+      "type_simple": "Internship",
+      "country_code": "IT",
+      "requirements": [
+        "Age 21 to 30",
+        "University student or recent graduate in a field related to FAO (agriculture, food, economics, etc.)",
+        "Working knowledge of English, French or another FAO language",
+        "National of an FAO member country (Rwanda is a member)",
+        "Motivation letter and proof of studies"
+      ],
+      "pay_is_estimate": false,
+      "pay_source": "FAO Internship Programme FAQ (official)"
     }
   ],
   "safety_note": "Safety = US State Department travel advisory level (written for US citizens, not foreign nationals). Gulf states were Level 3 'Reconsider travel' in 2026 due to the Iran conflict.",

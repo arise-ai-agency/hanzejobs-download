@@ -139,6 +139,7 @@
 "How old are you?": "Ufite imyaka ingahe?",
 "Some programmes have an age limit.": "Gahunda zimwe zigira imyaka ntarengwa.",
 "Your answers are saved in your HanzeJobs account. Only you can see them.": "Ibisubizo byawe bibitswe muri konti yawe ya HanzeJobs. Ni wowe wenyine ubibona.",
+"🔒 Your answers are saved in your HanzeJobs account. Only you can see them.": "🔒 Ibisubizo byawe bibitswe muri konti yawe ya HanzeJobs. Ni wowe wenyine ubibona.",
 "Delete my data": "Siba amakuru yanjye",
 "That didn’t work. Check your connection and try again.": "Ntibyakunze. Reba interineti yawe wongere ugerageze.",
 "Secondary school (S6) finished": "Narangije amashuri yisumbuye (S6)",
@@ -268,6 +269,7 @@
 "Hotel Apprentice": "Uwigira umwuga ku murimo (hoteli)",
 "Restaurant Apprentice": "Uwigira umwuga ku murimo (resitora)",
 "Nursing Apprentice": "Uwigira umwuga ku murimo (ubuforomo)",
+"Electrician Apprentice": "Uwigira umwuga ku murimo (amashanyarazi)",
 "Au pair": "Au pair (urera abana)",
 "Partnerships Intern": "Stagiaire w'ubufatanye",
 "Comms & Design Intern": "Stagiaire mu itumanaho no guhanga ibishushanyo",
@@ -324,6 +326,22 @@
 "Interested": "Karanshishikaje"
 },
 "patterns": [
+[
+"^At least (?<n>\\d+) years of work experience$",
+"Nibura imyaka {n} y'uburambe mu kazi"
+],
+[
+"^You speak (?<a>English|French|Kiswahili|German) and (?<b>English|French|Kiswahili|German)$",
+"Uvuga {a} n'{b}"
+],
+[
+"^You speak (?<a>English|French|Kiswahili|German) or (?<b>English|French|Kiswahili|German)$",
+"Uvuga {a} cyangwa {b}"
+],
+[
+"^No fee\\b.*\\(\\+25\\)$",
+"Nta mafaranga asabwa (+25)"
+],
 [
 "^Added (?<d>.+) · Deadline Open all year$",
 "Kongewemo ku wa {d} · Itariki ntarengwa: Kazatangwa umwaka wose"
