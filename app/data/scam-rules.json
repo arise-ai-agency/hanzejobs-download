@@ -694,11 +694,11 @@
   "lookalike_domain": "Aderesi {host} isa na {name}, ariko yanditse ukundi. Si urubuga nyarwo.",
   "name_in_domain": "Aderesi {host} ikoresha izina {name}, ariko si urubuga tuzi rwa {name}. Abatekamutwe bigana amazina akomeye.",
   "org_link_mismatch": "Itangazo rivuga {org}, ariko link ijya kuri {host}, si ku rubuga rwemewe rwa {org}.",
-  "http": "Link {host} ntirinzwe (itangirwa na http, si https).",
+  "http": "Link {host} ntirinzwe (itangirira kuri http, si https).",
   "ip": "Link ikoresha imibare ({host}) aho gukoresha izina ry'urubuga.",
   "userinfo": "Link ihisha aderesi yayo nyayo. Mu by'ukuri ijya kuri {host}.",
   "punycode": "Aderesi {host} ikoresha inyuguti zidasanzwe zishobora kwigana izina nyaryo.",
-  "risky_tld": "Aderesi {host} irangirwa na .{tld}. Imbuga nyinshi z'abatekamutwe zikoresha iri herezo.",
+  "risky_tld": "Aderesi {host} irangirira kuri .{tld}. Imbuga nyinshi z'abatekamutwe zikoresha iyi mpera.",
   "good_official": "Iyi link ijya ku rubuga nyarwo rwa {name} ({host}).",
   "good_email": "Email {email} ikoresha aderesi nyayo ya {name}.",
   "good_board": "Iyi link ijya kuri {host}, urubuga rusanzwe rw'amatangazo y'akazi. Reba ako kazi ku rubuga rw'umukoresha ubwe."

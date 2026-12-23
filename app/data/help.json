@@ -31,7 +31,7 @@
     "\"Enrolled in\" bivuga ko ukiri kwiga ubu. \"Graduated within the last year\" bibarwa uhereye ku itariki iri ku mpamyabumenyi yawe.",
     "\"Years of experience\" ni imyaka wakoze nyuma yo kwiga. Bamwe babara na stage (internship) n'ubukorerabushake. Soma itangazo ry'akazi urebe.",
     "\"Fluent\" bivuga ko ushobora gukoresha urwo rurimi umunsi wose ku kazi. \"Working knowledge\" bivuga ko ushobora gusoma no kwandika email muri urwo rurimi.",
-    "Niba wujuje byinshi mu byo bavuga ko ari ngombwa (\"required\"), akenshi biba bikwiye gusaba. Niba hari icya ngombwa udafite, ubusabe bwawe bushobora kwangwa."
+    "Niba wujuje byinshi mu byo bavuga ko ari ngombwa (\"required\"), akenshi biba bikwiye ko usaba. Niba hari icya ngombwa udafite, ubusabe bwawe bushobora kwangwa."
    ],
    "label_fr": "Je ne comprends pas une exigence",
    "title_fr": "Comprendre ce que demande l'emploi",
@@ -132,7 +132,7 @@
    "title_rw": "Uko wanyura ku rubuga rwo gusaba akazi",
    "points_rw": [
     "Abakoresha benshi bagusaba kubanza gufungura konti. Andika email n'ijambobanga wakoresheje, uzabikenera nanone.",
-    "Nyuma yo kwiyandikisha, reba email ikwemeza. Reba no muri Spam na Promotions.",
+    "Nyuma yo kwiyandikisha, reba email yemeza konti yawe. Reba no muri Spam na Promotions.",
     "Mudasobwa (laptop) akenshi yoroshye kuruta telefoni ku mafishi maremare.",
     "Imbuga nyinshi zibika ifishi yawe uko ugenda wuzuza. Shaka akabuto \"Save\" cyangwa \"Save draft\" kugira ngo udatakaza ibyo wanditse.",
     "Ohereza CV yawe ari PDF. Yihe izina risobanutse, nka Izina-Irindi-CV.pdf.",
@@ -179,7 +179,7 @@
    "title_rw": "Icyo wandika muri CV n'ibaruwa",
    "points_rw": [
     "CV yawe ibe impapuro 1 cyangwa 2: aho ubarizwa, amashuri, uburambe (na stage, ubukorerabushake, imishinga y'ishuri), ubumenyi n'indimi.",
-    "Kuri buri burambe, andika icyo wakoze n'icyo byahinduye. Koresha imirongo migufi itangirwa n'inshinga: \"Organised\", \"Trained\", \"Served\".",
+    "Kuri buri burambe, andika icyo wakoze n'icyo byahinduye. Koresha imirongo migufi itangizwa n'inshinga: \"Organised\", \"Trained\", \"Served\".",
     "Ibaruwa isaba akazi (motivation letter) igira ibice 3: impamvu ushaka aka kazi n'uyu mukoresha, icyo wazana (ingero 2 cyangwa 3 z'ukuri), no gushimira mu magambo make.",
     "Koresha amagambo ari mu itangazo. Niba basaba gukorana n'abandi (teamwork), tanga urugero rumwe rw'ukuri.",
     "Andika ukuri gusa. Abakoresha barabigenzura, kandi ikinyoma gishobora gutuma ubusabe bwawe bwangwa.",

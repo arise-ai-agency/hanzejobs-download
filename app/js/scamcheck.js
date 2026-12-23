@@ -450,12 +450,12 @@ var SCAMCHECK = (function () {
           "Ntiwohereze pasiporo, indangamuntu cyangwa amakuru ya banki ku muntu utagenzuye.",
           "Shaka ako kazi ku rubuga rw'umukoresha ubwe. Niba katariho, birashoboka ko atari ak'ukuri.",
           "Baza umuntu wizera (umuryango, umwarimu, inshuti ikorera mu mahanga) mbere yo gusubiza.",
-          "<strong>Tanga raporo y'iri tangazo:</strong> koresha &ldquo;Report&rdquo; kuri WhatsApp, Facebook cyangwa urubuga warubonyeho. " +
+          "<strong>Tanga raporo y'iri tangazo:</strong> koresha &ldquo;Report&rdquo; kuri WhatsApp, Facebook cyangwa urubuga waribonyeho. " +
             "Niba wahombye amafaranga cyangwa hari ugushyiraho igitutu, hamagara Urwego rw'Igihugu rw'Ubugenzacyaha (RIB) kuri 166 (ku buntu)."],
         see: "Reba akazi kagenzuwe kuri HanzeJobs",
-        note: "Iri suzuma rikoresha amategeko yoroheje. Ntirishobora gufata ubwambuzi bwose, kandi umuburo ntusobanura buri gihe ko itangazo ari irihimbano.",
+        note: "Iri suzuma rikoresha amabwiriza yoroheje. Ntirishobora gufata ubwambuzi bwose, kandi umuburo ntusobanura buri gihe ko itangazo ari irihimbano.",
         empty: "Banza ushyiremo itangazo, ubutumwa cyangwa link.", run: "Genzura", running: "Biragenzurwa...",
-        fail: "Isuzuma ntiryashoboye gufunguka. Reba interineti yawe hanyuma usubize urupapuro." }
+        fail: "Isuzuma ntiryashoboye gufunguka. Reba interineti yawe hanyuma wongere ufungure urupapuro." }
     };
     T.fr = { found: "Ce que nous avons trouvé", danger: "Danger : ", warn: "Attention : ", good: "Bon à savoir",
         tip: "Astuce : collez l'annonce ou le message en entier pour une meilleure vérification.", todo: "Que faire maintenant",
