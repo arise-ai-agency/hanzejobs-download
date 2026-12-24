@@ -123,7 +123,7 @@
         (withCondition && txt(job.note) ? '<dl class="kv"><div><dt>Conditions</dt><dd>' + esc(job.note) + "</dd></div></dl>" : "");
     }
     return '<dl class="kv">' +
-      "<div><dt>Education</dt><dd>" + esc(txt(job.education) || "Not stated") + "</dd></div>" +
+      "<div><dt>Education needed</dt><dd>" + esc(txt(job.education) || "Not stated") + "</dd></div>" +
       "<div><dt>Experience</dt><dd>" + esc(txt(job.experience) || "Not stated") + "</dd></div>" +
       (withCondition && txt(job.note) ? "<div><dt>Conditions</dt><dd>" + esc(job.note) + "</dd></div>" : "") +
       "</dl>";

@@ -220,7 +220,7 @@
     {
      "text": "Open the Scam check",
      "href": "index.html#check",
-     "text_rw": "Fungura Scam check",
+     "text_rw": "Fungura \"Genzura itangazo\"",
      "text_fr": "Ouvrir Vérifier une annonce",
      "text_sw": "Fungua Kagua tangazo"
     },
@@ -235,10 +235,10 @@
    "label_rw": "Sinzi niba ari ukuri",
    "title_rw": "Ese aka kazi ni ak'ukuri?",
    "points_rw": [
-    "Buri kazi kari kuri HanzeJobs kagenzuwe ku rubuga rwemewe rw'umukoresha. Itariki kagenzuweho iri ku rupapuro rw'akazi, ahanditse \"Is it safe?\".",
-    "Akabuto Apply kafungura {host}. Saba aho honyine, si kuri nimero ya WhatsApp cyangwa email y'ubuntu.",
+    "Buri kazi kari kuri HanzeJobs kagenzuwe ku rubuga rwemewe rw'umukoresha. Itariki kagenzuweho iri ku rupapuro rw'akazi, ahanditse \"Ese ni byizewe?\".",
+    "Akabuto \"Saba ku rubuga rwemewe\" kafungura {host}. Saba aho honyine, si kuri nimero ya WhatsApp cyangwa email y'ubuntu.",
     "Gusaba akazi ni ubuntu. Nihagira ugusaba amafaranga ya viza, ay'isuzuma ry'ubuzima cyangwa \"processing\", hagarara. Ni ubutekamutwe.",
-    "Hari uwakoherereje ubutumwa cyangwa itangazo kuri aka kazi? Bishyire muri Scam check."
+    "Hari uwakoherereje ubutumwa cyangwa itangazo kuri aka kazi? Bishyire muri \"Genzura itangazo\"."
    ],
    "label_fr": "Je ne suis pas sûr que ce soit réel",
    "title_fr": "Cet emploi est-il réel ?",
