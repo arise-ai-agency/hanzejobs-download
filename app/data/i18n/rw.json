@@ -40,7 +40,7 @@
 "Allowance if needed": "Amafaranga y'imibereho iyo akenewe",
 "Living allowance": "Amafaranga y'imibereho",
 "Not published": "Ntibyatangajwe",
-"Open all year": "Bifunguye umwaka wose",
+"Open all year": "Gafunguye umwaka wose",
 "Deadline not stated": "Itariki ntarengwa ntiyavuzwe",
 "Deadline in each vacancy": "Itariki ntarengwa iri kuri buri tangazo",
 "No open vacancy now": "Nta mwanya ufunguye ubu",
@@ -74,7 +74,7 @@
 "No fee +25": "Nta mafaranga asabwa +25",
 "Website/email domain match +20": "Urubuga/email bihuye n'umukoresha +20",
 "Visa/sponsorship route stated +15": "Uburyo bwa viza bwavuzwe +15",
-"Deadline 14+ days away or open all year +10 (separate deadline for each vacancy +5)": "Itariki ntarengwa isobanutse (hasigaye nibura iminsi 14) cyangwa bifunguye umwaka wose +10 (iyo itariki iri kuri buri tangazo +5)",
+"Deadline 14+ days away or open all year +10 (separate deadline for each vacancy +5)": "Itariki ntarengwa isobanutse (hasigaye nibura iminsi 14) cyangwa gafunguye umwaka wose +10 (iyo itariki iri kuri buri tangazo +5)",
 "Strong: official source and clear details.": "Byizewe cyane: amakuru yemewe kandi asobanutse.",
 "Good, but something is missing. Read the details.": "Ni byiza, ariko hari ikibura. Soma ibisobanuro.",
 "Weak. Be extra careful.": "Biri hasi. Witonde cyane.",
@@ -355,11 +355,11 @@
 "patterns": [
 [
 "^Added (?<d>\\d{1,2} [A-Z][a-z]{2} \\d{4}) · Deadline Open all year$",
-"Kongewemo ku wa {d} · Bifunguye umwaka wose"
+"Kongewemo ku wa {d} · Gafunguye umwaka wose"
 ],
 [
 "^Deadline Open all year$",
-"Bifunguye umwaka wose"
+"Gafunguye umwaka wose"
 ],
 [
 "^Added (?<d>\\d{1,2} [A-Z][a-z]{2} \\d{4}) · Deadline not stated$",
@@ -387,7 +387,7 @@
 ],
 [
 "^(?:Rolling|No deadline / rolling|No deadline (?:- rolling|stated / open) until filled|Rolling deadline|Rolling, no fixed deadline) \\((?<p>\\+\\d+|0)\\)$",
-"Bifunguye umwaka wose ({p})"
+"Gafunguye umwaka wose ({p})"
 ],
 [
 "^(?:Deadline per (?:vacancy|assignment)|Per vacancy|Deadline varies by event) \\((?<p>\\+\\d+|0)\\)$",
