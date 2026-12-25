@@ -271,16 +271,16 @@
 "Nursing Apprentice": "Uwigira umwuga ku murimo (ubuforomo)",
 "Electrician Apprentice": "Uwigira umwuga ku murimo (amashanyarazi)",
 "Au pair": "Au pair (urera abana)",
-"Partnerships Intern": "Stagiaire w'ubufatanye",
-"Comms & Design Intern": "Stagiaire mu itumanaho no guhanga ibishushanyo",
-"Training Intern": "Stagiaire w'amahugurwa",
-"Programme Intern": "Stagiaire wa gahunda",
-"Reintegration Intern": "Stagiaire mu gusubiza abantu mu buzima busanzwe",
-"Legal Intern": "Stagiaire mu mategeko",
-"Trade Intern": "Stagiaire mu bucuruzi",
-"Policy Intern": "Stagiaire mu bya politiki n'ingamba",
-"UX Design Intern": "Stagiaire wa UX design",
-"Human Rights Intern": "Stagiaire w'uburenganzira bwa muntu",
+"Partnerships Intern": "Stage mu bufatanye",
+"Comms & Design Intern": "Stage mu itumanaho no guhanga ibishushanyo",
+"Training Intern": "Stage mu mahugurwa",
+"Programme Intern": "Stage muri gahunda",
+"Reintegration Intern": "Stage mu gusubiza abantu mu buzima busanzwe",
+"Legal Intern": "Stage mu mategeko",
+"Trade Intern": "Stage mu bucuruzi",
+"Policy Intern": "Stage mu bya politiki n'ingamba",
+"UX Design Intern": "Stage muri UX design",
+"Human Rights Intern": "Stage mu burenganzira bwa muntu",
 "Cruise ship jobs": "Akazi ku mato y'ubukerarugendo",
 "Hotel jobs": "Akazi mu mahoteri",
 "Gulf job board": "Urubuga rw'akazi rwo mu Kigobe",
@@ -289,7 +289,7 @@
 "German employer": "Umukoresha wo mu Budage",
 "German host family": "Umuryango wo mu Budage ukwakira",
 "Multiple": "Ahantu henshi",
-"Various African countries": "Ibihugu bitandukanye bya Afurika",
+"Various African countries": "Ibihugu bitandukanye byo muri Afurika",
 "Gulf countries": "Ibihugu byo mu Kigobe",
 "Travel warning": "Umuburo ku rugendo",
 "Serious risks. Think carefully before you go.": "Hari ibyago bikomeye. Tekereza neza mbere yo kujyayo.",
@@ -344,12 +344,13 @@
 "Laundry Valet": "Ushinzwe kumesa imyenda",
 "Pool Attendant": "Ushinzwe pisine",
 "Barista": "Barista (utegura ikawa)",
-"Communications Intern": "Stagiaire mu itumanaho",
-"HR Intern": "Stagiaire mu micungire y'abakozi",
-"AI Intern": "Stagiaire mu bwenge buhangano (AI)",
+"Communications Intern": "Stage mu itumanaho",
+"HR Intern": "Stage mu micungire y'abakozi",
+"AI Intern": "Stage mu bwenge buhangano (AI)",
 "FAO HQ Internship": "Stage ku cyicaro cya FAO",
 "Free to apply (+25)": "Gusaba ni ubuntu (+25)",
-"Small monthly stipend; amount not published": "Amafaranga make yo kwifashisha buri kwezi (umubare ntiwatangajwe)"
+"Small monthly stipend; amount not published": "Amafaranga make yo kwifashisha buri kwezi (umubare ntiwatangajwe)",
+"FAO Africa Intern": "Stage ya FAO muri Afurika"
 },
 "patterns": [
 [
@@ -590,7 +591,7 @@
 ],
 [
 "^(?<x>.+) Intern$",
-"Stagiaire muri {x}"
+"Stage muri {x}"
 ],
 [
 "^~(?<p>.+) \\(year 1\\)$",
