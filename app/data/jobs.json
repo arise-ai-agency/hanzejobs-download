@@ -120,8 +120,8 @@
         "Visa not sponsored (0)",
         "Clear deadline (+10)"
       ],
-      "status": "pass",
-      "note": "Unpaid: UNESCO states it does not pay interns. Travel and living costs are the intern's own. Talent pool, not one fixed position.",
+      "status": "removed",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). Unpaid: UNESCO states it does not pay interns. Travel and living costs are the intern's own. Talent pool, not one fixed position.",
       "safety": "France: Level 2 (Exercise increased caution)",
       "region": "Europe",
       "type_simple": "Internship",
@@ -167,8 +167,8 @@
         "Visa not stated (0)",
         "Clear deadline (+10)"
       ],
-      "status": "pass",
-      "note": "Roster: selected candidates are contacted when a place opens. Interns without outside funding can get a monthly stipend. Needs English or French plus the office's language.",
+      "status": "removed",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). Roster: selected candidates are contacted when a place opens. Interns without outside funding can get a monthly stipend. Needs English or French plus the office's language.",
       "safety": "Varies by office: check the country",
       "region": "Worldwide",
       "type_simple": "Internship",
@@ -339,8 +339,8 @@
         "Official vocational training visa route, Section 16a (+15)",
         "No deadline shown (0)"
       ],
-      "status": "pass_with_condition",
-      "note": "Ad is in German; German (usually B1+) is needed. Starts 2027.",
+      "status": "removed",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Ad is in German; German (usually B1+) is needed. Starts 2027.",
       "safety": "Germany: Level 2 (Exercise increased caution)",
       "region": "Europe",
       "type_simple": "Training",
@@ -931,8 +931,8 @@
         "AU helps with entry and residence visas (+15)",
         "Clear deadline (+10)"
       ],
-      "status": "pass",
-      "note": "Unpaid: travel, housing, living costs and medical insurance are the intern's own. AU citizens only, max age 32. 3 months, renewable once. AU CV template is mandatory.",
+      "status": "removed",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). Unpaid: travel, housing, living costs and medical insurance are the intern's own. AU citizens only, max age 32. 3 months, renewable once. AU CV template is mandatory.",
       "safety": "Ethiopia: Level 3 (Reconsider travel)",
       "region": "Africa",
       "type_simple": "Internship",
@@ -2385,8 +2385,8 @@
         "Official vocational training visa route, Section 16a (+15)",
         "No deadline shown (0)"
       ],
-      "status": "pass_with_condition",
-      "note": "Ref 10000-1208304327-S. 3-year paid hotel training starting 2027 at a seaside resort. Affordable staff flat offered. Ad is in German; German (usually B1) is needed for the vocational school.",
+      "status": "removed",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Ref 10000-1208304327-S. 3-year paid hotel training starting 2027 at a seaside resort. Affordable staff flat offered. Ad is in German; German (usually B1) is needed for the vocational school.",
       "safety": "Germany: Level 2 (Exercise increased caution)",
       "region": "Europe",
       "type_simple": "Training",
@@ -2437,8 +2437,8 @@
         "Official vocational training visa route, Section 16a (+15)",
         "No deadline shown (0)"
       ],
-      "status": "pass_with_condition",
-      "note": "Ref 10000-1206542882-S. 3-year paid cook training starting 2027 at a 4-star hotel. Health certificate needed. Ad is in German; German (usually B1) is needed for the vocational school. Apply by email or post (details on the listing).",
+      "status": "removed",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Ref 10000-1206542882-S. 3-year paid cook training starting 2027 at a 4-star hotel. Health certificate needed. Ad is in German; German (usually B1) is needed for the vocational school. Apply by email or post (details on the listing).",
       "safety": "Germany: Level 2 (Exercise increased caution)",
       "region": "Europe",
       "type_simple": "Training",
@@ -2489,8 +2489,8 @@
         "Visa not sponsored (0)",
         "Clear deadline (+10)"
       ],
-      "status": "pass",
-      "note": "Job opening 280477. 3 to 6 months in Geneva, any time up to June 2027. Unpaid. Open to all nationalities. Fluent English or French needed.",
+      "status": "removed",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). Job opening 280477. 3 to 6 months in Geneva, any time up to June 2027. Unpaid. Open to all nationalities. Fluent English or French needed.",
       "safety": "Switzerland: not checked",
       "region": "Europe",
       "type_simple": "Internship",
@@ -2688,7 +2688,7 @@
       "org": "United Nations Office for Disaster Risk Reduction (UNDRR), UN Secretariat",
       "url": "https://careers.un.org/jobSearchDescription/289481?language=en",
       "why": "Live UN Secretariat posting (API shows open, closes 1 Jan 2027 NY time); English is enough and no experience needed, but it is unpaid and the intern pays for Cairo living costs.",
-      "note": "6-month internship, 1 Feb to 31 July 2027, at the UNDRR Regional Office for Arab States in Cairo. UN interns are not paid; travel, visa and living costs are the intern's own. Apply on careers.un.org (job opening 289481).",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). 6-month internship, 1 Feb to 31 July 2027, at the UNDRR Regional Office for Arab States in Cairo. UN interns are not paid; travel, visa and living costs are the intern's own. Apply on careers.un.org (job opening 289481).",
       "paid": false,
       "type": "Internship (unpaid)",
       "needs": {
@@ -2712,7 +2712,7 @@
       "region": "Africa",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Egypt (Cairo)",
       "reasons": [
         "Official UN careers site (+30)",
@@ -2745,7 +2745,7 @@
       "org": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
       "url": "https://careers.un.org/jobSearchDescription/288117?language=en",
       "why": "Live OCHA posting; remote option makes it realistic from Kigali without a visa, but it is unpaid and asks for InDesign and training-support experience.",
-      "note": "Internship 1 Feb to 31 July 2027 supporting OCHA's UN-CMCoord training programme. Can be based in Istanbul, Geneva or Brussels, full- or part-time, in person, remote or hybrid. Unpaid.",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). Internship 1 Feb to 31 July 2027 supporting OCHA's UN-CMCoord training programme. Can be based in Istanbul, Geneva or Brussels, full- or part-time, in person, remote or hybrid. Unpaid.",
       "paid": false,
       "type": "Internship (unpaid)",
       "needs": {
@@ -2769,7 +2769,7 @@
       "region": "Europe",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Türkiye (Istanbul) / remote possible",
       "reasons": [
         "Official UN careers site (+30)",
@@ -2915,7 +2915,7 @@
       "org": "Hotel-Restaurant Bergeshöhe (Mettingen, North Rhine-Westphalia)",
       "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208218493-S",
       "why": "Government-run portal listing from a small family hotel that explicitly addresses applicants living abroad and may offer housing; page shows no German level but the training visa normally needs about B1 German, and the curl check hits a bot-protection page (200), so open it in a browser to confirm it is still online.",
-      "note": "3-year paid apprenticeship (Ausbildung) starting 1 August 2027; vocational school in Münster or Osnabrück; accommodation may be provided. The page tells applicants abroad to use the free ZAV service; apply by email to the hotel with CV and certificates.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). 3-year paid apprenticeship (Ausbildung) starting 1 August 2027; vocational school in Münster or Osnabrück; accommodation may be provided. The page tells applicants abroad to use the free ZAV service; apply by email to the hotel with CV and certificates.",
       "paid": true,
       "type": "Training (paid)",
       "needs": {
@@ -2939,7 +2939,7 @@
       "region": "Europe",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Germany (Mettingen)",
       "reasons": [
         "Official German government job portal (Make it in Germany / Federal Employment Agency) (+30)",
@@ -3147,7 +3147,7 @@
       "org": "Accor (Sofitel Bahrain Zallaq Thalassa Sea & Spa)",
       "url": "https://careers.accor.com/job/spa-attendant-housekeeping-role-in-sofitel-bahrain-zallaq-thalassa-sea-and-spa-manama-jid-119804",
       "why": "Real entry-level vacancy on Accor's own careers site with no experience or nationality requirement; adds Bahrain to the Gulf mix; salary not published.",
-      "note": "Full-time job (ref REF128399P) keeping the spa, treatment and changing rooms clean and stocked at a 5-star beach resort. Salary not published. Apply with the Apply button on the Accor page.",
+      "note": "Removed 2026-12-21 by the daily link checker: official page answered 404 (page not found). Full-time job (ref REF128399P) keeping the spa, treatment and changing rooms clean and stocked at a 5-star beach resort. Salary not published. Apply with the Apply button on the Accor page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3173,7 +3173,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Bahrain (Zallaq, near Manama)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3265,7 +3265,7 @@
       "org": "Accor / Ennismore (25hours Hotel Dubai One Central)",
       "url": "https://careers.accor.com/job/kids-club-attendant-in-25hours-hotel-dubai-one-central-dubai-united-arab--jid-120036",
       "why": "Live vacancy on Accor's own careers site (posted 8 Dec 2026), good for S6 leavers with babysitting, teaching or youth-group experience; salary not published.",
-      "note": "Permanent full-time job (ref REF128624I) running games, crafts and activities for children at a hotel kids club. Benefits on the page: 10 free nights a year at 25hours hotels and staff discounts. Salary not published.",
+      "note": "Removed 2026-12-22 by the daily link checker: official page answered 404 (page not found). Permanent full-time job (ref REF128624I) running games, crafts and activities for children at a hotel kids club. Benefits on the page: 10 free nights a year at 25hours hotels and staff discounts. Salary not published.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3291,7 +3291,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3500,7 +3500,7 @@
       "org": "Accor (Mövenpick Kuwait Al Bidaa)",
       "url": "https://careers.accor.com/global/en/job/laundry-valet-in-moevenpick-kuwait-al-bidaa-kuwait-city-kuwait-jid-120024",
       "why": "New single vacancy on careers.accor.com (jid-120024), true entry level (S6, basic English) and adds Kuwait as a new country. Salary and visa details are not on the page.",
-      "note": "Full-time job collecting, checking and delivering guests' laundry and dry-cleaning at a Mövenpick hotel. Accor offers training programmes and growth across its hotels worldwide. Apply online on the Accor page.",
+      "note": "Removed 2026-12-29 by the daily link checker: official page answered 404 (page not found). Full-time job collecting, checking and delivering guests' laundry and dry-cleaning at a Mövenpick hotel. Accor offers training programmes and growth across its hotels worldwide. Apply online on the Accor page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3526,7 +3526,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Kuwait (Kuwait City)",
       "reasons": [
         "Official Accor careers site (+30)",
@@ -3560,7 +3560,7 @@
       "org": "Accor (SO/ Ras Al Khaimah)",
       "url": "https://careers.accor.com/global/en/job/steward-in-so-ras-al-khaimah-ras-al-khaimah-united-arab-emira-jid-119860",
       "why": "Real vacancy on Accor's official site, posted 7 Dec 2026, true entry level (S6 enough); page does not state nationality limits or visa details, so admin may want to note that the employer arranges the UAE work visa only if hired.",
-      "note": "Kitchen steward: washing dishes and kitchen equipment, keeping kitchen clean, helping chefs. Posted 7 Dec 2026; apply online on the Accor careers page. Page mentions 'a competitive package'.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Kitchen steward: washing dishes and kitchen equipment, keeping kitchen clean, helping chefs. Posted 7 Dec 2026; apply online on the Accor careers page. Page mentions 'a competitive package'.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3586,7 +3586,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Ras Al Khaimah)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -3620,7 +3620,7 @@
       "org": "Accor (Mövenpick Al Mamzar Dubai)",
       "url": "https://careers.accor.com/global/en/job/steward-in-movenpick-al-mamzar-dubai-united-arab-emirates-jid-119704",
       "why": "Real entry-level vacancy on Accor's official site (posted 4 Dec 2026); no nationality limit on the page. Similar to the SO/ steward role but a different hotel in Dubai.",
-      "note": "Kitchen steward: cleaning dishes, pots and kitchen areas, following HACCP hygiene rules. Posted 4 Dec 2026; apply online on the Accor careers page.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Kitchen steward: cleaning dishes, pots and kitchen areas, following HACCP hygiene rules. Posted 4 Dec 2026; apply online on the Accor careers page.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3646,7 +3646,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -3680,7 +3680,7 @@
       "org": "Marriott International (Sheraton The Walk Dubai)",
       "url": "https://careers.marriott.com/f-b-service-expert-barista-coffee-tree-sheraton-the-walk-dubai/job/P1-7880916-0",
       "why": "Real vacancy on Marriott's official careers site (posted 7 Dec 2026) that explicitly asks for less than 1 year experience; first Marriott job in the app.",
-      "note": "Full-time barista / guest service role at the Coffee Tree outlet, Jumeirah Beach Residence. Posted 7 Dec 2026; apply online on Marriott Careers.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Full-time barista / guest service role at the Coffee Tree outlet, Jumeirah Beach Residence. Posted 7 Dec 2026; apply online on Marriott Careers.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3706,7 +3706,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -3740,7 +3740,7 @@
       "org": "Marriott International (The Ritz-Carlton Abu Dhabi, Grand Canal)",
       "url": "https://careers.marriott.com/housekeeping-room-attendant-the-ritz-carlton-abu-dhabi-grand-canal/job/P1-7843680-0",
       "why": "Real full-time vacancy on Marriott's official site (posted 4 Dec 2026) at a luxury hotel in Abu Dhabi; page lists no education or experience minimum, admin may want to double-check before publishing.",
-      "note": "Full-time housekeeping role: cleaning guest rooms and public areas, stocking carts, delivering guest requests. Posted 4 Dec 2026; apply online on Marriott Careers.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Full-time housekeeping role: cleaning guest rooms and public areas, stocking carts, delivering guest requests. Posted 4 Dec 2026; apply online on Marriott Careers.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -3766,7 +3766,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Abu Dhabi)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -3915,7 +3915,7 @@
       "org": "International Court of Justice (ICJ)",
       "url": "https://careers.un.org/jobSearchDescription/288608?language=en",
       "why": "Official UN vacancy open to current bachelor's students and recent graduates (not only final-year). Unpaid; travel, visa and living costs are on the intern. Deadline 1 Jan 2027.",
-      "note": "Six-month internship at the UN's main court. Background in business administration, records or office management is a plus but not required.",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). Six-month internship at the UN's main court. Background in business administration, records or office management is a plus but not required.",
       "paid": false,
       "type": "Internship (unpaid)",
       "needs": {
@@ -3939,7 +3939,7 @@
       "region": "Europe",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Netherlands (The Hague)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -3971,7 +3971,7 @@
       "org": "Elektrotechnik Volz GmbH, Bermatingen",
       "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208676946-S",
       "why": "Technical (non-hospitality) apprenticeship on the official Make it in Germany portal (online since 16 Nov 2026); good for S6 leavers strong in maths, but good German is required.",
-      "note": "Full-time electronics apprenticeship for 2027 at a small company (6-50 staff). Apply by email (elektro-volz.gmbh@web.de) or post with CV and certificates.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Full-time electronics apprenticeship for 2027 at a small company (6-50 staff). Apply by email (elektro-volz.gmbh@web.de) or post with CV and certificates.",
       "paid": true,
       "type": "Training (paid)",
       "needs": {
@@ -3996,7 +3996,7 @@
       "region": "Europe",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Germany (Bermatingen, Baden-Württemberg)",
       "reasons": [
         "Official German government portal Make it in Germany (+30)",
@@ -4028,7 +4028,7 @@
       "org": "Accor (Fairmont Dubai)",
       "url": "https://careers.accor.com/global/en/job/housekeeping-attendant-in-fairmont-dubai-dubai-united-arab-emirates-jid-116728",
       "why": "Official Accor careers page posted 9 Dec 2026; no degree or experience is asked. Check: salary not published.",
-      "note": "Full-time housekeeping job at Fairmont Dubai (Sheikh Zayed Road). Benefits listed: training academies and career growth. Apply online on Accor careers.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Full-time housekeeping job at Fairmont Dubai (Sheikh Zayed Road). Benefits listed: training academies and career growth. Apply online on Accor careers.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -4054,7 +4054,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -4088,7 +4088,7 @@
       "org": "Accor (Swissotel Al Murooj Dubai)",
       "url": "https://careers.accor.com/global/en/job/waiter-in-swissotel-al-murooj-dubai-dubai-united-arab-emirat-jid-108213",
       "why": "Official Accor careers page posted 9 Dec 2026; good for graduates with about 1 year of restaurant work. Check: salary and visa terms not on the page.",
-      "note": "Full-time waiter job at a hotel opposite Dubai Mall in downtown Dubai. Apply online on Accor careers.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Full-time waiter job at a hotel opposite Dubai Mall in downtown Dubai. Apply online on Accor careers.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -4112,7 +4112,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dubai)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -4146,7 +4146,7 @@
       "org": "Accor (Fairmont Fujairah Beach Resort)",
       "url": "https://careers.accor.com/global/en/job/pool-and-beach-attendant-in-fairmont-fujairah-beach-resort-dibba-al-fujairah-u-jid-116075",
       "why": "Official Accor careers page posted 9 Dec 2026; only asks for a high school diploma, so S6 leavers can apply. Check: page does not publish salary or say if visa/flight are paid.",
-      "note": "Full-time job at a luxury beach resort: set up pool area, serve drinks, help guests and keep the area safe and clean. Apply online on Accor careers.",
+      "note": "Removed 2026-12-29 by the admin: old job with only an estimated salary (HanzeJobs keeps jobs whose employer publishes the pay). Full-time job at a luxury beach resort: set up pool area, serve drinks, help guests and keep the area safe and clean. Apply online on Accor careers.",
       "paid": true,
       "type": "Job (paid)",
       "needs": {
@@ -4172,7 +4172,7 @@
       "region": "Gulf",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "UAE (Dibba Al-Fujairah)",
       "reasons": [
         "Official employer careers site (+30)",
@@ -4206,7 +4206,7 @@
       "org": "International Organization for Migration (IOM)",
       "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24312",
       "why": "IOM's official recruitment portal (same Oracle site as other IOM jobs in the app), job 24312, with no local-only rule on the page; good for young Rwandan designers/communicators. Check visa needs for Türkiye; the stipend is small.",
-      "note": "Supports communications for an IOM programme in Istanbul: social media, videos, graphics, web stories. IOM gives a small monthly stipend (if not funded by a university) and accident cover; interns need their own health insurance.",
+      "note": "Removed 2026-12-29 by the admin: no published pay (HanzeJobs shows only jobs with real pay). Supports communications for an IOM programme in Istanbul: social media, videos, graphics, web stories. IOM gives a small monthly stipend (if not funded by a university) and accident cover; interns need their own health insurance.",
       "paid": true,
       "type": "Internship (paid)",
       "needs": {
@@ -4231,7 +4231,7 @@
       "region": "Europe",
       "safety": "",
       "source": "finder",
-      "status": "pass",
+      "status": "removed",
       "country": "Türkiye (Istanbul)",
       "reasons": [
         "Official IOM careers portal (Oracle Cloud site used by IOM) (+30)",
@@ -4317,6 +4317,1332 @@
       ],
       "pay_is_estimate": false,
       "pay_source": "FAO Internship Programme FAQ (official)"
+    },
+    {
+      "id": "HJ-1053",
+      "org": "World Intellectual Property Organization (WIPO)",
+      "url": "https://www.wipo.int/en/web/working-at-wipo/internship-program",
+      "why": "Official WIPO programme page with stipend amounts stated; good for Rwandan law, IT, science and business graduates. Double-check that the current year's Internship Roster or a specific vacancy is open on WIPO's careers page before approving.",
+      "note": "Paid UN-agency internships in Geneva lasting 2 to 12 months. WIPO also pays medical and accident insurance. Apply through the yearly Internship Roster or specific internship vacancies on WIPO's careers page.",
+      "paid": true,
+      "type": "Internship (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "Motivation letter",
+          "CV in English or French"
+        ],
+        "education_ok": [
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 100,
+      "title": "Internship Program (Undergraduate and Graduate internships)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Switzerland (Geneva)",
+      "reasons": [
+        "Official WIPO careers site (+30)",
+        "No fee (+25)",
+        "Domain wipo.int matches employer (+20)",
+        "Return travel up to CHF 1,500 reimbursed for nationals of developing countries (+15)",
+        "Rolling roster (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Category I: monthly stipend of 1,645 Swiss francs; Category II: monthly stipend of 2,170 Swiss francs",
+      "education": "Category I: bachelor's degree in the last 2 years or 3rd/4th-year undergraduate; Category II: master's degree in the last 2 years or master's/PhD student",
+      "org_short": "WIPO",
+      "pay_short": "CHF 1,645-2,170/month",
+      "checked_on": "2026-12-28",
+      "experience": "None required (students and fresh graduates)",
+      "pay_source": "Internship Program page, sections 'Stipend' under Category I and Category II",
+      "approved_on": "2026-12-28",
+      "title_short": "WIPO Intern",
+      "type_simple": "Internship",
+      "country_code": "CH",
+      "requirements": [
+        "Bachelor's in the last 2 years, or 3rd/4th-year undergraduate (Category I)",
+        "Master's in the last 2 years, or master's/PhD student (Category II)",
+        "Professional English and/or French",
+        "Not a former WIPO intern",
+        "Online profile, questionnaire and motivation letter"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1066",
+      "org": "EGV Lebensmittel für Großverbraucher AG",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207843623-S",
+      "why": "Manual entry-level job: paid driver apprenticeship on the official German portal with clear pay; German and apprenticeship visa needed. Bot-protected page, content checked with WebFetch.",
+      "note": "3-year paid apprenticeship as a professional (truck) driver with a food wholesaler, training year 2027. Apply online via the Apply button on the page / egv.de.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV and school certificates (in German)",
+          "German language course before the visa",
+          "Driving licence will be part of training - check minimum age"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung 2027 - Professional driver (Berufskraftfahrer/in)",
+      "region": "Europe",
+      "safety": "Germany: normal precautions",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Eberswalde, Brandenburg)",
+      "reasons": [
+        "Official German government portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline - rolling until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Pay during training: 1st year 1,210 euro, 2nd year 1,310 euro, 3rd year 1,360 euro",
+      "education": "Secondary school leaving certificate (Hauptschule or similar)",
+      "org_short": "EGV",
+      "pay_short": "EUR 1,210/month (year 1)",
+      "checked_on": "2026-12-23",
+      "experience": "None stated",
+      "pay_source": "Job description on the official Make it in Germany vacancy page",
+      "approved_on": "2026-12-23",
+      "title_short": "Truck Driver Trainee",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school certificate",
+        "Interest in driving and logistics",
+        "CV and certificates",
+        "Training year 2027"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1065",
+      "org": "EGV Lebensmittel für Großverbraucher AG",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207843473-S",
+      "why": "Manual entry-level warehouse job: paid apprenticeship on the official German portal with clear pay; German and apprenticeship visa needed. Bot-protected page, content checked with WebFetch.",
+      "note": "3-year paid warehouse logistics apprenticeship (2.5 years with good grades), training year 2027. Apply online via the Apply button on the page / egv.de.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV and school certificates (in German)",
+          "German language course before the visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung 2027 - Warehouse logistics specialist (Fachkraft für Lagerlogistik)",
+      "region": "Europe",
+      "safety": "Germany: normal precautions",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Eberswalde, Brandenburg)",
+      "reasons": [
+        "Official German government portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline - rolling until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Pay during training: 1st year 1,210 euro, 2nd year 1,310 euro, 3rd year 1,360 euro",
+      "education": "Good secondary school leaving certificate (Hauptschule or similar)",
+      "org_short": "EGV",
+      "pay_short": "EUR 1,210/month (year 1)",
+      "checked_on": "2026-12-23",
+      "experience": "None stated",
+      "pay_source": "Job description on the official Make it in Germany vacancy page",
+      "approved_on": "2026-12-23",
+      "title_short": "Warehouse Trainee",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Good secondary school certificate",
+        "Interest in warehouse and logistics work",
+        "CV and certificates",
+        "Training year 2027"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1068",
+      "org": "CCD GmbH (Backöfele restaurant)",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207234944-S",
+      "why": "Paid restaurant kitchen apprenticeship on the official German portal with clear pay that rises to 1,600 euro; good German is a must. Bot-protected page, content checked with WebFetch.",
+      "note": "3-year paid cook apprenticeship in a restaurant starting 1 September 2027. Apply by email to ams@backoefele.de (Ms. Steiert) with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV and school certificates (in German)",
+          "German language course before the visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Auszubildende/r Koch (m/w/d) für 2027 - Cook apprenticeship",
+      "region": "Europe",
+      "safety": "Germany: normal precautions",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Würzburg, Bavaria)",
+      "reasons": [
+        "Official German government portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline - rolling until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1st year 1,200 euro, 2nd year 1,400 euro, 3rd year 1,600 euro",
+      "education": "At least qualifying Hauptschulabschluss (secondary school)",
+      "org_short": "Backöfele",
+      "pay_short": "EUR 1,200/month (year 1)",
+      "checked_on": "2026-12-23",
+      "experience": "None stated",
+      "pay_source": "Job description on the official Make it in Germany vacancy page",
+      "approved_on": "2026-12-23",
+      "title_short": "Cook Trainee",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school certificate",
+        "Good German skills (must)",
+        "Interest in cooking",
+        "Starts 01.09.2027"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1064",
+      "org": "Seeklause GmbH & Co. KG (Familien Wellness Hotel Seeklause)",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207510923-S",
+      "why": "Paid hotel apprenticeship on the official German portal with pay stated; page gives no school requirement or exact start date - double-check. Bot-protected page, content checked with WebFetch.",
+      "note": "3-year paid hotel apprenticeship for 2027 at a family wellness hotel on the Baltic Sea. Apply by email to bewerbung@hotel-seeklause.de with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV and school certificates (in German)",
+          "German language course before the visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildungsplatz 2027 - Hotel specialist (Hotelfachmann/-frau)",
+      "region": "Europe",
+      "safety": "Germany: normal precautions",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Trassenheide, Usedom)",
+      "reasons": [
+        "Official German government portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline - rolling until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1st year: 950 euro, 2nd year: 1,050 euro, 3rd year: 1,150 euro",
+      "education": "Not stated on the page",
+      "org_short": "Hotel Seeklause",
+      "pay_short": "EUR 950/month (year 1)",
+      "checked_on": "2026-12-23",
+      "experience": "None stated",
+      "pay_source": "Job description on the official Make it in Germany vacancy page",
+      "approved_on": "2026-12-23",
+      "title_short": "Hotel Trainee",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "School certificates and CV",
+        "Interest in hotel and guest service",
+        "3-year training with vocational school in Wolgast",
+        "Start in 2027"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1054",
+      "org": "Klinikum Magdeburg gGmbH",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1206821332-S",
+      "why": "Listing on Germany's official Make it in Germany portal (federal government) by a public hospital, with allowance stated; good for S6 leavers who learn German to B2. Page asks for B2 German for foreign diplomas, so foreign applicants are considered; curl gets a robot-check page (200), content checked with WebFetch.",
+      "note": "3-year full-time paid cook apprenticeship in a hospital kitchen, starting 1 September 2027. Apply through klinikum-magdeburg.de/karriere with CV and school certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "German B2 certificate",
+          "Recognised school certificate",
+          "Training visa / residence permit"
+        ],
+        "education_ok": [
+          "secondary"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung zum Koch (w/m/d) - 01.09.2027 (Apprenticeship as Cook)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Magdeburg)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline stated / open until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Ausbildungsjahr: 1.340,09 €; 2. Ausbildungsjahr: 1.395,02 €; 3. Ausbildungsjahr: 1.445,42 €",
+      "education": "Hauptschulabschluss, better Realschulabschluss (foreign school certificates must be recognised)",
+      "org_short": "Klinikum Magdeburg",
+      "pay_short": "EUR 1,340/month (year 1)",
+      "checked_on": "2026-12-23",
+      "experience": "None required",
+      "pay_source": "Make it in Germany job listing, pay section",
+      "approved_on": "2026-12-23",
+      "title_short": "Cook Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school certificate (Hauptschule; Realschule better)",
+        "German at B2 level if school certificate is foreign",
+        "Foreign school certificate must be recognised",
+        "Residence permit for the whole training period",
+        "CV and certificates"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1043",
+      "org": "OTT Electronic GmbH Hör-Akustik",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1206697902-S",
+      "why": "Paid health-tech apprenticeship with pay on the page, posted 1 Dec 2026. Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "3-year paid apprenticeship from September 2027; a trial internship is possible. Apply by email to e.gottwald@otthoeren.de with cover letter, CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Hör-Akustiker Auszubildende/-r (m/w/d) 2027 - Hearing aid acoustician apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Mainburg / Wolnzach)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Lehrjahr: 1000 Euro; 2. Lehrjahr: 1200 Euro; 3. Lehrjahr: 1500 Euro",
+      "education": "Very good Mittlere Reife, preferably Abitur (S6) or finished vocational training",
+      "org_short": "OTT hören",
+      "pay_short": "EUR 1,000/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "Hearing Aid Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Good secondary school results (S6 preferred)",
+        "Interest in health and technology",
+        "Cover letter, CV, certificates",
+        "German needed for customer work"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1041",
+      "org": "Klinikum Südstadt Rostock",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208048300-S",
+      "why": "Best-paid of today's apprenticeships, at a public hospital, applications all year. Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "3-year paid nursing apprenticeship at a city hospital; starts 1 March or 1 September; applications welcome all year via the online tool on the page.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Pflegefachfrau/-mann (m/w/d) 01.03.2027 im Klinikum Südstadt Rostock - Nursing apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Rostock)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Ausbildungsjahr: 1.490,69 EUR; 2. Ausbildungsjahr: 1.552,07 EUR; 3. Ausbildungsjahr: 1.653,38 EUR; plus 13,29 EUR/month savings benefit and 400 EUR completion bonus",
+      "education": "Good Realschulabschluss (secondary school), Abitur welcome",
+      "org_short": "Klinikum Rostock",
+      "pay_short": "EUR 1,490/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "Nursing Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Good secondary school certificate",
+        "Good written and spoken expression (German)",
+        "Interest in caring for patients",
+        "Apply online with CV and certificates"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1040",
+      "org": "WAGNERS Hotel im Frankenwald (C & C Gastronomie und Hotel GmbH & Co. KG)",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207358657-S",
+      "why": "Paid hotel apprenticeship; page has a section for applicants abroad, but German B2 is required. Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "3-year paid hotel apprenticeship, 2027 intake. The page has a section for applicants living abroad (ZAV help). Apply to bewerbung@wagners-hotel.de.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung 2027 - Hotelfachfrau/-mann (m/w/d) - Hotel specialist apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Steinwiesen)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Lehrjahr: 1.050 EUR, 2. Lehrjahr: 1.100 EUR, 3. Lehrjahr: 1.200 EUR",
+      "education": "Hauptschulabschluss with good grades, Mittlere Reife or Abitur (S6 equivalent)",
+      "org_short": "WAGNERS Hotel",
+      "pay_short": "EUR 1,050/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "Hotel Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "German level B2 or higher",
+        "Secondary school certificate",
+        "Friendly, service-minded",
+        "CV and certificates"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1039",
+      "org": "Hotel Dein Engel (Johann Schädler)",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207705114-S",
+      "why": "Paid kitchen apprenticeship asking only German A2, a low bar for Rwandans who start German now. Same employer as an existing Hotel specialist listing, but this is a different role (cook). Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "3-year paid cook apprenticeship at a hotel in the Allgäu, 2027 intake. German level A2 minimum. Apply by PDF email to js@deinengel.de.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung 2027 - Koch/Köchin (m/w/d) - Cook apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Oberstaufen)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1st year EUR 1,100; 2nd year EUR 1,200; 3rd year EUR 1,300 gross per month (plus up to EUR 100 bonus for good school grades)",
+      "education": "Not specified (CV and certificates needed)",
+      "org_short": "Dein Engel",
+      "pay_short": "EUR 1,100/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "Cook Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "German level A2 or higher",
+        "Interest in cooking",
+        "CV and certificates",
+        "Reliable and motivated"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1037",
+      "org": "Schloss Hohenkammer GmbH",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1206957281-S",
+      "why": "Real 3-year paid hotel apprenticeship with pay stated on the page; open to S6 leavers. Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "3-year paid hotel apprenticeship (Ausbildung) starting 1 September 2027. Apply by email to Ilona.Heun@schlosshohenkammer.de with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Hotelfachmann/-frau (m/w/d) 2027 - Hotel specialist apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Hohenkammer)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Lehrjahr: 1.100 Euro brutto; 2. Lehrjahr: 1.200 Euro brutto; 3. Lehrjahr: 1.300 Euro brutto; plus 40 euro net fuel voucher per month",
+      "education": "Completed school education (S6 is fine); a hotel internship is a plus",
+      "org_short": "Schloss Hohenkammer",
+      "pay_short": "EUR 1,100/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "Hotel Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Completed school education",
+        "Interest in hotel work and guests",
+        "Teamwork and friendly manner",
+        "CV and school certificates",
+        "German needed for training in Germany"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1048",
+      "org": "World Food Programme (WFP)",
+      "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Rome-Italy/Internship---High-Value-Donor-Team--Private-Sector-Partnerships-Division-in-Rome--Italy_JR129347",
+      "why": "Official WFP Workday vacancy JR129347 with published stipend and travel ticket for developing-country nationals; good for Rwandan communication/marketing students; deadline 3 Jan 2027 23:59 Rome time.",
+      "note": "Internship at WFP headquarters in Rome with the team that looks after major individual donors. WFP gives a monthly stipend, medical insurance and a travel ticket for nationals of developing countries.",
+      "paid": true,
+      "type": "Internship (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "Complete Workday profile and CV in English"
+        ],
+        "education_ok": [
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 100,
+      "title": "Internship - High Value Donor Team, Private Sector Partnerships Division in Rome, Italy",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Italy (Rome)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Travel paid (+15)",
+        "Deadline 14+ days or rolling (+10)"
+      ],
+      "deadline": "2027-01-03",
+      "pay_text": "A monthly stipend from WFP of up to US$1,000 per month, depending on the duty station of assignment, plus medical insurance",
+      "education": "Bachelor's student with 2+ years done, Master's student, or graduated within the last 6 months",
+      "org_short": "WFP",
+      "pay_short": "Up to US$1,000/month",
+      "checked_on": "2026-12-29",
+      "experience": "Some experience supporting a team in digital marketing, creative/media, social media or fundraising",
+      "pay_source": "'The selected candidate receives' section of the official WFP vacancy",
+      "approved_on": "2026-12-29",
+      "title_short": "Fundraising Intern",
+      "type_simple": "Internship",
+      "country_code": "IT",
+      "requirements": [
+        "Bachelor's student (2+ years done), Master's student, or graduated within 6 months",
+        "Excellent written and spoken English (level C)",
+        "Another UN language is an asset",
+        "Attended classes in the last 12 months",
+        "Some experience in digital marketing, media, social media or fundraising"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1046",
+      "org": "CERN (European Organization for Nuclear Research)",
+      "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
+      "why": "Official CERN careers page, open to all nationalities (no nationality limit on the page); best for Rwandan computer science/IT students in year 3+.",
+      "note": "2-month IT/computing summer programme at CERN starting around 21 June 2027, working on real IT projects. Health insurance included; travel to Geneva covered depending on circumstances.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "CV in English or French",
+          "Academic reference letter",
+          "Enrolment certificate and transcripts",
+          "Valid passport"
+        ],
+        "education_ok": [
+          "uni_final",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 100,
+      "title": "CERN OPENLAB Summer Student Programme 2027",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Switzerland (Geneva)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Travel paid (+15)",
+        "Deadline 14+ days or rolling (+10)"
+      ],
+      "deadline": "2027-01-21",
+      "pay_text": "A 94 CHF per calendar day net subsistence allowance",
+      "education": "Bachelor's or Master's student (not PhD) with at least 6 semesters (3 years) of full-time university study by the start of the summer",
+      "org_short": "CERN",
+      "pay_short": "CHF 94/day",
+      "checked_on": "2026-12-29",
+      "experience": "None required (students)",
+      "pay_source": "'Global Benefits at CERN' section of the official vacancy page",
+      "approved_on": "2026-12-29",
+      "title_short": "IT Summer Student",
+      "type_simple": "Training",
+      "country_code": "CH",
+      "requirements": [
+        "Bachelor's or Master's student in computing/IT or related field (not PhD)",
+        "At least 3 years of full-time university study by summer 2027",
+        "Good knowledge of English",
+        "Must stay enrolled full-time during the programme",
+        "Not a past CERN Summer Student"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1059",
+      "org": "Universitätsklinikum Würzburg",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208143526-S",
+      "why": "University hospital listing on Germany's official Make it in Germany portal with allowance stated; good for S6 leavers learning German. Page does not mention non-EU applicants or a German level, so double-check. Curl gets a robot-check page (200), content checked with WebFetch.",
+      "note": "3-year paid nursing training at a university hospital, starting 9 September 2027. Apply online via karriere.ukw.de or email a PDF to Pflegeausbildung@ukw.de.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "German B1-B2 (check with employer)",
+          "Recognised school certificate",
+          "Training visa"
+        ],
+        "education_ok": [
+          "secondary"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung zur Pflegefachfrau/zum Pflegefachmann (m/w/d) 2027 (Nursing specialist apprenticeship)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Würzburg, Bavaria)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline stated / open until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Ausbildungsjahr: 1330,70€; 2. Ausbildungsjahr: 1396,70€; 3. Ausbildungsjahr: 1503,00€",
+      "education": "At least a mid-level school certificate (mittlerer Schulabschluss) or another vocational training",
+      "org_short": "Uniklinik Würzburg",
+      "pay_short": "EUR 1,330/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Make it in Germany job listing, training allowance section",
+      "approved_on": "2026-12-29",
+      "title_short": "Nursing Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Mid-level secondary school certificate or other vocational training",
+        "Good German (level not stated)",
+        "Online application with CV and certificates",
+        "Start 9 September 2027"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1058",
+      "org": "Klinikum Südstadt Rostock",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208048620-S",
+      "why": "Public hospital listing on Germany's official Make it in Germany portal with allowance stated; nursing training is a common visa route for S6 leavers with good German. Page does not mention non-EU applicants or a German level, so double-check. Curl gets a robot-check page (200), content checked with WebFetch.",
+      "note": "3-year paid nursing training at a city hospital, starting 1 September 2027 (also March intakes); applications accepted all year. Extra yearly bonus and EUR 400 completion bonus. Apply through the hospital's online applicant tool.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "German B1-B2 (check with employer)",
+          "Recognised school certificate",
+          "Medical certificate"
+        ],
+        "education_ok": [
+          "secondary"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Pflegefachfrau/-mann (m/w/d) Ausbildung 2027 (Nursing specialist apprenticeship)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Rostock)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline stated / open until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Ausbildungsjahr: 1.490,69 €; 2. Ausbildungsjahr: 1.552,07 €; 3. Ausbildungsjahr: 1.653,38 €; plus 13,29 € monthly, yearly bonus of 84,6 % and 400 € completion bonus",
+      "education": "Good Realschulabschluss (Abitur welcome)",
+      "org_short": "Klinikum Südstadt",
+      "pay_short": "EUR 1,490/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required; nursing internship experience helpful",
+      "pay_source": "Make it in Germany job listing, training allowance section",
+      "approved_on": "2026-12-29",
+      "title_short": "Nursing Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Good secondary school certificate (Realschule level)",
+        "Good spoken and written German",
+        "Medical certificate of fitness",
+        "Cover letter, CV, certificates",
+        "Internship in care is a plus"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1067",
+      "org": "Toepel Bauunternehmung GmbH",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208196932-S",
+      "why": "Manual construction job: paid bricklayer apprenticeship on the official German portal with clear pay; German and apprenticeship visa needed. Bot-protected page, content checked with WebFetch.",
+      "note": "Paid construction apprenticeship as bricklayer starting 1 August 2027. Apply by email to bewerbung@toepel-bau.de with CV and last two school reports.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV and school certificates (in German)",
+          "German language course before the visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German",
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung Maurer 2027 - Bricklayer (Maurer/in)",
+      "region": "Europe",
+      "safety": "Germany: normal precautions",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Magdeburg, Saxony-Anhalt)",
+      "reasons": [
+        "Official German government portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline - rolling until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1st year: 1,122 euro, 2nd year: 1,351 euro, 3rd year: 1,610 euro",
+      "education": "At least Hauptschulabschluss (secondary school), good marks in maths and physics",
+      "org_short": "Toepel Bau",
+      "pay_short": "EUR 1,122/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None stated",
+      "pay_source": "Job description on the official Make it in Germany vacancy page",
+      "approved_on": "2026-12-29",
+      "title_short": "Bricklayer Trainee",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school certificate",
+        "Good maths and physics marks",
+        "Likes manual and outdoor work",
+        "Starts 01.08.2027"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1060",
+      "org": "Klinikum Südstadt Rostock",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208050920-S",
+      "why": "Public hospital listing on Germany's official Make it in Germany portal with allowance stated; this is the paediatric-care track, separate from the general nursing listing at the same hospital sent today. Page does not mention non-EU applicants or a German level, so double-check. Curl gets a robot-check page (200), content checked with WebFetch.",
+      "note": "3-year paid nursing training focused on children's care at a city hospital, starting 1 September 2027; applications accepted all year. Yearly bonus of 90% of the allowance and EUR 400 completion bonus. Apply through the hospital's online application tool.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "German B1-B2 (check with employer)",
+          "Recognised school certificate",
+          "Medical certificate"
+        ],
+        "education_ok": [
+          "secondary"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Pflegefachfrau/-mann mit Vertiefung pädiatrische Versorgung (m/w/d) (Nursing apprenticeship, children's care focus)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Rostock)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "No deadline stated / open until filled (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1st year 1.490,69 €; 2nd year 1.552,07 €; 3rd year 1.653,38 € (TVAöD - BT-Pflege); plus 13,29 € monthly, yearly special payment of 90% and 400 € completion bonus",
+      "education": "Good Realschulabschluss (Abitur welcome)",
+      "org_short": "Klinikum Südstadt",
+      "pay_short": "EUR 1,490/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required; nursing internship experience helpful",
+      "pay_source": "Make it in Germany job listing, training allowance section",
+      "approved_on": "2026-12-29",
+      "title_short": "Child Nursing Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Good secondary school certificate (Realschule level)",
+        "Good spoken and written German",
+        "Medical certificate of fitness",
+        "Cover letter, CV, certificates",
+        "Internship in care is a plus"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1050",
+      "org": "African Export-Import Bank (Afreximbank)",
+      "url": "https://www.afreximbank.com/careers/vacancies/internship/internship-opportunities/",
+      "why": "Official Afreximbank page (curl gets 403 because the site blocks robots; content checked with WebFetch); real paid pan-African bank internship in Cairo; note the page does not show a specific intake date, so check the form is open.",
+      "note": "3 to 6 month internships, mostly at the Bank's headquarters in Cairo, starting in January or June. Applications are accepted all year through the online form on the official page; interns pay their own living costs.",
+      "paid": true,
+      "type": "Internship (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV in English",
+          "Working knowledge of French"
+        ],
+        "education_ok": [
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 85,
+      "title": "Afreximbank Internship Programme",
+      "region": "Africa",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Egypt (Cairo)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Deadline 14+ days or rolling (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "A monthly tax-free stipend of USD 800 and housing allowance of USD 400 for interns relocating from their home countries",
+      "education": "Full-time undergraduate or postgraduate students preferred (economics, finance, law, engineering and similar fields)",
+      "org_short": "Afreximbank",
+      "pay_short": "USD 800/month + USD 400 housing",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Internship opportunities page on afreximbank.com",
+      "approved_on": "2026-12-29",
+      "title_short": "Bank Internship",
+      "type_simple": "Internship",
+      "country_code": "EG",
+      "requirements": [
+        "Aged 20 to 32 in the year of application",
+        "Full-time university student preferred",
+        "Fluent English or French and working knowledge of the other",
+        "Open to nationals of member states and African diaspora",
+        "Children of Bank staff not eligible"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1049",
+      "org": "World Food Programme (WFP)",
+      "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Rome-Italy/Internship---Data-Analyst-Scientist--Food-Security-Assessment-and-Targeting-team-in-Rome--Italy_JR129313-1",
+      "why": "Official WFP Workday vacancy JR129313 with published stipend and travel ticket for developing-country nationals; good for Rwandan statistics/economics students; deadline 3 Jan 2027 23:59 Rome time.",
+      "note": "Internship at WFP headquarters in Rome analysing food security data (remote surveys, econometric models). WFP gives a monthly stipend, medical insurance and a travel ticket for nationals of developing countries.",
+      "paid": true,
+      "type": "Internship (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "Complete Workday profile and CV in English"
+        ],
+        "education_ok": [
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 100,
+      "title": "Internship - Data Analyst/Scientist, Food Security Assessment and Targeting team in Rome, Italy",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Italy (Rome)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Travel paid (+15)",
+        "Deadline 14+ days or rolling (+10)"
+      ],
+      "deadline": "2027-01-03",
+      "pay_text": "A monthly stipend from WFP of up to US$1,000 per month, depending on the duty station of assignment, plus medical insurance",
+      "education": "Bachelor's student (2+ years done) or Master's student, or graduated within the last 6 months, in statistics, food security, economics, mathematics or related field",
+      "org_short": "WFP",
+      "pay_short": "Up to US$1,000/month",
+      "checked_on": "2026-12-29",
+      "experience": "Data analysis/statistics background; knowledge of statistical analysis, modelling and surveys",
+      "pay_source": "'The selected candidate receives' section of the official WFP vacancy",
+      "approved_on": "2026-12-29",
+      "title_short": "Data Analyst Intern",
+      "type_simple": "Internship",
+      "country_code": "IT",
+      "requirements": [
+        "Student or recent graduate (within 6 months) in statistics, economics, mathematics, food security or related",
+        "Excellent written and spoken English (level C)",
+        "Another UN language is an asset",
+        "Attended classes in the last 12 months",
+        "Data analysis, statistics and modelling skills"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1042",
+      "org": "Prof. Schumann GmbH",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207825180-S",
+      "why": "Paid IT apprenticeship with pay on the page; good for S6 leavers who like computers. Note: the English page heading says 'application development' but the German title is system integration. Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "3-year paid IT apprenticeship (system integration), 2027 intake. Apply by email to personal@prof-schumann.de with cover letter, CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung: Fachinformatiker für Systemintegration (w/m/d) 2027 - IT specialist apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Göttingen)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Ausbildungsjahr: 1.175,00 EUR brutto/Monat; 2. Ausbildungsjahr: 1.225,00 EUR; 3. Ausbildungsjahr: 1.375,00 EUR",
+      "education": "Allgemeine Hochschulreife, Fachhochschulreife or similar (S6 with good results); university dropouts welcome",
+      "org_short": "Prof. Schumann",
+      "pay_short": "EUR 1,175/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "IT Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school leaving certificate (university entrance level)",
+        "Interest in IT and networks",
+        "Cover letter, CV, certificates",
+        "German needed for training in Germany"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1045",
+      "org": "CERN (European Organization for Nuclear Research)",
+      "url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+      "why": "Official CERN page (title says 2027 and 'Non-Member State', though the URL slug still says 2026); strong fit for Rwandan science/engineering/IT students in year 3+; double-check the student has 6 semesters done by June 2027.",
+      "note": "2-month summer programme starting around 14 June 2027 at CERN in Geneva, with lectures and a real project. CERN health insurance is included and travel to Geneva is covered depending on circumstances.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "CV in English or French",
+          "Academic reference letter",
+          "Enrolment certificate and transcripts",
+          "Valid passport"
+        ],
+        "education_ok": [
+          "uni_final",
+          "masters"
+        ],
+        "languages_all": [
+          "English"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 100,
+      "title": "CERN Summer Student Programme 2027 (Member and Non-Member State)",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Switzerland (Geneva)",
+      "reasons": [
+        "Official employer careers site (+30)",
+        "No fee (+25)",
+        "Domain matches employer (+20)",
+        "Travel paid (+15)",
+        "Deadline 14+ days or rolling (+10)"
+      ],
+      "deadline": "2027-01-21",
+      "pay_text": "A 94 CHF per calendar day net subsistence allowance",
+      "education": "Bachelor's or Master's student (not PhD) with at least 6 semesters (3 years) of full-time university study in the field by the start of the summer",
+      "org_short": "CERN",
+      "pay_short": "CHF 94/day",
+      "checked_on": "2026-12-29",
+      "experience": "None required (students)",
+      "pay_source": "'Global Benefits at CERN' section of the official vacancy page",
+      "approved_on": "2026-12-29",
+      "title_short": "Summer Student",
+      "type_simple": "Training",
+      "country_code": "CH",
+      "requirements": [
+        "Bachelor's or Master's student (not PhD)",
+        "At least 3 years of full-time university study by summer 2027",
+        "Good knowledge of English",
+        "Must stay enrolled full-time during the programme",
+        "Never worked at CERN for more than a short time and not a past Summer Student"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1044",
+      "org": "Elektro Hutler GmbH",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1206971027-S",
+      "why": "Paid hands-on electrician (construction/facilities) apprenticeship; 2028 start gives time to learn German. Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "Paid electrician apprenticeship starting 1 September 2028 (gives time to learn German). Apply by email to bewerbung@elektro-hutler.de with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Ausbildung 2028 - Elektroniker für Energie und Gebäudetechnik (m/w/d) - Electronics technician apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Biessenhofen)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "Eine übertarifliche Ausbildungsvergütung von 1050 Euro bis 1250 Euro",
+      "education": "Good Mittelschule or Realschule certificate (secondary school)",
+      "org_short": "Elektro Hutler",
+      "pay_short": "EUR 1,050-1,250/month",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "Electrician Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Secondary school certificate",
+        "Interest in electrical and building work",
+        "CV and certificates",
+        "German needed for training in Germany"
+      ],
+      "pay_is_estimate": false
+    },
+    {
+      "id": "HJ-1038",
+      "org": "Schloss Hohenkammer GmbH",
+      "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1206957277-S",
+      "why": "Paid kitchen apprenticeship (manual/entry-level) with pay stated on the page. Listed on the German government portal Make it in Germany (Federal Employment Agency data), where employers welcome applicants from abroad; page does not name nationalities, so double-check German level and visa support.",
+      "note": "3-year paid cook apprenticeship (Ausbildung) starting 1 September 2027. Apply by email to Ilona.Heun@schlosshohenkammer.de with CV and certificates.",
+      "paid": true,
+      "type": "Training (paid)",
+      "needs": {
+        "extra": [
+          "Valid passport",
+          "CV (Lebenslauf)",
+          "School certificates (Zeugnisse)",
+          "German training visa"
+        ],
+        "education_ok": [
+          "secondary",
+          "uni_year1_2",
+          "uni_final",
+          "bachelor_recent"
+        ],
+        "languages_all": [
+          "German"
+        ],
+        "experience_min_years": 0
+      },
+      "score": 65,
+      "title": "Koch/Köchin (m/w/d) 2027 - Cook apprenticeship",
+      "region": "Europe",
+      "safety": "",
+      "source": "finder",
+      "status": "pass",
+      "country": "Germany (Hohenkammer)",
+      "reasons": [
+        "Official German government job portal Make it in Germany (+30)",
+        "No fee (+25)",
+        "Rolling - no deadline stated (+10)"
+      ],
+      "deadline": "Rolling",
+      "pay_text": "1. Lehrjahr: 1.100 Euro brutto; 2. Lehrjahr: 1.200 Euro brutto; 3. Lehrjahr: 1.300 Euro brutto",
+      "education": "Completed school education (S6 is fine)",
+      "org_short": "Schloss Hohenkammer",
+      "pay_short": "EUR 1,100/month (year 1)",
+      "checked_on": "2026-12-29",
+      "experience": "None required",
+      "pay_source": "Job description on the official Make it in Germany vacancy page (training allowance section)",
+      "approved_on": "2026-12-29",
+      "title_short": "Cook Apprentice",
+      "type_simple": "Training",
+      "country_code": "DE",
+      "requirements": [
+        "Completed school education",
+        "Interest in cooking",
+        "Teamwork",
+        "CV and school certificates",
+        "German needed for training in Germany"
+      ],
+      "pay_is_estimate": false
     }
   ],
   "safety_note": "Safety = US State Department travel advisory level (written for US citizens, not foreign nationals). Gulf states were Level 3 'Reconsider travel' in 2026 due to the Iran conflict.",

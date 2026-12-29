@@ -568,7 +568,10 @@ var SCAMCHECK = (function () {
       // Random letters (e.g. "fdjhfbcjdv") are not an ad: say so instead of "no warning signs".
       var words = text.split(/\s+/).filter(function (w) { return /[a-z\u00c0-\u024f]{2,}/i.test(w); });
       var vowels = (text.match(/[aeiouy\u00e0-\u00fc]/gi) || []).length / Math.max(1, (text.match(/[a-z\u00c0-\u024f]/gi) || []).length);
-      if (!/https?:\/\/|www\.|@/i.test(text) && (words.length < 4 || vowels < 0.2)) {
+      // It must also look like a job offer: at least one job word, a link, an email or a phone number.
+      var JOBWORDS = /\b(jobs?|work|working|worker|hiring|hire|vacanc|position|salary|salaries|pay|paid|wage|apply|application|interview|recruit|employ|employer|employment|visa|contract|internship|intern|training|offer|abroad|overseas|company|agency|fee|fees|deposit|passport|cv|resume|dubai|qatar|canada|europe|usd|aed|rwf|eur|\$|akazi|umushahara|gukora|isaba|gusaba|amafaranga|ikigo|kazi|mshahara|ajira|kampuni|emploi|travail|salaire|poste|recrutement|stage)/i;
+      var looksLikeAd = /https?:\/\/|www\.|@|\+?\d[\d\s-]{7,}/i.test(text) || JOBWORDS.test(text);
+      if (!looksLikeAd || (!/https?:\/\/|www\.|@/i.test(text) && (words.length < 4 || vowels < 0.2))) {
         out.innerHTML = ""; out.hidden = true;
         err.textContent = t().notText; err.hidden = false; input.focus(); return;
       }
