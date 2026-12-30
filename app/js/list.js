@@ -13,6 +13,10 @@
     work: { label: "Jobs", test: function (j) { return HJ.simpleType(j) === "Job"; } },
     internships: { label: "Internships", test: function (j) { return HJ.simpleType(j) === "Internship"; } },
     training: { label: "Training", test: function (j) { return HJ.simpleType(j) === "Training"; } },
+    // Hands-on trades testers asked for (warehouse, building, cooking, hotel, electrician, driving, care).
+    manual: { label: "Manual work", test: function (j) {
+      return /warehouse|logistic|bricklay|construct|builder|cook|kitchen|chef|hotel|restaurant|electric|driver|nursing|care|clean|factory|mechanic|plumb|bak|butcher|farm|hearing aid|craft/i
+        .test([j.title_short, j.title, j.type].join(" ")); } },
     volunteer: { label: "Volunteer", test: function (j) { return HJ.simpleType(j) === "Volunteer"; } },
     saved: { label: "Saved" }
   };
